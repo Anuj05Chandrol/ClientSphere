@@ -1,0 +1,16 @@
+
+D:\Ayush\Assessment 6>node run.mjs 
+INFO:     Started server process [34392]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:8100 (Press CTRL+C to quit)
+Ready
+▲ Next.js 16.5.2 (webpack)
+- Local:         http://127.0.0.1:3000
+- Network:       http://127.0.0.1:3000
+- Environments: .env
+✓ Ready in 668ms
+✓ Running next.config.mjs took 22ms
+
+INFO:     127.0.0.1:50356 - "POST /forecast HTTP/1.1" 200 OK
+{"id":"31cef706-d62c-4fec-8a67-913e5685ca83","path":"/health","status":200}

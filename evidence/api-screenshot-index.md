@@ -1,0 +1,12 @@
+- [Missing-session](assessment-02-backend/screenshots/Missing-session.png) — GET items/Leads returned HTTP 401
+- [Readiness](assessment-02-backend/screenshots/Readiness.png) — GET health returned HTTP 200
+- [Invalid-page](assessment-02-backend/screenshots/Invalid-page.png) — GET items/Contacts?page=0 returned HTTP 422
+- [Filtered-contacts](assessment-02-backend/screenshots/Filtered-contacts.png) — GET items/Contacts?q=Park&sort=name returned HTTP 200
+- [Sorted-deals](assessment-02-backend/screenshots/Sorted-deals.png) — GET items/Opportunities?sort=amount returned HTTP 200
+- [Empty-page](assessment-02-backend/screenshots/Empty-page.png) — GET items/Companies?page=2 returned HTTP 200
+- [Second-page](assessment-02-backend/screenshots/Second-page.png) — GET items/Leads?page=2 returned HTTP 200
+- [Swagger-login](assessment-13-api-documentation/screenshots/Swagger-login.png) — Interactive POST contract for /login
+- [Swagger-items](assessment-13-api-documentation/screenshots/Swagger-items.png) — Interactive POST contract for /items
+- [Swagger-relationships](assessment-13-api-documentation/screenshots/Swagger-relationships.png) — Interactive POST contract for /relationships
+- [Swagger-import](assessment-13-api-documentation/screenshots/Swagger-import.png) — Interactive POST contract for /import
+- [Swagger-events](assessment-13-api-documentation/screenshots/Swagger-events.png) — Interactive POST contract for /events

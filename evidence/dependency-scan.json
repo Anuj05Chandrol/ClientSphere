@@ -1,0 +1,26 @@
+{
+  "PyPI": {
+    "source": {
+      "url": "https://storage.googleapis.com/osv-vulnerabilities/PyPI/all.zip",
+      "size": 38718050,
+      "modified": "Wed, 16 Dec 2026 17:18:39 GMT",
+      "checked": "2026-12-16 18:29:30.543951+00:00",
+      "entries": 27284
+    },
+    "packageVersions": 37,
+    "matches": [],
+    "manualReview": []
+  },
+  "npm": {
+    "source": {
+      "url": "https://storage.googleapis.com/osv-vulnerabilities/npm/all.zip",
+      "size": 224504448,
+      "modified": "Wed, 16 Dec 2026 17:33:44 GMT",
+      "checked": "2026-12-16 18:30:20.831634+00:00",
+      "entries": 234489
+    },
+    "packageVersions": 514,
+    "matches": [],
+    "manualReview": []
+  }
+}

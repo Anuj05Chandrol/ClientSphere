@@ -1,0 +1,131 @@
+[
+  {
+    "name": "Login",
+    "passes": 19,
+    "incomplete": 0,
+    "violations": [
+      {
+        "id": "document-title",
+        "impact": "serious",
+        "description": "Documents must have <title> element to aid in navigation",
+        "count": 1,
+        "example": "Fix any of the following:\n  Document does not have a non-empty <title> element",
+        "target": [
+          "html"
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Overview",
+    "passes": 18,
+    "incomplete": 0,
+    "violations": [
+      {
+        "id": "color-contrast",
+        "impact": "serious",
+        "description": "Elements must meet minimum color contrast ratio thresholds",
+        "count": 7,
+        "example": "Fix any of the following:\n  Element has insufficient color contrast of 3.2 (foreground color: #7992af, background color: #ffffff, font size: 8.3pt (11px), font weight: normal). Expected contrast ratio of 4.5:1",
+        "target": [
+          ".line:nth-child(2) > small"
+        ]
+      },
+      {
+        "id": "document-title",
+        "impact": "serious",
+        "description": "Documents must have <title> element to aid in navigation",
+        "count": 1,
+        "example": "Fix any of the following:\n  Document does not have a non-empty <title> element",
+        "target": [
+          "html"
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Leads",
+    "passes": 23,
+    "incomplete": 0,
+    "violations": [
+      {
+        "id": "document-title",
+        "impact": "serious",
+        "description": "Documents must have <title> element to aid in navigation",
+        "count": 1,
+        "example": "Fix any of the following:\n  Document does not have a non-empty <title> element",
+        "target": [
+          "html"
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Pipeline",
+    "passes": 20,
+    "incomplete": 0,
+    "violations": [
+      {
+        "id": "document-title",
+        "impact": "serious",
+        "description": "Documents must have <title> element to aid in navigation",
+        "count": 1,
+        "example": "Fix any of the following:\n  Document does not have a non-empty <title> element",
+        "target": [
+          "html"
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Import",
+    "passes": 20,
+    "incomplete": 1,
+    "violations": [
+      {
+        "id": "document-title",
+        "impact": "serious",
+        "description": "Documents must have <title> element to aid in navigation",
+        "count": 1,
+        "example": "Fix any of the following:\n  Document does not have a non-empty <title> element",
+        "target": [
+          "html"
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Settings",
+    "passes": 21,
+    "incomplete": 1,
+    "violations": [
+      {
+        "id": "document-title",
+        "impact": "serious",
+        "description": "Documents must have <title> element to aid in navigation",
+        "count": 1,
+        "example": "Fix any of the following:\n  Document does not have a non-empty <title> element",
+        "target": [
+          "html"
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Import-history",
+    "passes": 18,
+    "incomplete": 1,
+    "violations": [
+      {
+        "id": "document-title",
+        "impact": "serious",
+        "description": "Documents must have <title> element to aid in navigation",
+        "count": 1,
+        "example": "Fix any of the following:\n  Document does not have a non-empty <title> element",
+        "target": [
+          "html"
+        ]
+      }
+    ]
+  }
+]

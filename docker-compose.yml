@@ -1,0 +1,61 @@
+x-node: &node
+  build: .
+  restart: on-failure
+services:
+  db:
+    image: postgres:16-alpine
+    restart: on-failure
+    environment:
+      POSTGRES_PASSWORD: ${DB_PASSWORD:?set DB_PASSWORD}
+    volumes: ["./postgres-data:/var/lib/postgresql/data"]
+    healthcheck:
+      test: ["CMD","pg_isready","-U","postgres"]
+      interval: 5s
+      retries: 15
+  redis:
+    image: redis:7-alpine
+    restart: on-failure
+    healthcheck:
+      test: ["CMD","redis-cli","ping"]
+      interval: 5s
+  intelligence:
+    build:
+      context: .
+      dockerfile: Python.Dockerfile
+    restart: on-failure
+    healthcheck:
+      test: ["CMD","/app/.venv/bin/python3","-c","import urllib.request; urllib.request.urlopen('http://localhost:8100/openapi.json')"]
+      interval: 5s
+  api:
+    <<: *node
+    environment: &env
+      DATABASE_URL: postgres://postgres:${DB_PASSWORD}@db/postgres
+      INTELLIGENCE: http://intelligence:8100/
+      WEBHOOK_KEY: ${WEBHOOK_KEY:-}
+    depends_on:
+      db: {condition: service_healthy}
+      intelligence: {condition: service_healthy}
+    healthcheck:
+      test: ["CMD","node","-e","fetch('http://127.0.0.1:4100/api/v1/health').then(r=>process.exit(r.ok?0:1))"]
+      interval: 5s
+  worker:
+    <<: *node
+    environment: *env
+    command: ["node","--import","tsx","backend/worker.ts"]
+    healthcheck:
+      test: ["CMD","node","-e","if(Date.now()-require('fs').statSync('/tmp/worker-ready').mtimeMs>20000)process.exit(1)"]
+      interval: 10s
+    depends_on:
+      api: {condition: service_healthy}
+      redis: {condition: service_healthy}
+  web:
+    <<: *node
+    command: ["node","node_modules/next/dist/bin/next","dev","--webpack","-H","0.0.0.0"]
+    environment: {API_HOST: "api"}
+    ports: ["127.0.0.1:3000:3000"]
+    healthcheck:
+      test: ["CMD","node","-e","fetch('http://127.0.0.1:3000').then(r=>process.exit(r.ok?0:1))"]
+      interval: 15s
+    depends_on:
+      api: {condition: service_healthy}
+

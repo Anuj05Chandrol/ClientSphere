@@ -1,0 +1,92 @@
+{
+  "tenants": [
+    {
+      "tenant": 1,
+      "count": 10110
+    },
+    {
+      "tenant": 2,
+      "count": 10000
+    }
+  ],
+  "seconds": 300.0633822,
+  "requests": 11330,
+  "concurrency": 8,
+  "pages": 11320,
+  "p50ms": 40,
+  "p95ms": 63,
+  "p99ms": 71,
+  "snapshots": [
+    {
+      "tenant": 1,
+      "ms": 314,
+      "bytes": 3156513,
+      "transferBytes": 123244,
+      "encoding": "gzip"
+    },
+    {
+      "tenant": 2,
+      "ms": 304,
+      "bytes": 3119171,
+      "transferBytes": 120637,
+      "encoding": "gzip"
+    },
+    {
+      "tenant": 1,
+      "ms": 300,
+      "bytes": 3166319,
+      "transferBytes": 124070,
+      "encoding": "gzip"
+    },
+    {
+      "tenant": 2,
+      "ms": 327,
+      "bytes": 3119192,
+      "transferBytes": 120629,
+      "encoding": "gzip"
+    },
+    {
+      "tenant": 1,
+      "ms": 352,
+      "bytes": 3166319,
+      "transferBytes": 124057,
+      "encoding": "gzip"
+    },
+    {
+      "tenant": 2,
+      "ms": 357,
+      "bytes": 3119192,
+      "transferBytes": 120639,
+      "encoding": "gzip"
+    },
+    {
+      "tenant": 1,
+      "ms": 380,
+      "bytes": 3166319,
+      "transferBytes": 124059,
+      "encoding": "gzip"
+    },
+    {
+      "tenant": 2,
+      "ms": 300,
+      "bytes": 3119192,
+      "transferBytes": 120603,
+      "encoding": "gzip"
+    },
+    {
+      "tenant": 1,
+      "ms": 316,
+      "bytes": 3166319,
+      "transferBytes": 124078,
+      "encoding": "gzip"
+    },
+    {
+      "tenant": 2,
+      "ms": 281,
+      "bytes": 3119279,
+      "transferBytes": 120635,
+      "encoding": "gzip"
+    }
+  ],
+  "failures": []
+}

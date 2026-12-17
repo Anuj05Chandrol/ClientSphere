@@ -1,0 +1,3 @@
+Staged { name: 'Fixture', migrated: 'retired_key' }
+Failed smoke fixture { name: 'Injected regression', migrated: 'retired_key' }
+Recovered baseline { name: 'Fixture', migrated: null }

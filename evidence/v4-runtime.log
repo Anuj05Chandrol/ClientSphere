@@ -1,0 +1,104 @@
+
+D:\Ayush\Assessment 6>node run.mjs 
+INFO:     Started server process [16344]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:8100 (Press CTRL+C to quit)
+Ready
+▲ Next.js 16.5.2 (webpack)
+- Local:         http://127.0.0.1:3000
+- Network:       http://127.0.0.1:3000
+- Environments: .env
+✓ Ready in 816ms
+✓ Running next.config.mjs took 29ms
+
+INFO:     127.0.0.1:61354 - "POST /forecast HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61355 - "POST /priority HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61354 - "POST /forecast HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61355 - "POST /priority HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61354 - "POST /forecast HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61355 - "POST /priority HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61354 - "POST /forecast HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61355 - "POST /priority HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61354 - "POST /preview HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61355 - "POST /preview HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61354 - "POST /preview HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61354 - "POST /forecast HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61355 - "POST /priority HTTP/1.1" 200 OK
+ GET / 200 in 396ms (next.js: 226ms, application-code: 170ms)
+{"id":"12000aeb-896f-41bd-a6c7-04c2c16dc8cf","path":"/login","status":200}
+INFO:     127.0.0.1:55362 - "POST /forecast HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55363 - "POST /priority HTTP/1.1" 200 OK
+{"id":"bc832302-8259-4c01-8f9b-8105127bb337","path":"/workspace","status":200}
+{"id":"ef75411a-80b5-4c83-8291-3c546322bc1a","path":"/logout","status":200}
+ GET / 200 in 192ms (next.js: 81ms, application-code: 111ms)
+{"id":"0e922e94-2ac3-4f53-96cd-012fe5fe113c","path":"/login","status":200}
+INFO:     127.0.0.1:54641 - "POST /forecast HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54642 - "POST /priority HTTP/1.1" 200 OK
+{"id":"a9ea7c02-42be-4374-8a77-0e44ddc614ee","path":"/workspace","status":200}
+{"id":"66011fb4-6eb9-4e09-9137-5ac6eab7a231","path":"/logout","status":200}
+INFO:     127.0.0.1:54671 - "POST /forecast HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54672 - "POST /priority HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54671 - "POST /forecast HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54672 - "POST /priority HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54671 - "POST /forecast HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54672 - "POST /priority HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54671 - "POST /forecast HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54672 - "POST /priority HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54671 - "POST /forecast HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54672 - "POST /priority HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54671 - "POST /forecast HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54672 - "POST /priority HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54671 - "POST /forecast HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54672 - "POST /priority HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54671 - "POST /forecast HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54672 - "POST /priority HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54671 - "POST /preview HTTP/1.1" 422 Unprocessable Entity
+INFO:     127.0.0.1:54671 - "POST /preview HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54671 - "POST /preview HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54671 - "POST /forecast HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54672 - "POST /priority HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54671 - "POST /forecast HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54672 - "POST /priority HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54671 - "POST /forecast HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54672 - "POST /priority HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54742 - "POST /forecast HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54762 - "POST /forecast HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54763 - "POST /priority HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54762 - "POST /forecast HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54763 - "POST /priority HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54762 - "POST /forecast HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54763 - "POST /priority HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54762 - "POST /preview HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54762 - "POST /forecast HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54763 - "POST /priority HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54762 - "POST /forecast HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54763 - "POST /priority HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54833 - "POST /forecast HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54833 - "POST /forecast HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54842 - "POST /priority HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54833 - "POST /preview HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54833 - "POST /preview HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54880 - "POST /forecast HTTP/1.1" 200 OK
+{"id":"43bb9ca9-493a-4169-838f-d8ea0377fe6f","path":"/health","status":200}
+INFO:     127.0.0.1:54892 - "POST /forecast HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54893 - "POST /priority HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54892 - "POST /forecast HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54893 - "POST /priority HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54892 - "POST /forecast HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54893 - "POST /priority HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54892 - "POST /forecast HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54893 - "POST /priority HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54892 - "POST /preview HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54893 - "POST /preview HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54892 - "POST /preview HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54892 - "POST /forecast HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54893 - "POST /priority HTTP/1.1" 200 OK
+⚠ Found a change in next.config.mjs. Restarting the server to apply the changes...
+▲ Next.js 16.5.2 (webpack)
+- Local:         http://127.0.0.1:3000
+- Network:       http://127.0.0.1:3000
+- Environments: .env
+✓ Ready in 729ms
+✓ Running next.config.mjs took 22ms
+

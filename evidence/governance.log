@@ -1,0 +1,162 @@
+{"id":"e7a2a085-3cbc-41ba-886a-3d83f7823738","path":"/login","status":200}
+{"id":"8a602357-d271-4875-b5e9-c6054c7f1a9d","path":"/login","status":200}
+{"id":"fa849bec-722f-4fad-b462-58065eb0dbbd","path":"/login","status":200}
+{"id":"74122a6d-ada4-464e-8233-e554439c452a","path":"/login","status":200}
+{"id":"2d3e8862-5e90-4020-a31a-139b623d199d","path":"/workspace","status":200}
+{"id":"e0a4e901-5845-41a7-89f9-42a4d2ed0ca9","path":"/settings","status":200}
+{"id":"14c6069d-090d-4604-b6dd-a9ee67ec7958","path":"/workspace","status":200}
+{"id":"7a710c25-5098-4d9e-9569-5c3560f3b899","path":"/items/1","status":403}
+{"id":"5d97d369-569b-4370-8388-5a610d638d23","path":"/settings","status":200}
+{"id":"dcf22988-c36f-41a5-aa41-6ba2ffc97f70","path":"/items/1","status":200}
+{"id":"2b6417e3-a83b-46f7-acee-0b5673fde21e","path":"/workspace","status":200}
+{"id":"be365792-12fa-4af6-9ee9-3e2531ae669d","path":"/settings","status":200}
+{"id":"c2816be0-6bac-423a-a23c-69dddf40be35","path":"/workspace","status":200}
+{"id":"f28be19f-5921-42cf-a924-492c497937bb","path":"/settings","status":404}
+✔ team reader, editor and revocation respect tenant boundaries (331.796ms)
+{"id":"90451d06-886c-4f15-a31d-57c562896abb","path":"/items","status":200}
+{"id":"518c3a6f-dcba-43b0-bf36-291713a6f6be","path":"/settings","status":200}
+{"id":"21b880d1-e4fc-4eaf-bfa8-a31e3931da44","path":"/items","status":403}
+{"id":"ce2aba78-e0b8-4d2b-8d08-dd6d57ea6498","path":"/items/244","status":403}
+{"id":"47101a96-f17e-4cf2-aa2e-06c89a7a656e","path":"/items/244","status":403}
+{"id":"6ed3926e-b168-47a3-a85c-3cf6fdffd511","path":"/settings","status":200}
+✔ resource denial blocks create, update and delete (21.1938ms)
+{"id":"5f1c71f6-4acb-427a-b6ba-1952c424b1a3","path":"/import","status":200}
+{"id":"b44f21d6-f6a8-4117-ba2c-69d28e508ffa","path":"/import","status":200}
+{"id":"5514beff-7f24-4965-8e9e-6e925975aca9","path":"/import","status":409}
+{"id":"97bc6493-82c3-4200-8cdf-cb93b710e375","path":"/imports","status":200}
+{"id":"86d53691-3abb-478a-abd9-5eafa119947c","path":"/imports/1","status":404}
+{"id":"d1acf0a4-f493-485f-af07-164cb6606cf9","path":"/imports/1","status":403}
+{"id":"7bc76d87-bd18-4e6a-9db3-0d03c82a8885","path":"/imports/1","status":200}
+{"id":"fef6ff67-d471-4b2c-bc02-238bf3fda2b6","path":"/imports/1","status":409}
+{"id":"51b843a3-bf69-4bda-9b90-c4970b6100c2","path":"/imports/1","status":403}
+{"id":"88c3b17f-bca6-41bf-b6b4-dadcf6434104","path":"/imports/1","status":200}
+✔ concurrent import replay, stale rename and tenant-safe removal (70.9152ms)
+{"id":"b0644e9d-3a08-45bd-8864-8bd99d3588a3","path":"/login","status":200}
+{"id":"de0c69db-ab93-4af5-a9d6-a16ebfd87393","path":"/workspace","status":200}
+✔ masked notes and directory never returned to support (66.4911ms)
+{"id":"f2c85b45-70c3-437e-b9b0-92913e767ed9","path":"/settings","status":200}
+{"id":"e1754c8e-383f-4176-ba8d-3631f713cf04","path":"/relationships","status":403}
+✔ read only managers cannot change relationship edges (8.1614ms)
+{"id":"7b3cbb39-404e-40a5-8a1a-8eb1e4e5900f","path":"/items","status":200}
+{"id":"afd12e62-05f1-451c-8b34-5516b3b69676","path":"/items","status":200}
+{"id":"11e2a4d0-32a1-4fdb-958f-1b52cfde8cf5","path":"/items/248","status":200}
+{"id":"3f37f8d7-33e8-4fcc-baf8-e7bab90efa3e","path":"/items","status":409}
+{"id":"9251b8ec-da00-4a13-a2d0-e940fcc76c30","path":"/import","status":409}
+✔ retired idempotency keys prevent resurrection after deletion (26.0236ms)
+{"id":"e3b4f4a4-8e8c-40e0-bb63-694f2fff9517","path":"/import","status":200}
+{"id":"587e10ec-f883-49e7-b2bf-b4428d23c0ba","path":"/workspace","status":200}
+{"id":"cb5ddbad-52d1-4b86-a5b0-6a5ae978c6d2","path":"/settings","status":404}
+{"id":"57d4615f-9643-4d65-8403-823687df8315","path":"/settings","status":409}
+{"id":"099aba0e-4d5e-43f9-aba4-50a3415d74a3","path":"/settings","status":200}
+{"id":"d682eb3f-e49f-4b1a-982d-769a8010fc7e","path":"/settings","status":404}
+✔ duplicate field merge is scoped, version checked and atomic (112.4079ms)
+{"id":"75e63e29-6827-4a98-96ff-30d78e0ca87c","path":"/items/Leads","status":200}
+{"id":"e5c68b65-0fee-4131-9763-4bfa6d977ccd","path":"/items/Leads","status":200}
+{"id":"749c4d42-6031-419d-92e6-156e1bd77ec6","path":"/items/Leads","status":200}
+{"id":"6886f354-4aca-45fe-91bf-31fb742c7e31","path":"/items/Leads","status":200}
+{"id":"798c8ef7-d3bb-41a8-a114-0f5815495cfe","path":"/items/Leads","status":200}
+{"id":"5da7fede-3f4c-425c-b271-b11d73164842","path":"/items/Leads","status":200}
+{"id":"a541be0d-7413-4565-97a3-159e2a93f957","path":"/items/Leads","status":200}
+{"id":"f03c695e-9d67-4d49-980d-500220b93439","path":"/items/Leads","status":200}
+{"id":"3b821b87-a2c7-46ac-8ddb-4e9948fc9157","path":"/items/Leads","status":200}
+{"id":"8ef32e06-fdcf-4481-80ab-50dfe6310201","path":"/items/Leads","status":200}
+{"id":"932cb669-35af-4c09-bac2-f76909f6bb4e","path":"/items/Leads","status":200}
+{"id":"fd18af96-923f-4309-aab9-e06fb3220c13","path":"/items/Leads","status":200}
+{"id":"5551ed32-98eb-400c-a829-3216c652385e","path":"/items/Leads","status":200}
+{"id":"f8bc9e7e-7ff4-4ff7-a537-f7e1328a20e8","path":"/items/Leads","status":200}
+{"id":"43e30d28-3236-4112-abb7-fc89b82f673c","path":"/items/Leads","status":200}
+{"id":"c4fca4b0-5af0-420a-8a3c-7fba6990f339","path":"/items/Leads","status":200}
+{"id":"e0e39c39-8568-451d-a71d-325eabdda6db","path":"/items/Leads","status":200}
+{"id":"16053b05-773f-4e2f-8987-07b6d16412f4","path":"/items/Leads","status":200}
+{"id":"bb81fcb2-89af-4629-9460-20e24ed917da","path":"/items/Leads","status":200}
+{"id":"99a4583d-b9df-4079-b129-abf56fd610a8","path":"/items/Leads","status":200}
+{"id":"3bb20c16-2489-43bb-8ae2-6d654af45ea8","path":"/items/Leads","status":200}
+{"id":"dda66941-c4ed-4515-8043-9ca268fe2b16","path":"/items/Leads","status":200}
+{"id":"f306e9ae-7d9c-4859-b80f-75a433869fd0","path":"/items/Leads","status":200}
+{"id":"ba16ccdb-0368-428d-a7a8-4df1b39a47f6","path":"/items/Leads","status":200}
+{"id":"522585d4-6c1b-4a3b-8646-42e6f1888dfd","path":"/items/Leads","status":200}
+{"id":"44d94ea0-e6c4-4176-a727-4d5909a322dd","path":"/items/Leads","status":200}
+{"id":"5c3258ce-e0bd-4c40-bc5f-5d85472694f0","path":"/items/Leads","status":200}
+{"id":"05774611-1998-49ee-ac14-7acde95b42c0","path":"/items/Leads","status":200}
+{"id":"d15135d7-d89a-40d5-b4a6-b9cbe8aab045","path":"/items/Leads","status":200}
+{"id":"4c254efc-618c-4dfe-9342-82b5c5ccdebd","path":"/items/Leads","status":200}
+{"id":"3d89837d-6c90-4b9a-ba9e-394854cd34fa","path":"/items/Leads","status":200}
+{"id":"92f0ad1c-e6cb-4628-9603-d36dc2980f88","path":"/items/Leads","status":200}
+{"id":"9ecc9151-5188-4074-8c41-6e9f4fb1f72c","path":"/items/Leads","status":200}
+{"id":"c5e9cac9-7baf-446c-a2c7-26ede6e8568c","path":"/items/Leads","status":200}
+{"id":"e504b71f-d334-4f7d-b87c-39345bfb0e50","path":"/items/Leads","status":200}
+{"id":"d5bebe60-527d-4fa3-9e74-f89e7af86336","path":"/items/Leads","status":200}
+{"id":"d58c47c6-2c62-4262-ad2f-f0c4aafe722d","path":"/items/Leads","status":200}
+{"id":"b17f9d38-9025-4ff3-bdab-f58829535f2f","path":"/items/Leads","status":200}
+{"id":"e8c85f91-cbd4-4e09-983f-5c8f5c9e1556","path":"/items/Leads","status":200}
+{"id":"b6dec156-b006-4ce5-bfb1-13b575b9e5dd","path":"/items/Leads","status":200}
+{"id":"f4e3b206-d849-444c-af59-bf9a8ac0c6ca","path":"/items/Leads","status":200}
+{"id":"988d2334-9c6c-46fa-9a38-814f57539779","path":"/items/Leads","status":200}
+{"id":"cfbc18a2-5d24-4cd7-821c-930a2ca32287","path":"/items/Leads","status":200}
+{"id":"a1d628a1-9ab1-4e8c-911d-0a2e47b53dab","path":"/items/Leads","status":200}
+{"id":"feb1bb40-5a04-4a2f-b6a4-7548877d3e0f","path":"/items/Leads","status":200}
+{"id":"223f0df9-f419-4683-94cc-ce30295127aa","path":"/items/Leads","status":200}
+{"id":"39e74aa9-3723-49a9-90a8-e6e57f9a72f7","path":"/items/Leads","status":200}
+{"id":"d7599c56-438c-4af7-986f-31b09cd5b6ca","path":"/items/Leads","status":200}
+{"id":"5a1182bc-13c7-4756-9d02-b413bb23a778","path":"/items/Leads","status":200}
+{"id":"7a689d58-e6ea-4214-a2c1-b82cb227fae9","path":"/items/Leads","status":200}
+{"id":"998532c4-668f-4c35-b25e-492f8b8e3d03","path":"/items/Leads","status":200}
+{"id":"c643833e-eaa9-416e-8642-fe0e3796e260","path":"/items/Leads","status":200}
+{"id":"98b5a1fd-3f85-409a-919b-f14e23daee59","path":"/items/Leads","status":200}
+{"id":"450cef67-fb51-4d63-acaf-06df92fdc38d","path":"/items/Leads","status":200}
+{"id":"ef284c2f-e195-407d-a25f-addd757f8e0d","path":"/items/Leads","status":200}
+{"id":"6b74b481-23c0-463c-93fc-b77454f50929","path":"/items/Leads","status":200}
+{"id":"a0c91e04-d3b0-42cd-8998-cd6b1ff545e0","path":"/items/Leads","status":200}
+{"id":"c946f361-8c82-42ea-96ad-55cb1e757556","path":"/items/Leads","status":200}
+{"id":"985f6336-b38a-44ae-8f07-99a9c96df18e","path":"/items/Leads","status":200}
+{"id":"522daffd-28c4-45b8-95a2-7b3d73fb4d8c","path":"/items/Leads","status":200}
+{"id":"12eebab2-e351-4ef4-8029-ad104225f54c","path":"/items/Leads","status":200}
+{"id":"c0866eea-8b6a-4167-852f-460a81c1ce72","path":"/items/Leads","status":200}
+{"id":"2eda4e18-af55-4569-a24d-a05b422eb96a","path":"/items/Leads","status":200}
+{"id":"b19c513e-01a5-4a85-9f06-54045d24371e","path":"/items/Leads","status":200}
+{"id":"4ce3ab18-91c8-4029-8066-ec24075e9693","path":"/items/Leads","status":200}
+{"id":"629cba19-68bb-4ace-a6df-b7b1242788fc","path":"/items/Leads","status":200}
+{"id":"fbdf3d86-20f5-40fd-b51b-a526de9be4bc","path":"/items/Leads","status":200}
+{"id":"dbf0486a-f89c-456e-80a4-195a3e52951d","path":"/items/Leads","status":200}
+{"id":"bdb9a31e-41c7-4143-bd87-3c6baf3eab54","path":"/items/Leads","status":200}
+{"id":"b17ec905-93e9-43ac-96b5-a80bddc414a8","path":"/items/Leads","status":200}
+{"id":"5e7a3f6b-dc75-42d7-8b07-9a30102f45c9","path":"/items/Leads","status":200}
+{"id":"0337faec-9fee-4c63-9913-2c460efbbf9e","path":"/items/Leads","status":200}
+{"id":"56552648-5b5d-4603-add3-a7c8100ec04a","path":"/items/Leads","status":200}
+{"id":"53bfa7f0-a9d8-4ab8-9cd2-103756b8f251","path":"/items/Leads","status":200}
+{"id":"f4989e16-286c-466d-8750-10db9753cc46","path":"/items/Leads","status":200}
+{"id":"aa9923d5-ad4e-4efa-8bff-d3f6223a894b","path":"/items/Leads","status":200}
+{"id":"aea4d2b2-838d-4595-be61-bd5d463fac8b","path":"/items/Leads","status":200}
+{"id":"7dd61b5a-0671-4388-8ade-8e954ce822cc","path":"/items/Leads","status":200}
+{"id":"c769706d-6788-42c8-a093-31bf0a3b7ec0","path":"/items/Leads","status":200}
+{"id":"8d60409f-9be2-42bf-8dd5-0a048951e5a8","path":"/items/Leads","status":200}
+{"id":"ae07f2ed-0000-4150-9e50-aa70bb4a2536","path":"/items/Leads","status":200}
+{"id":"0528c2fe-db64-4456-a4c0-6798a6ca968d","path":"/items/Leads","status":200}
+{"id":"b24a11c8-d4c6-41ba-a7d6-7f17794c810f","path":"/items/Leads","status":200}
+{"id":"faf470fa-0fb5-411b-8435-34876a61cdf0","path":"/items/Leads","status":200}
+{"id":"0757b2a9-b1be-4d28-a0c7-a40396ca853f","path":"/items/Leads","status":200}
+{"id":"eec5d96c-32e3-4fab-84fd-5acc2ce5bc9d","path":"/items/Leads","status":200}
+{"id":"0f9baa08-1635-424a-bc89-d00d626fd9db","path":"/items/Leads","status":200}
+{"id":"62ec7b0d-b911-40cf-8b25-989b93b8faf0","path":"/items/Leads","status":200}
+{"id":"76a52f3a-902d-400c-9915-309962eea31a","path":"/items/Leads","status":200}
+{"id":"bef275e2-a239-4b9d-a5df-c9e6303ec03e","path":"/items/Leads","status":200}
+{"id":"41315a8f-8811-45af-82dc-dba30807986b","path":"/items/Leads","status":200}
+{"id":"80cbf92d-a692-4b29-a0fa-dee72816aabc","path":"/items/Leads","status":200}
+{"id":"f94439ec-72bc-4095-a00e-f1dd3edc8ba7","path":"/items/Leads","status":200}
+{"id":"980356e0-7a5a-4966-8eb3-9e71b3ece36b","path":"/items/Leads","status":200}
+{"id":"b6f4016c-08f4-4e0a-a446-250c7e14358d","path":"/items/Leads","status":200}
+{"id":"a654039c-c864-4905-bbc8-20d40fd8d88d","path":"/items/Leads","status":200}
+{"id":"fd56f03e-3b59-49d6-a6fb-b9a759b4701f","path":"/items/Leads","status":200}
+{"id":"6f4a173e-a5f5-4fb9-86a9-f5cd8ac0fa9d","path":"/items/Leads","status":200}
+{"id":"2aa0a4c1-e5cc-4bbf-849d-2eed003c6047","path":"/items/Leads","status":200}
+{"id":"917e5119-8a0e-4403-8597-27657a22fe4d","path":"/items/Leads","status":200}
+100 filtered reads in ms 311.56100000000015
+✔ parallel list load with tenant checks (312.5105ms)
+ℹ tests 8
+ℹ suites 0
+ℹ pass 8
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 3173.269

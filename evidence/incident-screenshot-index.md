@@ -1,0 +1,16 @@
+- [Routing-before](assessment-15-incidents/screenshots/Routing-before.png) — Lead assigned to the West representative
+- [Routing-after](assessment-15-incidents/screenshots/Routing-after.png) — Next lead assigned to East after rule correction
+- [Active-rules](assessment-07-automation/screenshots/Active-rules.png) — Assignment and call rules
+- [Pending-action](assessment-07-automation/screenshots/Pending-action.png) — Scheduled follow-up before fault injection
+- [Retry-limit](assessment-15-incidents/screenshots/Retry-limit.png) — Job failed after three forced due times
+- [Recovered](assessment-15-incidents/screenshots/Recovered.png) — Manual retry produced Complete
+- [Recovered-task](assessment-07-automation/screenshots/Recovered-task.png) — Follow-up task generated once
+- [Workflow-audit](assessment-07-automation/screenshots/Workflow-audit.png) — Execution and retry audit trail
+- [Deal-value](assessment-03-database/screenshots/Deal-value.png) — New opportunity in a valid pipeline
+- [Team and field](assessment-03-database/screenshots/Team-and-field.png) — Custom territory and explicit opportunity membership
+- [Related-call](assessment-03-database/screenshots/Related-call.png) — Call linked to a contact in timeline
+- [Gross-and-weighted](assessment-15-incidents/screenshots/Gross-and-weighted.png) — Gross and probability-adjusted totals by owner
+- [Weighted-stages](assessment-15-incidents/screenshots/Weighted-stages.png) — Forecast using weighted stages
+- [Match-review](assessment-05-python-processing/screenshots/Match-review.png) — Newly imported duplicate candidate
+- [Field selection](assessment-05-python-processing/screenshots/Field-selection.png) — User selects only the phone update
+- [Query comparison](assessment-15-incidents/screenshots/Query-comparison.png) — Isolated diagnostic endpoint showing measured SQL counts and durations

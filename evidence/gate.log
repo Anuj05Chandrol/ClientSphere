@@ -1,0 +1,10 @@
+Checking formatting...
+All matched files use Prettier code style!
+[main]	INFO	profile include tests: None
+[main]	INFO	profile exclude tests: None
+[main]	INFO	cli include tests: None
+[main]	INFO	cli exclude tests: None
+[main]	INFO	running on Python 3.11.0
+[text]	INFO	Text output written to file: evidence\security.txt
+Tests passed
+Quality checks passed

@@ -1,0 +1,53 @@
+Collecting fastapi==0.168.1
+  Downloading fastapi-0.168.1-py3-none-any.whl (164 kB)
+     -------------------------------------- 164.3/164.3 kB 5.0 MB/s eta 0:00:00
+Collecting uvicorn==0.58.0
+  Downloading uvicorn-0.58.0-py3-none-any.whl (89 kB)
+     ---------------------------------------- 89.6/89.6 kB ? eta 0:00:00
+Collecting starlette>=1.6.0
+  Downloading starlette-1.10.0-py3-none-any.whl (80 kB)
+     ---------------------------------------- 80.6/80.6 kB ? eta 0:00:00
+Collecting anyio>=4.1.0
+  Downloading anyio-4.16.0-py3-none-any.whl (134 kB)
+     ---------------------------------------- 134.5/134.5 kB ? eta 0:00:00
+Collecting pydantic>=2.9.0
+  Downloading pydantic-2.14.4-py3-none-any.whl (494 kB)
+     -------------------------------------- 494.9/494.9 kB 1.4 MB/s eta 0:00:00
+Collecting typing-extensions>=4.13.0
+  Downloading typing_extensions-4.16.0-py3-none-any.whl (45 kB)
+     ---------------------------------------- 45.6/45.6 kB ? eta 0:00:00
+Collecting typing-inspection>=0.4.2
+  Downloading typing_inspection-0.4.5-py3-none-any.whl (14 kB)
+Collecting annotated-doc>=0.0.2
+  Downloading annotated_doc-0.0.7-py3-none-any.whl (5.3 kB)
+Collecting opentelemetry-api>=1.44.0
+  Downloading opentelemetry_api-1.46.1-py3-none-any.whl (65 kB)
+     ---------------------------------------- 65.4/65.4 kB ? eta 0:00:00
+Collecting click>=7.0
+  Downloading click-8.5.1-py3-none-any.whl (126 kB)
+     ---------------------------------------- 126.2/126.2 kB ? eta 0:00:00
+Collecting h11>=0.8
+  Downloading h11-0.16.0-py3-none-any.whl (37 kB)
+Collecting idna>=2.8
+  Downloading idna-3.22-py3-none-any.whl (70 kB)
+     ---------------------------------------- 70.7/70.7 kB ? eta 0:00:00
+Collecting annotated-types>=0.6.0
+  Downloading annotated_types-0.8.0-py3-none-any.whl (13 kB)
+Collecting pydantic-core==2.50.5
+  Downloading pydantic_core-2.50.5-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.whl (2.3 MB)
+     ---------------------------------------- 2.3/2.3 MB 4.6 MB/s eta 0:00:00
+Saved d:\ayush\assessment 6\.linux\wheels\fastapi-0.168.1-py3-none-any.whl
+Saved d:\ayush\assessment 6\.linux\wheels\uvicorn-0.58.0-py3-none-any.whl
+Saved d:\ayush\assessment 6\.linux\wheels\annotated_doc-0.0.7-py3-none-any.whl
+Saved d:\ayush\assessment 6\.linux\wheels\anyio-4.16.0-py3-none-any.whl
+Saved d:\ayush\assessment 6\.linux\wheels\click-8.5.1-py3-none-any.whl
+Saved d:\ayush\assessment 6\.linux\wheels\h11-0.16.0-py3-none-any.whl
+Saved d:\ayush\assessment 6\.linux\wheels\opentelemetry_api-1.46.1-py3-none-any.whl
+Saved d:\ayush\assessment 6\.linux\wheels\pydantic-2.14.4-py3-none-any.whl
+Saved d:\ayush\assessment 6\.linux\wheels\pydantic_core-2.50.5-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.whl
+Saved d:\ayush\assessment 6\.linux\wheels\starlette-1.10.0-py3-none-any.whl
+Saved d:\ayush\assessment 6\.linux\wheels\typing_extensions-4.16.0-py3-none-any.whl
+Saved d:\ayush\assessment 6\.linux\wheels\typing_inspection-0.4.5-py3-none-any.whl
+Saved d:\ayush\assessment 6\.linux\wheels\annotated_types-0.8.0-py3-none-any.whl
+Saved d:\ayush\assessment 6\.linux\wheels\idna-3.22-py3-none-any.whl
+Successfully downloaded fastapi uvicorn annotated-doc anyio click h11 opentelemetry-api pydantic pydantic-core starlette typing-extensions typing-inspection annotated-types idna

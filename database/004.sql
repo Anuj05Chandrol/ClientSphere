@@ -1,0 +1,10 @@
+create table team_access(tenant int,uid int,team text,access text not null check(access in ('reader','editor')),primary key(uid,team),foreign key(tenant,uid) references member(tenant,id),foreign key(tenant,team) references team(tenant,name));
+create table permission(tenant int references org,role text references business_role,resource text,can_write boolean not null,primary key(tenant,role,resource));
+alter table import_job add column title text not null default 'Lead import';
+alter table import_job add column version int not null default 1;
+alter table import_job add column request_key text;
+alter table import_job add column fingerprint text;
+create unique index once_per_import on import_job(uid,request_key);
+create index batch_listing on import_job(tenant,id);
+create index team_access_lookup on team_access(tenant,team,uid);
+create table integration_consent(uid int references member,kind text,enabled boolean not null,primary key(uid,kind));

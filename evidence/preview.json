@@ -1,0 +1,46 @@
+[
+  {
+    "name": "Ava Park",
+    "email": "ava@example.test",
+    "phone": "15550100198",
+    "state": "Ready",
+    "score": 75,
+    "factors": {
+      "email": 50,
+      "phone": 25
+    }
+  },
+  {
+    "name": "Ava Park",
+    "email": "ava@example.test",
+    "phone": "",
+    "state": "Duplicate",
+    "score": 50,
+    "factors": {
+      "email": 50,
+      "phone": 0
+    }
+  },
+  {
+    "name": "Invalid",
+    "email": "wrong",
+    "phone": "",
+    "state": "Invalid",
+    "score": 0,
+    "factors": {
+      "email": 0,
+      "phone": 0
+    }
+  },
+  {
+    "name": "Tom",
+    "email": "leads1@example.test",
+    "phone": "",
+    "state": "Duplicate",
+    "score": 50,
+    "factors": {
+      "email": 50,
+      "phone": 0
+    }
+  }
+]

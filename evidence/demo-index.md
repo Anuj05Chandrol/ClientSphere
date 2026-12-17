@@ -1,0 +1,8 @@
+- [Multiple-companies](assessment-03-database/screenshots/Multiple-companies.png) — Existing contact with multiple company relationships
+- [Opportunity-pipeline](assessment-03-database/screenshots/Opportunity-pipeline.png) — Opportunity detail with stage and pipeline reference
+- [Stage-drilldown](assessment-06-sales-intelligence/screenshots/Stage-drilldown.png) — Forecast chart opened a filtered opportunity list
+- [Pipeline-report](assessment-06-sales-intelligence/screenshots/Pipeline-report.png) — Owner report limited to one pipeline
+- [CSV-selected](assessment-05-python-processing/screenshots/CSV-selected.png) — Uploaded local sample with editable column mapping
+- [Adjusted-score](assessment-05-python-processing/screenshots/Adjusted-score.png) — Preview recalculated using forty phone points
+- [Builder](assessment-07-automation/screenshots/Builder.png) — Action, threshold, trigger and delay controls
+- [Service-readiness](assessment-14-deployment/screenshots/Service-readiness.png) — Live service readiness after visiting multiple modules

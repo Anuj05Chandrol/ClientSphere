@@ -1,0 +1,59 @@
+#0 building with "desktop-linux" instance using docker driver
+
+#1 [internal] load build definition from Dockerfile
+#1 DONE 0.0s
+
+#1 [internal] load build definition from Dockerfile
+#1 transferring dockerfile: 548B 0.0s done
+#1 DONE 0.0s
+
+#2 [internal] load metadata for docker.io/library/postgres:17-bookworm
+#2 DONE 0.1s
+
+#3 [internal] load .dockerignore
+#3 transferring context: 233B done
+#3 DONE 0.0s
+
+#4 [1/9] FROM docker.io/library/postgres:17-bookworm@sha256:1eff563f6c868b9b433566e9f3cf6e5c79fbd3b95bf70ec7277d376cdbfc50d7
+#4 resolve docker.io/library/postgres:17-bookworm@sha256:1eff563f6c868b9b433566e9f3cf6e5c79fbd3b95bf70ec7277d376cdbfc50d7 0.0s done
+#4 DONE 0.0s
+
+#5 [internal] load build context
+#5 transferring context: 3.01MB 2.0s done
+#5 DONE 2.0s
+
+#6 [2/9] WORKDIR /app
+#6 CACHED
+
+#7 [3/9] COPY .linux/node_modules/ node_modules/
+#7 CACHED
+
+#8 [4/9] RUN chmod +x node_modules/node-linux-x64/bin/node && ln -s /app/node_modules/node-linux-x64/bin/node /usr/local/bin/node && node --import tsx -e "require('next');require('express');require('bullmq')"
+#8 CACHED
+
+#9 [5/9] COPY package*.json ./
+#9 CACHED
+
+#10 [6/9] COPY backend backend
+#10 CACHED
+
+#11 [7/9] COPY database database
+#11 CACHED
+
+#12 [8/9] COPY app app
+#12 DONE 0.0s
+
+#13 [9/9] COPY next.config.mjs postcss.config.cjs tsconfig.json ./
+#13 DONE 0.0s
+
+#14 exporting to image
+#14 exporting layers 0.1s done
+#14 exporting manifest sha256:16915e907c634f682319200ce926757eabcf4cbac340ecb105bc4c2c6b98cb0d 0.0s done
+#14 exporting config sha256:2292ef9663772d0c4a95ca6dac61da2109d1f4d34c18967a105199a86ad3d759 0.0s done
+#14 exporting attestation manifest sha256:66a991b71bbadad87c99ff7672da01c82afceab586f75ee9cf81ab9157d4d2aa 0.0s done
+#14 exporting manifest list sha256:1f2796880280ed4107526f624b939516c673775490adaf03634c2a80da58da31 0.0s done
+#14 naming to docker.io/library/clientsphere-proof-node:local done
+#14 unpacking to docker.io/library/clientsphere-proof-node:local 0.0s done
+#14 DONE 0.2s
+
+View build details: docker-desktop://dashboard/build/desktop-linux/desktop-linux/zia9wj4pgtme5m7isljov6jc1

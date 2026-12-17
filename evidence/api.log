@@ -1,0 +1,83 @@
+{"id":"2025face-96ed-4786-9c82-0331b539fbee","path":"/login","status":200}
+{"id":"875836d3-ae3c-4b7c-85b2-2c6420e849f1","path":"/login","status":200}
+{"id":"d4af1704-87f3-4b3d-a459-4f4a640d7135","path":"/login","status":200}
+{"id":"3f5643fa-4ccb-45fb-a33d-1caad1163842","path":"/workspace","status":401}
+{"id":"d1e2f48f-c668-4fe0-b56a-97498cbcf274","path":"/login","status":200}
+{"id":"ba89652f-b82c-4094-be5b-9309e3f9f544","path":"/refresh","status":200}
+{"id":"480f38c7-4701-42c5-916a-7dbc9bfd6a56","path":"/workspace","status":401}
+{"id":"8045a938-f154-4e98-8d69-cb1f7a81bb76","path":"/logout","status":200}
+{"id":"c40bba92-0d2a-4376-ad91-e16a7fec7f67","path":"/workspace","status":401}
+✔ authentication and rotation (46.5741ms)
+{"id":"913d6962-77be-4ee7-ba60-bfdfa58494a9","path":"/workspace","status":200}
+{"id":"0cadab9f-d52e-439c-83fe-6b53dccd7f92","path":"/items/27","status":404}
+{"id":"1f1d21bb-05f7-4bd2-9766-35f35c40a109","path":"/items","status":403}
+{"id":"5fffc1bb-9519-4109-8775-4b978364ee64","path":"/workspace","status":200}
+{"id":"6a837074-5723-439b-8fec-8e2ab142141c","path":"/workspace","status":200}
+{"id":"326489d0-c437-4bb6-b11b-01c1225d0595","path":"/login","status":200}
+{"id":"79ef8a24-2c9c-407c-94a6-f89e35bd2478","path":"/workspace","status":200}
+✔ tenant and role boundaries (257.9976ms)
+{"id":"0d01da7f-3693-490c-91d6-b4ace81aeaf1","path":"/workspace","status":200}
+{"id":"7ebece99-405a-43b9-a19c-e794162b67d1","path":"/items","status":409}
+{"id":"1fc1c688-2258-4c60-a33f-90b1904e9a34","path":"/relationships","status":422}
+{"id":"9d4868a2-37cd-481e-a58a-8d31fe03eb21","path":"/workspace","status":200}
+✔ relationship integrity and duplicate contact (149.5417ms)
+{"id":"b03d476c-cccb-4ae8-b6e6-dfe50079de48","path":"/workspace","status":200}
+{"id":"0fc9dd64-13fa-4cc0-a063-1d85b1d6fce0","path":"/items/186","status":422}
+{"id":"d8d1869a-fd55-4d9c-a1f3-45f32595d5d4","path":"/items/186","status":200}
+{"id":"d90a32d4-7fa4-48d1-a8d1-cf4c00043981","path":"/items/186","status":409}
+✔ pipeline validation and stale writes (104.9731ms)
+{"id":"790b0842-9ee1-4355-907b-115e97ea3aa2","path":"/workspace","status":200}
+{"id":"1cc063f0-1855-4ebe-81e0-cca99f36b184","path":"/import","status":422}
+{"id":"46b9fb7b-e67c-4dd5-8b56-b4b1918354a2","path":"/import","status":200}
+{"id":"4c2aedd7-9a76-445e-8331-700b418944de","path":"/import","status":200}
+{"id":"c3ec531a-93e7-4e19-a766-02782da550ad","path":"/workspace","status":200}
+✔ import replay creates only one follow-up (192.8527ms)
+{"id":"20e142ed-189a-431a-9489-a0fa1fb71f93","path":"/events","status":403}
+{"id":"986a2af1-7b76-402a-bbb4-7b8506ab15c0","path":"/consent","status":200}
+{"id":"248dfa2b-f2ca-49ea-b736-0c8244c63b2e","path":"/events","status":403}
+{"id":"f0773064-1678-4f39-ada9-cb46443811ee","path":"/events","status":200}
+{"id":"8e144eb2-37f9-4984-a869-0eccaf2971d0","path":"/events","status":200}
+✔ signed event requires consent and is idempotent (22.2098ms)
+{"id":"a8f9014e-20af-49f7-8215-07b7df57faa3","path":"/items","status":200}
+{"id":"cf1f1b5b-d587-416a-b896-b47900b7b4b5","path":"/items","status":200}
+{"id":"a14d4637-47b9-4090-bf75-5253537329ac","path":"/workspace","status":200}
+{
+  id: 1,
+  tenant: 1,
+  source: 249,
+  rule: 248,
+  owner: 1,
+  action: 'ProviderOffline',
+  title: 'Check',
+  due: '2026-12-17T07:31:53.067Z',
+  attempts: 3,
+  status: 'Failed',
+  source_version: 1
+}
+{"id":"212d747d-2257-410e-8839-e300604be785","path":"/retry","status":200}
+{"id":"39c400ff-5f2f-49f7-b3bc-4f6e1f0f17c2","path":"/workspace","status":200}
+✔ failed action capped at three attempts then recovered once (163.1046ms)
+ℹ tests 7
+ℹ suites 0
+ℹ pass 7
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 4924.2
+ℹ start of coverage report
+ℹ ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+ℹ file          | line % | branch % | funcs % | uncovered lines
+ℹ ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+ℹ backend       |        |          |         | 
+ℹ  api.ts       |  86.32 |    68.71 |   80.00 | 16-18 50-54 65-66 70-72 114 207-226 237 289 305 310-312 337-348 357-368 425-446 457-463 470-472 484 519-523 525-526 574-577 585-586
+ℹ  contracts.ts |  96.15 |   100.00 |   50.00 | 120-125
+ℹ  db.ts        |  91.58 |    94.87 |   85.71 | 11-23 29-31
+ℹ  imports.ts   |  44.44 |    75.00 |   50.00 | 11-43 48-64
+ℹ  jobs.ts      |  86.00 |   100.00 |   75.00 | 30-36
+ℹ  sandbox.ts   |  57.58 |   100.00 |   50.00 | 10-23
+ℹ  settings.ts  |  52.59 |    85.71 |   75.00 | 7-92 138-149 151-162
+ℹ ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+ℹ all files     |  79.87 |    76.35 |   76.47 | 
+ℹ ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+ℹ end of coverage report

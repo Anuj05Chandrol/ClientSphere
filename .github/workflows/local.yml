@@ -1,0 +1,11 @@
+name: Local assessment template
+on: workflow_dispatch
+jobs:
+  check:
+    if: ${{ false }}
+    runs-on: [self-hosted, Windows]
+    steps:
+      - run: .\setup.bat
+      - run: .\quality.bat
+      - run: trivy fs --offline-scan --skip-db-update .
+      - run: docker compose build

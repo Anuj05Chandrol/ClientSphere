@@ -1,0 +1,121 @@
+Isolated recovery database recovery_4183fdd9feac
+node:internal/modules/run_main:107
+    triggerUncaughtException(
+    ^
+
+AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
++ actual - expected
+
++ 'collaborator|1|00ae8542de4e75ad1882aac58ea35174\n' +
+- 'activity_link|0|\n' +
+-   'attribute|0|\n' +
+    'audit|8|fbc4b4435991319f800b56f74dcf5de7\n' +
++   'membership|12|cbd8758d2c5d7b334884772da3faa022\n' +
+-   'business_role|5|772cf974e76818109f059234a55b7940\n' +
+-   'collaborator|1|00ae8542de4e75ad1882aac58ea35174\n' +
+-   'consent|0|\n' +
+-   'execution|1|73400a0f3b8b5510db812712e28f7370\n' +
+-   'field|0|\n' +
+-   'import_job|1|e51a7bcb08affb10e174e6c356a858f5\n' +
+-   'import_record|1|045a54dc79fac7bd1cfc181704c89e74\n' +
+-   'integration_consent|0|\n' +
+    'item|246|b0179e531fc35a679cbcbc8bd8edb9fe\n' +
++   'member|12|4c8eb4f80afc03b78720d682fe04e011\n' +
+    'job|0|\n' +
++   'import_job|1|e51a7bcb08affb10e174e6c356a858f5\n' +
++   'team_access|0|\n' +
++   'replay|0|\n' +
++   'attribute|0|\n' +
+-   'link|2|362c94f1552f83d78419fa57b3f28854\n' +
+-   'member|12|4c8eb4f80afc03b78720d682fe04e011\n' +
+-   'membership|12|cbd8758d2c5d7b334884772da3faa022\n' +
+-   'migrations|3|83a9b08b7e28cbb42597cb66254f393f\n' +
+-   'org|2|73807597fa92ec29a4304b597ff5f18b\n' +
+    'permission|0|\n' +
++   'execution|1|73400a0f3b8b5510db812712e28f7370\n' +
++   'session|0|\n' +
++   'import_record|1|045a54dc79fac7bd1cfc181704c89e74\n' +
+    'policy|0|\n' +
++   'integration_consent|0|\n' +
++   'team|4|ed93cfb04ba2ba8f455c507bab8ebb50\n' +
++   'stage|6|d8709cf390089ea0a46e8636545a00dd\n' +
+    'receipt|0|\n' +
++   'org|2|73807597fa92ec29a4304b597ff5f18b\n' +
++   'field|0|\n' +
++   'business_role|5|772cf974e76818109f059234a55b7940\n' +
++   'activity_link|0|\n' +
++   'migrations|3|83a9b08b7e28cbb42597cb66254f393f\n' +
++   'link|2|362c94f1552f83d78419fa57b3f28854\n' +
+-   'replay|0|\n' +
+    'scoring|0|\n' +
++   'consent|0|'
+-   'session|0|\n' +
+-   'stage|6|d8709cf390089ea0a46e8636545a00dd\n' +
+-   'team|4|ed93cfb04ba2ba8f455c507bab8ebb50\n' +
+-   'team_access|0|'
+
+    at file:///D:/Ayush/Assessment%206/verify-postgres.mjs:18:8
+    at ModuleJob.run (node:internal/modules/esm/module_job:439:25)
+    at async node:internal/modules/esm/loader:643:26
+    at async asyncRunEntryPointWithESMLoader (node:internal/modules/run_main:101:5) {
+  generatedMessage: true,
+  code: 'ERR_ASSERTION',
+  actual: 'collaborator|1|00ae8542de4e75ad1882aac58ea35174\n' +
+    'audit|8|fbc4b4435991319f800b56f74dcf5de7\n' +
+    'membership|12|cbd8758d2c5d7b334884772da3faa022\n' +
+    'item|246|b0179e531fc35a679cbcbc8bd8edb9fe\n' +
+    'member|12|4c8eb4f80afc03b78720d682fe04e011\n' +
+    'job|0|\n' +
+    'import_job|1|e51a7bcb08affb10e174e6c356a858f5\n' +
+    'team_access|0|\n' +
+    'replay|0|\n' +
+    'attribute|0|\n' +
+    'permission|0|\n' +
+    'execution|1|73400a0f3b8b5510db812712e28f7370\n' +
+    'session|0|\n' +
+    'import_record|1|045a54dc79fac7bd1cfc181704c89e74\n' +
+    'policy|0|\n' +
+    'integration_consent|0|\n' +
+    'team|4|ed93cfb04ba2ba8f455c507bab8ebb50\n' +
+    'stage|6|d8709cf390089ea0a46e8636545a00dd\n' +
+    'receipt|0|\n' +
+    'org|2|73807597fa92ec29a4304b597ff5f18b\n' +
+    'field|0|\n' +
+    'business_role|5|772cf974e76818109f059234a55b7940\n' +
+    'activity_link|0|\n' +
+    'migrations|3|83a9b08b7e28cbb42597cb66254f393f\n' +
+    'link|2|362c94f1552f83d78419fa57b3f28854\n' +
+    'scoring|0|\n' +
+    'consent|0|',
+  expected: 'activity_link|0|\n' +
+    'attribute|0|\n' +
+    'audit|8|fbc4b4435991319f800b56f74dcf5de7\n' +
+    'business_role|5|772cf974e76818109f059234a55b7940\n' +
+    'collaborator|1|00ae8542de4e75ad1882aac58ea35174\n' +
+    'consent|0|\n' +
+    'execution|1|73400a0f3b8b5510db812712e28f7370\n' +
+    'field|0|\n' +
+    'import_job|1|e51a7bcb08affb10e174e6c356a858f5\n' +
+    'import_record|1|045a54dc79fac7bd1cfc181704c89e74\n' +
+    'integration_consent|0|\n' +
+    'item|246|b0179e531fc35a679cbcbc8bd8edb9fe\n' +
+    'job|0|\n' +
+    'link|2|362c94f1552f83d78419fa57b3f28854\n' +
+    'member|12|4c8eb4f80afc03b78720d682fe04e011\n' +
+    'membership|12|cbd8758d2c5d7b334884772da3faa022\n' +
+    'migrations|3|83a9b08b7e28cbb42597cb66254f393f\n' +
+    'org|2|73807597fa92ec29a4304b597ff5f18b\n' +
+    'permission|0|\n' +
+    'policy|0|\n' +
+    'receipt|0|\n' +
+    'replay|0|\n' +
+    'scoring|0|\n' +
+    'session|0|\n' +
+    'stage|6|d8709cf390089ea0a46e8636545a00dd\n' +
+    'team|4|ed93cfb04ba2ba8f455c507bab8ebb50\n' +
+    'team_access|0|',
+  operator: 'strictEqual',
+  diff: 'simple'
+}
+
+Node.js v24.18.1

@@ -1,0 +1,6 @@
+
+D:\Ayush\Assessment 6>call quality.bat   1>evidence\quality.log 2>&1  || exit /b 1 
+Traceback (most recent call last):
+  File "D:\Ayush\Assessment 6\reports.py", line 16, in <module>
+    assert len(links)==len(set(links))==len(pics)
+AssertionError

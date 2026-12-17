@@ -1,0 +1,23 @@
+{
+  "scope": "Isolated test database",
+  "contacts": 50,
+  "baseline": {
+    "queries": 51,
+    "milliseconds": 8.86949999999706
+  },
+  "optimized": {
+    "queries": 1,
+    "milliseconds": 0.43260000000009313
+  },
+  "sameRows": true,
+  "rows": [
+    {
+      "a": 27,
+      "b": 2
+    },
+    {
+      "a": 27,
+      "b": 3
+    }
+  ]
+}

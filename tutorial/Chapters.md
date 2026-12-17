@@ -1,0 +1,25 @@
+# ClientSphere | Video chapters
+
+Open ClientSphere.mp4 with English captions enabled. Chapter times use minutes and seconds. The PDF starts with the overview on page 1 and the contents on page 2.
+
+- 00:00  ClientSphere  (PDF p. 1)
+- 00:45  Prepare the workstation  (PDF p. 3)
+- 01:31  Start the three services  (PDF p. 4)
+- 02:14  Find the source files  (PDF p. 5)
+- 03:03  Map the architecture  (PDF p. 6)
+- 03:51  Design the database  (PDF p. 7)
+- 04:41  Build up the schema  (PDF p. 8)
+- 05:27  Sign in and inspect access  (PDF p. 9)
+- 06:14  Implement an API route  (PDF p. 10)
+- 07:03  Connect React to the API  (PDF p. 11)
+- 07:52  Explore a contact  (PDF p. 12)
+- 08:41  Manage a sales opportunity  (PDF p. 13)
+- 09:29  Calculate the forecast  (PDF p. 14)
+- 10:19  Compare pipeline reports  (PDF p. 15)
+- 11:02  Preview a CSV import  (PDF p. 16)
+- 11:53  Score and review leads  (PDF p. 17)
+- 12:41  Build a follow-up rule  (PDF p. 18)
+- 13:29  Process a job safely  (PDF p. 19)
+- 14:17  Control local integrations  (PDF p. 20)
+- 15:06  Test the complete system  (PDF p. 21)
+- 16:02  Present and troubleshoot  (PDF p. 22)

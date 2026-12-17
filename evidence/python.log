@@ -1,0 +1,25 @@
+============================= test session starts =============================
+platform win32 -- Python 3.11.0, pytest-9.2.0, pluggy-1.7.0
+rootdir: D:\Ayush\Assessment 6
+plugins: anyio-4.16.0, cov-7.1.0
+collected 5 items
+
+test_intelligence.py ....5000 CSV rows, seconds 0.19306949999963763
+.
+
+============================== warnings summary ===============================
+.venv\Lib\site-packages\fastapi\testclient.py:1
+  D:\Ayush\Assessment 6\.venv\Lib\site-packages\fastapi\testclient.py:1: StarletteDeprecationWarning: Using `httpx` with `starlette.testclient` is deprecated; install `httpx2` instead.
+    from starlette.testclient import TestClient as TestClient  # noqa
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+=============================== tests coverage ================================
+_______________ coverage: platform win32, python 3.11.0-final-0 _______________
+
+Name              Stmts   Miss  Cover   Missing
+-----------------------------------------------
+intelligence.py      53      0   100%
+-----------------------------------------------
+TOTAL                53      0   100%
+Coverage JSON written to file evidence/python-coverage.json
+======================== 5 passed, 1 warning in 0.96s =========================

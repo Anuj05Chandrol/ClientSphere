@@ -1,0 +1,19 @@
+200 http://127.0.0.1:33106/api/v1/health
+Failed to load resource: the server responded with a status of 404 (Not Found)
+Container-health
+200 http://127.0.0.1:33106/api/v1/login
+200 http://127.0.0.1:33106/api/v1/workspace
+Container-overview
+Persistent-record
+Container-import
+Container-policy
+200 http://127.0.0.1:33106/api/v1/health
+Container-monitor
+200 http://127.0.0.1:33106/api/v1/logout
+200 http://127.0.0.1:39090/api/v1/query
+Failed to load resource: the server responded with a status of 404 (Not Found)
+Requests
+200 http://127.0.0.1:39090/api/v1/query
+Uptime
+200 http://127.0.0.1:39090/api/v1/targets
+Targets

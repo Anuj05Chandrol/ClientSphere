@@ -1,0 +1,49 @@
+INFO:     Started server process [10736]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:8100 (Press CTRL+C to quit)
+▲ Next.js 16.5.2 (webpack)
+- Local:         http://127.0.0.1:3000
+- Network:       http://127.0.0.1:3000
+✓ Ready in 524ms
+✓ Running next.config.mjs took 21ms
+Ready
+
+INFO:     127.0.0.1:56372 - "POST /forecast HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56372 - "POST /forecast HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56372 - "POST /forecast HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56372 - "POST /forecast HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56372 - "POST /forecast HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56372 - "POST /forecast HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56372 - "POST /forecast HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56372 - "POST /forecast HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56372 - "POST /preview HTTP/1.1" 422 Unprocessable Entity
+INFO:     127.0.0.1:56372 - "POST /preview HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56372 - "POST /preview HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56372 - "POST /forecast HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56372 - "POST /forecast HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56372 - "POST /forecast HTTP/1.1" 200 OK
+ GET / 200 in 324ms (next.js: 197ms, application-code: 128ms)
+{"id":"bd674829-ca5d-4437-8c5b-8a8c02c99666","path":"/login","status":200}
+INFO:     127.0.0.1:63780 - "POST /forecast HTTP/1.1" 200 OK
+{"id":"1bf0ff3f-2b25-478c-8bf2-7cbf161c1782","path":"/workspace","status":200}
+INFO:     127.0.0.1:63780 - "POST /preview HTTP/1.1" 200 OK
+{"id":"bd982db3-ab41-41e3-a6f2-7c0806626190","path":"/preview","status":200}
+{"id":"0422466e-8c03-4333-9483-9cf20b60a239","path":"/logout","status":200}
+{"id":"39991200-3a41-45e7-8c3a-b3c39ebf11f8","path":"/login","status":200}
+INFO:     127.0.0.1:63780 - "POST /forecast HTTP/1.1" 200 OK
+{"id":"644c7ecb-6226-4bfa-b80c-fd2c1ee6530b","path":"/workspace","status":200}
+{"id":"f36b3018-1779-4933-acfc-7da2585ea2e6","path":"/logout","status":200}
+{"id":"4a0b780e-7ffe-4141-a5d3-9eabbffed044","path":"/login","status":200}
+INFO:     127.0.0.1:63780 - "POST /forecast HTTP/1.1" 200 OK
+{"id":"550dabe9-b394-448d-810c-39cbcb912a07","path":"/workspace","status":200}
+{"id":"ff7b3ecf-bad4-4577-b970-44619a8fcb58","path":"/logout","status":200}
+{"id":"28a7618e-688c-4303-ae35-f8147fc500b2","path":"/login","status":200}
+INFO:     127.0.0.1:63780 - "POST /forecast HTTP/1.1" 200 OK
+{"id":"fe107f43-5e98-4b9d-bc0e-260acd8e6f69","path":"/workspace","status":200}
+{"id":"62e8ef18-46fa-4052-8d5c-622f2b3f8a19","path":"/logout","status":200}
+{"id":"0b297f3a-521a-4b1a-8e3b-8fb7a39ab418","path":"/login","status":200}
+INFO:     127.0.0.1:63780 - "POST /forecast HTTP/1.1" 200 OK
+{"id":"89221f07-45da-4423-b426-79b257f3d0ff","path":"/workspace","status":200}
+{"id":"d2b339af-85fb-439c-abf4-7b67738657be","path":"/logout","status":200}
+INFO:     127.0.0.1:51925 - "POST /forecast HTTP/1.1" 200 OK

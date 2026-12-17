@@ -1,0 +1,119 @@
+# Playwright inventory · 109 captures
+
+[Recorded tour](demo-recordings/walkthrough.mp4)
+
+- [Login](assessment-01-frontend/screenshots/Login.png)
+- [admin-dashboard](assessment-04-access-control/screenshots/admin-dashboard.png)
+- [Leads](assessment-01-frontend/screenshots/Leads.png)
+- [Leads-profile](assessment-01-frontend/screenshots/Leads-profile.png)
+- [Contacts](assessment-01-frontend/screenshots/Contacts.png)
+- [Contacts-profile](assessment-01-frontend/screenshots/Contacts-profile.png)
+- [Companies](assessment-01-frontend/screenshots/Companies.png)
+- [Companies-profile](assessment-01-frontend/screenshots/Companies-profile.png)
+- [Opportunities](assessment-01-frontend/screenshots/Opportunities.png)
+- [Opportunities-profile](assessment-01-frontend/screenshots/Opportunities-profile.png)
+- [Pipeline](assessment-01-frontend/screenshots/Pipeline.png)
+- [Activities](assessment-01-frontend/screenshots/Activities.png)
+- [Tasks](assessment-01-frontend/screenshots/Tasks.png)
+- [Calls](assessment-01-frontend/screenshots/Calls.png)
+- [Emails](assessment-01-frontend/screenshots/Emails.png)
+- [Pipelines](assessment-01-frontend/screenshots/Pipelines.png)
+- [Rules](assessment-07-automation/screenshots/Rules.png)
+- [Rules-profile](assessment-01-frontend/screenshots/Rules-profile.png)
+- [Forecast](assessment-06-sales-intelligence/screenshots/Forecast.png)
+- [Monitoring](assessment-14-deployment/screenshots/Monitoring.png)
+- [Reports](assessment-06-sales-intelligence/screenshots/Reports.png)
+- [Settings](assessment-04-access-control/screenshots/Settings.png)
+- [Timeline](assessment-01-frontend/screenshots/Timeline.png)
+- [Priorities](assessment-06-sales-intelligence/screenshots/Priorities.png)
+- [Team](assessment-04-access-control/screenshots/Team.png)
+- [Audit](assessment-04-access-control/screenshots/Audit.png)
+- [Executions](assessment-07-automation/screenshots/Executions.png)
+- [Integrations](assessment-08-integrations/screenshots/Integrations.png)
+- [Import](assessment-05-python-processing/screenshots/Import.png)
+- [Duplicate-and-score](assessment-05-python-processing/screenshots/Duplicate-and-score.png)
+- [sales-dashboard](assessment-04-access-control/screenshots/sales-dashboard.png)
+- [manager-dashboard](assessment-04-access-control/screenshots/manager-dashboard.png)
+- [marketing-dashboard](assessment-04-access-control/screenshots/marketing-dashboard.png)
+- [support-dashboard](assessment-04-access-control/screenshots/support-dashboard.png)
+- [Batch-results](assessment-05-python-processing/screenshots/Batch-results.png)
+- [Repeated-address](assessment-15-incidents/screenshots/Repeated-address.png)
+- [Reviewed-duplicate](assessment-15-incidents/screenshots/Reviewed-duplicate.png)
+- [Sandbox-Emails](assessment-08-integrations/screenshots/Sandbox-Emails.png)
+- [Sandbox-Calendar](assessment-08-integrations/screenshots/Sandbox-Calendar.png)
+- [Sandbox-Calls](assessment-08-integrations/screenshots/Sandbox-Calls.png)
+- [Sandbox-Leads](assessment-08-integrations/screenshots/Sandbox-Leads.png)
+- [Delivery-log](assessment-08-integrations/screenshots/Delivery-log.png)
+- [Mobile-leads](assessment-01-frontend/screenshots/Mobile-leads.png)
+- [Mobile-timeline](assessment-01-frontend/screenshots/Mobile-timeline.png)
+- [Swagger](assessment-13-api-documentation/screenshots/Swagger.png)
+
+- [Missing-session](assessment-02-backend/screenshots/Missing-session.png) — GET items/Leads returned HTTP 401
+- [Readiness](assessment-02-backend/screenshots/Readiness.png) — GET health returned HTTP 200
+- [Invalid-page](assessment-02-backend/screenshots/Invalid-page.png) — GET items/Contacts?page=0 returned HTTP 422
+- [Filtered-contacts](assessment-02-backend/screenshots/Filtered-contacts.png) — GET items/Contacts?q=Park&sort=name returned HTTP 200
+- [Sorted-deals](assessment-02-backend/screenshots/Sorted-deals.png) — GET items/Opportunities?sort=amount returned HTTP 200
+- [Empty-page](assessment-02-backend/screenshots/Empty-page.png) — GET items/Companies?page=2 returned HTTP 200
+- [Second-page](assessment-02-backend/screenshots/Second-page.png) — GET items/Leads?page=2 returned HTTP 200
+- [Swagger-login](assessment-13-api-documentation/screenshots/Swagger-login.png) — Interactive POST contract for /login
+- [Swagger-items](assessment-13-api-documentation/screenshots/Swagger-items.png) — Interactive POST contract for /items
+- [Swagger-relationships](assessment-13-api-documentation/screenshots/Swagger-relationships.png) — Interactive POST contract for /relationships
+- [Swagger-import](assessment-13-api-documentation/screenshots/Swagger-import.png) — Interactive POST contract for /import
+- [Swagger-events](assessment-13-api-documentation/screenshots/Swagger-events.png) — Interactive POST contract for /events
+
+- [Routing-before](assessment-15-incidents/screenshots/Routing-before.png) — Lead assigned to the West representative
+- [Routing-after](assessment-15-incidents/screenshots/Routing-after.png) — Next lead assigned to East after rule correction
+- [Active-rules](assessment-07-automation/screenshots/Active-rules.png) — Assignment and call rules
+- [Pending-action](assessment-07-automation/screenshots/Pending-action.png) — Scheduled follow-up before fault injection
+- [Retry-limit](assessment-15-incidents/screenshots/Retry-limit.png) — Job failed after three forced due times
+- [Recovered](assessment-15-incidents/screenshots/Recovered.png) — Manual retry produced Complete
+- [Recovered-task](assessment-07-automation/screenshots/Recovered-task.png) — Follow-up task generated once
+- [Workflow-audit](assessment-07-automation/screenshots/Workflow-audit.png) — Execution and retry audit trail
+- [Deal-value](assessment-03-database/screenshots/Deal-value.png) — New opportunity in a valid pipeline
+- [Team and field](assessment-03-database/screenshots/Team-and-field.png) — Custom territory and explicit opportunity membership
+- [Related-call](assessment-03-database/screenshots/Related-call.png) — Call linked to a contact in timeline
+- [Gross-and-weighted](assessment-15-incidents/screenshots/Gross-and-weighted.png) — Gross and probability-adjusted totals by owner
+- [Weighted-stages](assessment-15-incidents/screenshots/Weighted-stages.png) — Forecast using weighted stages
+- [Match-review](assessment-05-python-processing/screenshots/Match-review.png) — Newly imported duplicate candidate
+- [Field selection](assessment-05-python-processing/screenshots/Field-selection.png) — User selects only the phone update
+- [Query comparison](assessment-15-incidents/screenshots/Query-comparison.png) — Isolated diagnostic endpoint showing measured SQL counts and durations
+
+- [Login](assessment-12-testing/screenshots/tablet-Login.png) — 1024 × 768 keyboard and accessibility run
+- [Overview](assessment-12-testing/screenshots/tablet-Overview.png) — 1024 × 768 keyboard and accessibility run
+- [Leads](assessment-12-testing/screenshots/tablet-Leads.png) — 1024 × 768 keyboard and accessibility run
+- [Pipeline](assessment-12-testing/screenshots/tablet-Pipeline.png) — 1024 × 768 keyboard and accessibility run
+- [Import](assessment-12-testing/screenshots/tablet-Import.png) — 1024 × 768 keyboard and accessibility run
+- [Settings](assessment-12-testing/screenshots/tablet-Settings.png) — 1024 × 768 keyboard and accessibility run
+- [Import-history](assessment-12-testing/screenshots/tablet-Import-history.png) — 1024 × 768 keyboard and accessibility run
+
+- [Container-health](assessment-09-docker/screenshots/Container-health.png) — Database and intelligence readiness through the Docker frontend
+- [Container-overview](assessment-09-docker/screenshots/Container-overview.png) — Containerized frontend after login
+- [Persistent-record](assessment-09-docker/screenshots/Persistent-record.png) — Activity saved before PostgreSQL restart
+- [Container-import](assessment-09-docker/screenshots/Container-import.png) — Batch created after restart
+- [Container-policy](assessment-09-docker/screenshots/Container-policy.png) — Role and team access controls in Docker
+- [Container-monitor](assessment-09-docker/screenshots/Container-monitor.png) — Live application monitoring
+- [Requests](assessment-14-deployment/screenshots/Requests.png) — Prometheus /api/v1/query?query=crm_requests_total
+- [Uptime](assessment-14-deployment/screenshots/Uptime.png) — Prometheus /api/v1/query?query=crm_uptime_seconds
+- [Targets](assessment-14-deployment/screenshots/Targets.png) — Prometheus /api/v1/targets
+
+- [Multiple-companies](assessment-03-database/screenshots/Multiple-companies.png) — Existing contact with multiple company relationships
+- [Opportunity-pipeline](assessment-03-database/screenshots/Opportunity-pipeline.png) — Opportunity detail with stage and pipeline reference
+- [Stage-drilldown](assessment-06-sales-intelligence/screenshots/Stage-drilldown.png) — Forecast chart opened a filtered opportunity list
+- [Pipeline-report](assessment-06-sales-intelligence/screenshots/Pipeline-report.png) — Owner report limited to one pipeline
+- [CSV-selected](assessment-05-python-processing/screenshots/CSV-selected.png) — Uploaded local sample with editable column mapping
+- [Adjusted-score](assessment-05-python-processing/screenshots/Adjusted-score.png) — Preview recalculated using forty phone points
+- [Builder](assessment-07-automation/screenshots/Builder.png) — Action, threshold, trigger and delay controls
+- [Service-readiness](assessment-14-deployment/screenshots/Service-readiness.png) — Live service readiness after visiting multiple modules
+
+- [firefox · dashboard](assessment-12-testing/screenshots/firefox-dashboard.png) — 162.0
+- [firefox · relationships](assessment-12-testing/screenshots/firefox-relationships.png) — 162.0
+- [firefox · pipeline](assessment-12-testing/screenshots/firefox-pipeline.png) — 162.0
+- [firefox · preview](assessment-12-testing/screenshots/firefox-preview.png) — 162.0
+- [webkit · dashboard](assessment-12-testing/screenshots/webkit-dashboard.png) — 27.2
+- [webkit · relationships](assessment-12-testing/screenshots/webkit-relationships.png) — 27.2
+- [webkit · pipeline](assessment-12-testing/screenshots/webkit-pipeline.png) — 27.2
+- [webkit · preview](assessment-12-testing/screenshots/webkit-preview.png) — 27.2
+- [chromium · dashboard](assessment-12-testing/screenshots/chromium-dashboard.png) — 159.0.4402.55
+- [chromium · relationships](assessment-12-testing/screenshots/chromium-relationships.png) — 159.0.4402.55
+- [chromium · pipeline](assessment-12-testing/screenshots/chromium-pipeline.png) — 159.0.4402.55
+- [chromium · preview](assessment-12-testing/screenshots/chromium-preview.png) — 159.0.4402.55

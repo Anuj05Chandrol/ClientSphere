@@ -1,0 +1,20 @@
+name: clientsphere-proof
+x-runtime: &runtime
+  image: clientsphere-proof-node:local
+  tmpfs: [/var/lib/postgresql/data]
+services:
+  db:
+    volumes: !reset []
+    tmpfs: [/var/lib/postgresql/data]
+  redis:
+    tmpfs: [/data]
+  intelligence:
+    image: clientsphere-proof-python:local
+    tmpfs: [/var/lib/postgresql/data]
+  api:
+    <<: *runtime
+  worker:
+    <<: *runtime
+  web:
+    <<: *runtime
+    ports: !override ["127.0.0.1:33206:3000"]

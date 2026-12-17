@@ -1,0 +1,343 @@
+{"id":"7867df0a-5bd2-4df7-8e8a-47a3e1b08169","path":"/login","status":200}
+{"id":"a4869cd0-ac0f-4b86-a167-6d961254b490","path":"/workspace","status":200}
+{"id":"64fe1ee9-fe8e-4142-a12e-47bd5cb3189f","path":"/items","status":200}
+{"id":"7d38d887-9ee9-4101-b432-668b7390188f","path":"/items","status":200}
+{"id":"d11c6ec3-a2cd-4dac-84b7-be21679f5674","path":"/workspace","status":200}
+Routing-before
+{"id":"daa3dae4-59ae-4fd5-8b1c-a6aee8623ff8","path":"/items/244","status":200}
+{"id":"dc0f7cc5-028c-46b2-a283-5002a58dad8c","path":"/items","status":200}
+{"id":"0b662bbe-1c34-40e0-9724-b37372171455","path":"/workspace","status":200}
+Routing-after
+{"id":"802a9fb1-9cc0-4578-b525-70096322be22","path":"/items","status":200}
+{"id":"587a32c7-fb2b-48a0-9122-c0bd0fc0423b","path":"/items","status":200}
+{"id":"8aab8397-0901-4dec-b443-2983f67de2bd","path":"/workspace","status":200}
+Active-rules
+{"id":"1664d97a-f51b-44e3-b4d1-70482f1f41af","path":"/workspace","status":200}
+Pending-action
+[ { id: 1, source: 250, attempts: 1, status: 'Pending' } ]
+[ { id: 1, source: 250, attempts: 2, status: 'Pending' } ]
+[ { id: 1, source: 250, attempts: 3, status: 'Failed' } ]
+{"id":"0cd861f5-2c5d-4ce9-a93d-cd02decb9eea","path":"/workspace","status":200}
+Retry-limit
+{"id":"16bfff0d-14b7-4dce-95b3-29bb4f5140cb","path":"/retry","status":200}
+{"id":"7569c473-0dc5-4c9f-a0da-33322aebb638","path":"/workspace","status":200}
+{"id":"9832530a-c8bc-4e29-a779-6911bb56ca6d","path":"/workspace","status":200}
+Recovered
+{"id":"b1796814-e488-4c6a-b0fc-04e8b7005c2d","path":"/workspace","status":200}
+Recovered-task
+{"id":"87a58cce-a95c-4cc8-967c-f09797dcb00c","path":"/workspace","status":200}
+Workflow-audit
+{"id":"f993b2ee-9a66-4b60-9c4f-a89b99ddb8d4","path":"/items","status":200}
+{"id":"c6083f0f-0ee1-49fe-a37e-28e4882a0547","path":"/relationships","status":200}
+{"id":"d93b9a6d-52ad-4261-9332-349913b87b0f","path":"/workspace","status":200}
+Deal-value
+{"id":"d42c6a22-a50a-4828-9b03-caf81677e781","path":"/workspace","status":200}
+Related-call
+{"id":"e2084c8c-fe4f-4ec2-88dc-dbf0dc9d24e8","path":"/workspace","status":200}
+Gross-and-weighted
+{"id":"63038d94-8cc4-4770-a56f-bd5da889f3d0","path":"/workspace","status":200}
+Weighted-stages
+Integrity snapshot [ { tenant: 1, id: 252, label: 'Territory', value: 'South' } ] [ { tenant: 1, a: 186, uid: 3 }, { tenant: 1, a: 252, uid: 3 } ] [ { tenant: 1, activity: 250, parent: 27 } ] [
+  {
+    id: 1,
+    tenant: 1,
+    source: 250,
+    rule: 249,
+    owner: 1,
+    action: 'Tasks',
+    title: 'Review incoming call',
+    due: 2026-12-17T07:13:30.294Z,
+    attempts: 1,
+    status: 'Complete',
+    source_version: 1
+  }
+]
+{"id":"758f7fd6-907a-4d8a-b61d-d0f6b0b94092","path":"/import","status":200}
+{"id":"34dd1c15-3fe7-4606-ace0-7bafe8fc7139","path":"/workspace","status":200}
+Match-review
+{"id":"112d30e6-3789-4660-bd7f-72506571fc4b","path":"/settings","status":200}
+{"id":"08dcac1c-9a64-409b-bf5f-0b1275953921","path":"/workspace","status":200}
+Merged exactly one field [ { name: 'Tara Lake', phone: '5550101144' } ]
+{
+  scope: 'Isolated test database',
+  contacts: 50,
+  baseline: { queries: 51, milliseconds: 8.86949999999706 },
+  optimized: { queries: 1, milliseconds: 0.43260000000009313 },
+  sameRows: true,
+  rows: [ { a: 27, b: 2 }, { a: 27, b: 3 } ]
+}
+Audit [
+  {
+    id: 1,
+    tenant: 1,
+    uid: 1,
+    event: 'Workspace initialized',
+    created: 2026-12-17T07:13:16.735Z
+  },
+  {
+    id: 2,
+    tenant: 1,
+    uid: 1,
+    event: 'Read workspace including sensitive fields',
+    created: 2026-12-17T07:13:18.732Z
+  },
+  {
+    id: 3,
+    tenant: 1,
+    uid: 1,
+    event: 'Created Rules #244',
+    created: 2026-12-17T07:13:18.860Z
+  },
+  {
+    id: 4,
+    tenant: 1,
+    uid: 1,
+    event: 'Created Leads #245',
+    created: 2026-12-17T07:13:18.865Z
+  },
+  {
+    id: 5,
+    tenant: 1,
+    uid: 1,
+    event: 'Rule #243 created Tasks for #245',
+    created: 2026-12-17T07:13:18.865Z
+  },
+  {
+    id: 6,
+    tenant: 1,
+    uid: 1,
+    event: 'Assigned #245 to 6',
+    created: 2026-12-17T07:13:18.865Z
+  },
+  {
+    id: 7,
+    tenant: 1,
+    uid: 1,
+    event: 'Read workspace including sensitive fields',
+    created: 2026-12-17T07:13:19.422Z
+  },
+  {
+    id: 8,
+    tenant: 1,
+    uid: 1,
+    event: 'PUT Rules #244',
+    created: 2026-12-17T07:13:20.209Z
+  },
+  {
+    id: 9,
+    tenant: 1,
+    uid: 1,
+    event: 'Created Leads #247',
+    created: 2026-12-17T07:13:20.214Z
+  },
+  {
+    id: 10,
+    tenant: 1,
+    uid: 1,
+    event: 'Rule #243 created Tasks for #247',
+    created: 2026-12-17T07:13:20.214Z
+  },
+  {
+    id: 11,
+    tenant: 1,
+    uid: 1,
+    event: 'Assigned #247 to 3',
+    created: 2026-12-17T07:13:20.214Z
+  },
+  {
+    id: 12,
+    tenant: 1,
+    uid: 1,
+    event: 'Read workspace including sensitive fields',
+    created: 2026-12-17T07:13:20.771Z
+  },
+  {
+    id: 13,
+    tenant: 1,
+    uid: 1,
+    event: 'Created Rules #249',
+    created: 2026-12-17T07:13:21.415Z
+  },
+  {
+    id: 14,
+    tenant: 1,
+    uid: 1,
+    event: 'Created Calls #250',
+    created: 2026-12-17T07:13:21.418Z
+  },
+  {
+    id: 15,
+    tenant: 1,
+    uid: 1,
+    event: 'Read workspace including sensitive fields',
+    created: 2026-12-17T07:13:21.974Z
+  },
+  {
+    id: 16,
+    tenant: 1,
+    uid: 1,
+    event: 'Read workspace including sensitive fields',
+    created: 2026-12-17T07:13:23.239Z
+  },
+  {
+    id: 17,
+    tenant: 1,
+    uid: 1,
+    event: 'Job #1 Pending',
+    created: 2026-12-17T07:13:23.920Z
+  },
+  {
+    id: 18,
+    tenant: 1,
+    uid: 1,
+    event: 'Job #1 Pending',
+    created: 2026-12-17T07:13:23.926Z
+  },
+  {
+    id: 19,
+    tenant: 1,
+    uid: 1,
+    event: 'Job #1 Failed',
+    created: 2026-12-17T07:13:23.928Z
+  },
+  {
+    id: 20,
+    tenant: 1,
+    uid: 1,
+    event: 'Read workspace including sensitive fields',
+    created: 2026-12-17T07:13:24.484Z
+  },
+  {
+    id: 21,
+    tenant: 1,
+    uid: 1,
+    event: 'Read workspace including sensitive fields',
+    created: 2026-12-17T07:13:25.204Z
+  },
+  {
+    id: 22,
+    tenant: 1,
+    uid: 1,
+    event: 'Job #1 Complete',
+    created: 2026-12-17T07:13:25.294Z
+  },
+  {
+    id: 23,
+    tenant: 1,
+    uid: 1,
+    event: 'Read workspace including sensitive fields',
+    created: 2026-12-17T07:13:25.865Z
+  },
+  {
+    id: 24,
+    tenant: 1,
+    uid: 1,
+    event: 'Read workspace including sensitive fields',
+    created: 2026-12-17T07:13:27.087Z
+  },
+  {
+    id: 25,
+    tenant: 1,
+    uid: 1,
+    event: 'Read workspace including sensitive fields',
+    created: 2026-12-17T07:13:28.310Z
+  },
+  {
+    id: 26,
+    tenant: 1,
+    uid: 1,
+    event: 'Created Opportunities #252',
+    created: 2026-12-17T07:13:28.954Z
+  },
+  {
+    id: 27,
+    tenant: 1,
+    uid: 1,
+    event: 'Linked 252 / 3',
+    created: 2026-12-17T07:13:28.959Z
+  },
+  {
+    id: 28,
+    tenant: 1,
+    uid: 1,
+    event: 'Read workspace including sensitive fields',
+    created: 2026-12-17T07:13:29.526Z
+  },
+  {
+    id: 29,
+    tenant: 1,
+    uid: 1,
+    event: 'Read workspace including sensitive fields',
+    created: 2026-12-17T07:13:30.938Z
+  },
+  {
+    id: 30,
+    tenant: 1,
+    uid: 1,
+    event: 'Read workspace including sensitive fields',
+    created: 2026-12-17T07:13:32.147Z
+  },
+  {
+    id: 31,
+    tenant: 1,
+    uid: 1,
+    event: 'Read workspace including sensitive fields',
+    created: 2026-12-17T07:13:33.385Z
+  },
+  {
+    id: 32,
+    tenant: 1,
+    uid: 1,
+    event: 'Created Leads #253',
+    created: 2026-12-17T07:13:34.101Z
+  },
+  {
+    id: 33,
+    tenant: 1,
+    uid: 1,
+    event: 'Rule #243 created Tasks for #253',
+    created: 2026-12-17T07:13:34.101Z
+  },
+  {
+    id: 34,
+    tenant: 1,
+    uid: 1,
+    event: 'Assigned #253 to 3',
+    created: 2026-12-17T07:13:34.101Z
+  },
+  {
+    id: 35,
+    tenant: 1,
+    uid: 1,
+    event: 'Import #1 rows 2',
+    created: 2026-12-17T07:13:34.101Z
+  },
+  {
+    id: 36,
+    tenant: 1,
+    uid: 1,
+    event: 'Read workspace including sensitive fields',
+    created: 2026-12-17T07:13:34.655Z
+  },
+  {
+    id: 37,
+    tenant: 1,
+    uid: 1,
+    event: 'Merged phone into lead #253',
+    created: 2026-12-17T07:13:35.492Z
+  },
+  {
+    id: 38,
+    tenant: 1,
+    uid: 1,
+    event: 'Settings merge #2',
+    created: 2026-12-17T07:13:35.492Z
+  },
+  {
+    id: 39,
+    tenant: 1,
+    uid: 1,
+    event: 'Read workspace including sensitive fields',
+    created: 2026-12-17T07:13:35.503Z
+  }
+]

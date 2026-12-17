@@ -1,0 +1,81 @@
+#0 building with "desktop-linux" instance using docker driver
+
+#1 [internal] load build definition from Dockerfile
+#1 transferring dockerfile: 548B 0.0s done
+#1 DONE 0.0s
+
+#2 [internal] load metadata for docker.io/library/postgres:17-bookworm
+#2 DONE 0.0s
+
+#3 [internal] load .dockerignore
+#3 transferring context: 233B done
+#3 DONE 0.0s
+
+#4 [1/9] FROM docker.io/library/postgres:17-bookworm@sha256:1eff563f6c868b9b433566e9f3cf6e5c79fbd3b95bf70ec7277d376cdbfc50d7
+#4 resolve docker.io/library/postgres:17-bookworm@sha256:1eff563f6c868b9b433566e9f3cf6e5c79fbd3b95bf70ec7277d376cdbfc50d7 0.0s done
+#4 DONE 0.0s
+
+#5 [2/9] WORKDIR /app
+#5 CACHED
+
+#6 [internal] load build context
+#6 transferring context: 49.03MB 5.0s
+#6 transferring context: 111.14MB 10.1s
+#6 transferring context: 186.25MB 15.1s
+#6 transferring context: 262.17MB 20.2s
+#6 transferring context: 318.46MB 25.2s
+#6 transferring context: 349.38MB 30.3s
+#6 transferring context: 358.06MB 35.3s
+#6 transferring context: 371.09MB 40.4s
+#6 transferring context: 404.65MB 45.4s
+#6 transferring context: 407.44MB 50.5s
+#6 transferring context: 410.10MB 55.6s
+#6 transferring context: 436.09MB 60.6s
+#6 transferring context: 453.44MB 65.6s
+#6 transferring context: 534.70MB 70.6s
+#6 transferring context: 594.40MB 75.7s
+#6 transferring context: 608.83MB 80.8s
+#6 transferring context: 620.53MB 85.9s
+#6 transferring context: 637.48MB 92.0s
+#6 transferring context: 701.01MB 97.1s
+#6 transferring context: 785.81MB 102.1s
+#6 transferring context: 837.99MB 107.2s
+#6 transferring context: 872.60MB 112.2s
+#6 transferring context: 920.84MB 117.2s
+#6 transferring context: 938.80MB 121.1s done
+#6 DONE 121.2s
+
+#7 [3/9] COPY .linux/node_modules/ node_modules/
+#7 DONE 5.4s
+
+#8 [4/9] RUN chmod +x node_modules/node-linux-x64/bin/node && ln -s /app/node_modules/node-linux-x64/bin/node /usr/local/bin/node && node --import tsx -e "require('next');require('express');require('bullmq')"
+#8 DONE 0.7s
+
+#9 [5/9] COPY package*.json ./
+#9 DONE 0.3s
+
+#10 [6/9] COPY backend backend
+#10 DONE 0.0s
+
+#11 [7/9] COPY database database
+#11 DONE 0.0s
+
+#12 [8/9] COPY app app
+#12 DONE 0.0s
+
+#13 [9/9] COPY next.config.mjs postcss.config.cjs tsconfig.json ./
+#13 DONE 0.0s
+
+#14 exporting to image
+#14 exporting layers
+#14 exporting layers 23.8s done
+#14 exporting manifest sha256:668936c943420509c5a3384d25aca9eff6403a6816b110b2ae1cbbfeb3f12ee6 0.0s done
+#14 exporting config sha256:a21d679a44d4663a63bf9f117d1b5ecbe89b01581c397b2200e2722bfc0d2015 0.0s done
+#14 exporting attestation manifest sha256:b726cb6bdfef59db4454a7deca78b67484e9930a908278304d6a099c55def167 0.0s done
+#14 exporting manifest list sha256:5af33aca5e4f351e5b015d4b9accafd9fd67fa00204adabeb1c54b57d09443a7 0.0s done
+#14 naming to docker.io/library/clientsphere-proof-node:local done
+#14 unpacking to docker.io/library/clientsphere-proof-node:local
+#14 unpacking to docker.io/library/clientsphere-proof-node:local 7.4s done
+#14 DONE 31.3s
+
+View build details: docker-desktop://dashboard/build/desktop-linux/desktop-linux/mzeoa5zer7ctfeyrq98i4gntv

@@ -1,0 +1,4 @@
+webkit {'url': 'https://cdn.playwright.dev/dbazure/download/playwright/builds/webkit/2405/webkit-win64.zip', 'size': 66295257, 'modified': 'Wed, 02 Dec 2026 05:43:24 GMT', 'checked': '2026-12-16 18:28:56.132893+00:00', 'entries': 408}
+firefox {'url': 'https://cdn.playwright.dev/dbazure/download/playwright/builds/firefox/1586/firefox-win64.zip', 'size': 134618404, 'modified': 'Wed, 09 Dec 2026 00:42:43 GMT', 'checked': '2026-12-16 18:29:15.086732+00:00', 'entries': 77}
+PyPI {'url': 'https://storage.googleapis.com/osv-vulnerabilities/PyPI/all.zip', 'size': 38718050, 'modified': 'Wed, 16 Dec 2026 17:18:39 GMT', 'checked': '2026-12-16 18:29:30.543951+00:00', 'entries': 27284}
+npm {'url': 'https://storage.googleapis.com/osv-vulnerabilities/npm/all.zip', 'size': 224504448, 'modified': 'Wed, 16 Dec 2026 17:33:44 GMT', 'checked': '2026-12-16 18:30:20.831634+00:00', 'entries': 234489}

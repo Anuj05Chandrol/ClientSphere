@@ -1,0 +1,7 @@
+- [Login](assessment-12-testing/screenshots/tablet-Login.png) — 1024 × 768 keyboard and accessibility run
+- [Overview](assessment-12-testing/screenshots/tablet-Overview.png) — 1024 × 768 keyboard and accessibility run
+- [Leads](assessment-12-testing/screenshots/tablet-Leads.png) — 1024 × 768 keyboard and accessibility run
+- [Pipeline](assessment-12-testing/screenshots/tablet-Pipeline.png) — 1024 × 768 keyboard and accessibility run
+- [Import](assessment-12-testing/screenshots/tablet-Import.png) — 1024 × 768 keyboard and accessibility run
+- [Settings](assessment-12-testing/screenshots/tablet-Settings.png) — 1024 × 768 keyboard and accessibility run
+- [Import-history](assessment-12-testing/screenshots/tablet-Import-history.png) — 1024 × 768 keyboard and accessibility run

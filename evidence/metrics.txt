@@ -1,0 +1,2 @@
+crm_requests_total 1
+crm_uptime_seconds 16.3721979

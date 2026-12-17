@@ -1,0 +1,460 @@
+{
+  "info": {
+    "name": "ClientSphere",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "variable": [
+    {
+      "key": "base",
+      "value": "http://127.0.0.1:4100/api/v1"
+    },
+    {
+      "key": "token",
+      "value": ""
+    },
+    {
+      "key": "itemId",
+      "value": ""
+    },
+    {
+      "key": "batchId",
+      "value": ""
+    }
+  ],
+  "item": [
+    {
+      "name": "Admin updates organization, member, policy, scoring or duplicate review",
+      "request": {
+        "method": "POST",
+        "url": "{{base}}/settings",
+        "header": [
+          {
+            "key": "Authorization",
+            "value": "Bearer {{token}}"
+          },
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\"action\":\"score\",\"points\":25}"
+        }
+      }
+    },
+    {
+      "name": "Admin sends sandbox callback after consent",
+      "request": {
+        "method": "POST",
+        "url": "{{base}}/simulate",
+        "header": [
+          {
+            "key": "Authorization",
+            "value": "Bearer {{token}}"
+          },
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\"event\":\"sandbox-1\",\"kind\":\"Calls\",\"name\":\"Demo call\"}"
+        }
+      }
+    },
+    {
+      "name": "Manager lists import batches, 25 per page",
+      "request": {
+        "method": "GET",
+        "url": "{{base}}/imports",
+        "header": [
+          {
+            "key": "Authorization",
+            "value": "Bearer {{token}}"
+          },
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ]
+      }
+    },
+    {
+      "name": "Read batch metadata and all row decisions",
+      "request": {
+        "method": "GET",
+        "url": "{{base}}/imports/{{batchId}}",
+        "header": [
+          {
+            "key": "Authorization",
+            "value": "Bearer {{token}}"
+          },
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ]
+      }
+    },
+    {
+      "name": "Rename a batch at its current version",
+      "request": {
+        "method": "PATCH",
+        "url": "{{base}}/imports/{{batchId}}",
+        "header": [
+          {
+            "key": "Authorization",
+            "value": "Bearer {{token}}"
+          },
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\"title\":\"Reviewed leads\",\"version\":1}"
+        }
+      }
+    },
+    {
+      "name": "Admin deletes history, preserving imported leads",
+      "request": {
+        "method": "DELETE",
+        "url": "{{base}}/imports/{{batchId}}",
+        "header": [
+          {
+            "key": "Authorization",
+            "value": "Bearer {{token}}"
+          },
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\"version\":2}"
+        }
+      }
+    },
+    {
+      "name": "Check PostgreSQL and Python",
+      "request": {
+        "method": "GET",
+        "url": "{{base}}/health",
+        "header": [
+          {
+            "key": "Authorization",
+            "value": "Bearer {{token}}"
+          },
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ]
+      }
+    },
+    {
+      "name": "Issue session",
+      "request": {
+        "method": "POST",
+        "url": "{{base}}/login",
+        "header": [
+          {
+            "key": "Authorization",
+            "value": "Bearer {{token}}"
+          },
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\"email\":\"admin@atlas1.test\",\"password\":\"LocalSphere!26\"}"
+        }
+      }
+    },
+    {
+      "name": "Create organization",
+      "request": {
+        "method": "POST",
+        "url": "{{base}}/register",
+        "header": [
+          {
+            "key": "Authorization",
+            "value": "Bearer {{token}}"
+          },
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\"email\":\"user@new.test\",\"password\":\"SampleOnly123\"}"
+        }
+      }
+    },
+    {
+      "name": "Rotate token",
+      "request": {
+        "method": "POST",
+        "url": "{{base}}/refresh",
+        "header": [
+          {
+            "key": "Authorization",
+            "value": "Bearer {{token}}"
+          },
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ]
+      }
+    },
+    {
+      "name": "Revoke token",
+      "request": {
+        "method": "POST",
+        "url": "{{base}}/logout",
+        "header": [
+          {
+            "key": "Authorization",
+            "value": "Bearer {{token}}"
+          },
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ]
+      }
+    },
+    {
+      "name": "Visible items, team, links, audit and forecast",
+      "request": {
+        "method": "GET",
+        "url": "{{base}}/workspace",
+        "header": [
+          {
+            "key": "Authorization",
+            "value": "Bearer {{token}}"
+          },
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ]
+      }
+    },
+    {
+      "name": "Visible records by kind, 25 per page",
+      "request": {
+        "method": "GET",
+        "url": "{{base}}/items/Contacts",
+        "header": [
+          {
+            "key": "Authorization",
+            "value": "Bearer {{token}}"
+          },
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ]
+      }
+    },
+    {
+      "name": "Create record and trigger rules",
+      "request": {
+        "method": "POST",
+        "url": "{{base}}/items",
+        "header": [
+          {
+            "key": "Authorization",
+            "value": "Bearer {{token}}"
+          },
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\"kind\":\"Leads\",\"name\":\"June Roy\",\"email\":\"june@example.test\",\"stage\":\"Open\",\"version\":1}"
+        }
+      }
+    },
+    {
+      "name": "Replace owned or shared record with matching version",
+      "request": {
+        "method": "PUT",
+        "url": "{{base}}/items/{{itemId}}",
+        "header": [
+          {
+            "key": "Authorization",
+            "value": "Bearer {{token}}"
+          },
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\"kind\":\"Leads\",\"name\":\"June Roy\",\"email\":\"june@example.test\",\"stage\":\"Open\",\"version\":1}"
+        }
+      }
+    },
+    {
+      "name": "Remove record",
+      "request": {
+        "method": "DELETE",
+        "url": "{{base}}/items/{{itemId}}",
+        "header": [
+          {
+            "key": "Authorization",
+            "value": "Bearer {{token}}"
+          },
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\"version\":1}"
+        }
+      }
+    },
+    {
+      "name": "Manager links contact to company or shares deal",
+      "request": {
+        "method": "POST",
+        "url": "{{base}}/relationships",
+        "header": [
+          {
+            "key": "Authorization",
+            "value": "Bearer {{token}}"
+          },
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\"a\":27,\"b\":4,\"share\":false,\"remove\":false}"
+        }
+      }
+    },
+    {
+      "name": "Manager validates CSV",
+      "request": {
+        "method": "POST",
+        "url": "{{base}}/preview",
+        "header": [
+          {
+            "key": "Authorization",
+            "value": "Bearer {{token}}"
+          },
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\"content\":\"name,email\\nA,a@example.test\"}"
+        }
+      }
+    },
+    {
+      "name": "Manager imports ready rows",
+      "request": {
+        "method": "POST",
+        "url": "{{base}}/import",
+        "header": [
+          {
+            "key": "Authorization",
+            "value": "Bearer {{token}}"
+          },
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\"content\":\"name,email\\nA,a@example.test\"}"
+        }
+      }
+    },
+    {
+      "name": "Manager recovers failed job",
+      "request": {
+        "method": "POST",
+        "url": "{{base}}/retry",
+        "header": [
+          {
+            "key": "Authorization",
+            "value": "Bearer {{token}}"
+          },
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\"id\":1,\"action\":\"Tasks\"}"
+        }
+      }
+    },
+    {
+      "name": "Admin sandbox consent",
+      "request": {
+        "method": "POST",
+        "url": "{{base}}/consent",
+        "header": [
+          {
+            "key": "Authorization",
+            "value": "Bearer {{token}}"
+          },
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\"enabled\":true}"
+        }
+      }
+    },
+    {
+      "name": "Admin signed sandbox delivery",
+      "request": {
+        "method": "POST",
+        "url": "{{base}}/events",
+        "header": [
+          {
+            "key": "Authorization",
+            "value": "Bearer {{token}}"
+          },
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\"event\":\"call-01\",\"kind\":\"Calls\",\"name\":\"Inbound call\"}"
+        }
+      }
+    }
+  ]
+}

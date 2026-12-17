@@ -1,0 +1,97 @@
+{"id":"d3143af5-2892-4c22-ae93-b6defa8b83d2","path":"/login","status":200}
+{"id":"e6e073e2-6d5f-4436-9feb-fc2ca9d77ffa","path":"/login","status":200}
+{"id":"887ff7ff-4a18-4a9b-b8cb-855d6ccb3070","path":"/login","status":200}
+{"id":"90a2fd46-9cfc-44f9-84bd-aa0b038d5646","path":"/workspace","status":401}
+{"id":"5ba6c3c0-6f0a-4d4a-9c09-256fc6e5827a","path":"/login","status":200}
+{"id":"410fe29f-c402-4e1c-bfa3-55445461aec3","path":"/refresh","status":200}
+{"id":"e2327672-2091-401e-a33e-f7510a145352","path":"/workspace","status":401}
+{"id":"1334f494-4c52-4e6d-b34d-772b03c71bd6","path":"/logout","status":200}
+{"id":"dbf6be0f-bb31-4ced-98ae-631b95dfc0f2","path":"/workspace","status":401}
+✔ authentication and rotation (48.2157ms)
+{"id":"f2aac09e-a429-4cff-84c2-7251dce5dda1","path":"/workspace","status":200}
+{"id":"a90c9930-8f64-48f1-9c23-1144a3082af8","path":"/items/27","status":404}
+{"id":"ad13fe5c-b3e2-4d0e-9ff7-af3627583493","path":"/items","status":422}
+✖ tenant and role boundaries (53.9073ms)
+{"id":"938d801b-04cc-46aa-bbc8-c590f627676a","path":"/workspace","status":200}
+{"id":"3e9de366-adcc-49db-8c50-7eb6ca55a7fe","path":"/items","status":409}
+{"id":"30cb83d4-fcf3-4d6f-81e0-af5d0408dd8f","path":"/relationships","status":422}
+{"id":"4dd33a83-1978-47a8-be01-ea0178a55035","path":"/workspace","status":200}
+✔ relationship integrity and duplicate contact (87.0756ms)
+{"id":"4545fb72-4294-48b2-a810-2633559c35b1","path":"/workspace","status":200}
+{"id":"fc981595-d1c5-4725-86c7-77096a062ec2","path":"/items/186","status":422}
+{"id":"14f61523-42e0-4481-be41-b670fff0acdd","path":"/items/186","status":200}
+{"id":"9b4b6f7c-84b9-4bbc-a225-9f2e930e08b2","path":"/items/186","status":409}
+✔ pipeline validation and stale writes (44.2895ms)
+{"id":"ae38dd54-cc44-4715-8eae-c07f4d0208af","path":"/workspace","status":200}
+{"id":"358b7610-d542-4639-b044-b5e1a2b7c72a","path":"/import","status":422}
+{"id":"19deca89-3d5c-4b0d-a5e0-7efdeb43dda8","path":"/import","status":200}
+{"id":"5182991f-ace7-4af3-92cb-54f93810c86e","path":"/import","status":200}
+{"id":"1214ee56-25c1-4942-ba0e-9ec9dccb0da3","path":"/workspace","status":200}
+✔ import replay creates only one follow-up (114.1564ms)
+{"id":"e01adbda-f1f2-49cd-b55b-7c546ecf3e4f","path":"/events","status":403}
+{"id":"b54eb751-81f8-444f-a543-bb2ae6855d80","path":"/consent","status":200}
+{"id":"f2e7cf8e-a399-4d89-82ae-aa48b427fc82","path":"/events","status":403}
+{"id":"6bcd5bda-a6dc-489a-b423-81d5ca5a0af2","path":"/events","status":200}
+{"id":"b0319406-c551-41a6-ad29-c7d71b00ec97","path":"/events","status":200}
+✔ signed event requires consent and is idempotent (21.6516ms)
+{"id":"6c2199d9-8928-425e-a234-fa1bbd5a4371","path":"/items","status":200}
+{"id":"aab0e1c6-c413-430f-9eaa-7898c30f9103","path":"/items","status":200}
+{"id":"9acaf887-ba62-4b6a-97b1-879d96c444ec","path":"/workspace","status":200}
+{
+  id: 1,
+  tenant: 1,
+  source: 249,
+  rule: 248,
+  owner: 1,
+  action: 'ProviderOffline',
+  title: 'Check',
+  due: '2026-12-16T17:06:53.575Z',
+  attempts: 3,
+  status: 'Failed'
+}
+{"id":"6d8f3486-149b-47fd-85fd-6d113961fbb1","path":"/retry","status":200}
+{"id":"714e6bca-199a-4b26-83c2-938785e9b0cd","path":"/workspace","status":200}
+✔ failed action capped at three attempts then recovered once (92.028ms)
+ℹ tests 7
+ℹ suites 0
+ℹ pass 6
+ℹ fail 1
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 3052.8816
+ℹ start of coverage report
+ℹ ---------------------------------------------------------------------------------------------------------------------------------------------------
+ℹ file         | line % | branch % | funcs % | uncovered lines
+ℹ ---------------------------------------------------------------------------------------------------------------------------------------------------
+ℹ backend      |        |          |         | 
+ℹ  api.ts      |  85.96 |    70.87 |   80.49 | 13-17 47-51 58-65 102-104 134 167-186 195 223 241-243 275-283 329-341 350-351 357 400 404-408 438-440
+ℹ  db.ts       |  89.26 |    94.87 |   85.71 | 11-23 29-31
+ℹ  jobs.ts     |  86.00 |   100.00 |   75.00 | 30-36
+ℹ  sandbox.ts  |  46.15 |   100.00 |   50.00 | 6-12
+ℹ  settings.ts |  49.06 |    50.00 |   75.00 | 15-31 43-48 50-53
+ℹ ---------------------------------------------------------------------------------------------------------------------------------------------------
+ℹ all files    |  83.61 |    76.32 |   79.31 | 
+ℹ ---------------------------------------------------------------------------------------------------------------------------------------------------
+ℹ end of coverage report
+
+✖ failing tests:
+
+test at tests\api.mjs:36:1
+✖ tenant and role boundaries (53.9073ms)
+  Error: expected 403 "Forbidden", got 422 "Unprocessable Entity"
+      at TestContext.<anonymous> (D:\Ayush\Assessment 6\tests\api.mjs:39:74)
+      at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+      at async Test.run (node:internal/test_runner/test:1332:7)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:911:7)
+  ----
+      at Test._assertStatus (D:\Ayush\Assessment 6\node_modules\supertest\lib\test.js:535:14)
+      at D:\Ayush\Assessment 6\node_modules\supertest\lib\test.js:591:13
+      at Test._assertFunction (D:\Ayush\Assessment 6\node_modules\supertest\lib\test.js:568:13)
+      at Test.assert (D:\Ayush\Assessment 6\node_modules\supertest\lib\test.js:432:23)
+      at localAssert (D:\Ayush\Assessment 6\node_modules\supertest\lib\test.js:382:38)
+      at Server.<anonymous> (D:\Ayush\Assessment 6\node_modules\supertest\lib\test.js:126:7)
+      at Object.onceWrapper (node:events:630:28)
+      at Server.emit (node:events:509:28)
+      at emitCloseNT (node:net:2488:8)
+      at process.processTicksAndRejections (node:internal/process/task_queues:89:21)

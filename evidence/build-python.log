@@ -1,0 +1,100 @@
+#0 building with "desktop-linux" instance using docker driver
+
+#1 [internal] load build definition from Python.Dockerfile
+#1 transferring dockerfile: 591B 0.0s done
+#1 DONE 0.0s
+
+#2 [internal] load metadata for docker.io/library/postgres:17-bookworm
+#2 DONE 0.1s
+
+#3 [internal] load .dockerignore
+#3 transferring context: 233B done
+#3 DONE 0.0s
+
+#4 [internal] load build context
+#4 ...
+
+#5 [1/6] FROM docker.io/library/postgres:17-bookworm@sha256:1eff563f6c868b9b433566e9f3cf6e5c79fbd3b95bf70ec7277d376cdbfc50d7
+#5 resolve docker.io/library/postgres:17-bookworm@sha256:1eff563f6c868b9b433566e9f3cf6e5c79fbd3b95bf70ec7277d376cdbfc50d7 0.0s done
+#5 DONE 0.2s
+
+#5 [1/6] FROM docker.io/library/postgres:17-bookworm@sha256:1eff563f6c868b9b433566e9f3cf6e5c79fbd3b95bf70ec7277d376cdbfc50d7
+#5 extracting sha256:24397a51b4bbc1e5ac1af6231b18eae1e3762eeb93dc64a49039d4d85255c846 0.0s done
+#5 extracting sha256:bd601577229d39f2f8e45102f05aba35655bcadfa615954375e90a551fab9078
+#5 extracting sha256:bd601577229d39f2f8e45102f05aba35655bcadfa615954375e90a551fab9078 0.1s done
+#5 extracting sha256:273a40752861fa2a3e6d88c6dd3fcba8a5b58d46988b006e0c6c51f2336d8224 0.0s done
+#5 extracting sha256:2c19f8cb75f99cf72c72009caeeb3f33a5a8ec2c612eb26be82805db14b5807d
+#5 extracting sha256:2c19f8cb75f99cf72c72009caeeb3f33a5a8ec2c612eb26be82805db14b5807d 0.2s done
+#5 extracting sha256:e4f41589f5ae8a59314d4ca5ae8c875126a1ebdf4ee6157071166c49518923e3 0.0s done
+#5 extracting sha256:e82bd47ce1adcd7a3f34ef75d2219177e936a53a9f707bbdaf969499b07807db 0.0s done
+#5 extracting sha256:65b3d2b711b44a542216911f4eb1d7e952666e66943a7a533877555f8f1cda02 0.0s done
+#5 extracting sha256:0c806bf4269eea00f94a70ae0a5a2a52939a210da367c6418587e710add493c0
+#5 ...
+
+#4 [internal] load build context
+#4 transferring context: 33.02MB 1.6s done
+#4 DONE 1.7s
+
+#5 [1/6] FROM docker.io/library/postgres:17-bookworm@sha256:1eff563f6c868b9b433566e9f3cf6e5c79fbd3b95bf70ec7277d376cdbfc50d7
+#5 extracting sha256:0c806bf4269eea00f94a70ae0a5a2a52939a210da367c6418587e710add493c0 1.8s done
+#5 DONE 2.4s
+
+#5 [1/6] FROM docker.io/library/postgres:17-bookworm@sha256:1eff563f6c868b9b433566e9f3cf6e5c79fbd3b95bf70ec7277d376cdbfc50d7
+#5 extracting sha256:b3fe295a0def4b09fd70541c539cad100b0b5a081bad5e12f6314886bbc736b5 0.0s done
+#5 extracting sha256:5becdd7eb439fc1793b1071da3c378d40ee04dcef8ffd4888db4a0953ccdbcea 0.0s done
+#5 extracting sha256:61e9934b38e3ecf789ad1223f1d5ec578faa7a9364b7e7600ad70a91cb98f424 0.0s done
+#5 extracting sha256:fc6c6c6e80da2d4abcb1b53d02009167688d342880c07fd10690e9e0f5336079 0.0s done
+#5 DONE 2.4s
+
+#6 [2/6] WORKDIR /app
+#6 DONE 0.3s
+
+#7 [3/6] COPY .linux/python.tar.gz /tmp/python.tar.gz
+#7 DONE 0.1s
+
+#8 [4/6] COPY .linux/wheels /wheels
+#8 DONE 0.0s
+
+#9 [5/6] RUN mkdir /runtime && tar -xzf /tmp/python.tar.gz -C /runtime && /runtime/python/bin/python3 -m venv --copies /app/.venv && .venv/bin/python3 -m pip install --no-index --no-cache-dir --find-links /wheels fastapi==0.168.1 uvicorn==0.58.0 setuptools==84.2.1 && .venv/bin/python3 -m pip check
+#9 4.148 Looking in links: /wheels
+#9 4.150 Processing /wheels/fastapi-0.168.1-py3-none-any.whl
+#9 4.155 Processing /wheels/uvicorn-0.58.0-py3-none-any.whl
+#9 4.157 Processing /wheels/setuptools-84.2.1-py3-none-any.whl
+#9 4.162 Processing /wheels/starlette-1.10.0-py3-none-any.whl (from fastapi==0.168.1)
+#9 4.165 Processing /wheels/anyio-4.16.0-py3-none-any.whl (from fastapi==0.168.1)
+#9 4.166 Processing /wheels/pydantic-2.14.4-py3-none-any.whl (from fastapi==0.168.1)
+#9 4.171 Processing /wheels/typing_extensions-4.16.0-py3-none-any.whl (from fastapi==0.168.1)
+#9 4.172 Processing /wheels/typing_inspection-0.4.5-py3-none-any.whl (from fastapi==0.168.1)
+#9 4.174 Processing /wheels/annotated_doc-0.0.7-py3-none-any.whl (from fastapi==0.168.1)
+#9 4.175 Processing /wheels/opentelemetry_api-1.46.1-py3-none-any.whl (from fastapi==0.168.1)
+#9 4.178 Processing /wheels/click-8.5.1-py3-none-any.whl (from uvicorn==0.58.0)
+#9 4.179 Processing /wheels/h11-0.16.0-py3-none-any.whl (from uvicorn==0.58.0)
+#9 4.182 Processing /wheels/idna-3.22-py3-none-any.whl (from anyio>=4.1.0->fastapi==0.168.1)
+#9 4.185 Processing /wheels/annotated_types-0.8.0-py3-none-any.whl (from pydantic>=2.9.0->fastapi==0.168.1)
+#9 4.187 Processing /wheels/pydantic_core-2.50.5-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.whl (from pydantic>=2.9.0->fastapi==0.168.1)
+#9 4.215 Installing collected packages: typing-extensions, setuptools, idna, h11, click, annotated-types, annotated-doc, uvicorn, typing-inspection, pydantic-core, opentelemetry-api, anyio, starlette, pydantic, fastapi
+#9 4.246   Attempting uninstall: setuptools
+#9 4.247     Found existing installation: setuptools 79.0.1
+#9 4.263     Uninstalling setuptools-79.0.1:
+#9 4.273       Successfully uninstalled setuptools-79.0.1
+#9 5.079 
+#9 5.079 Successfully installed annotated-doc-0.0.7 annotated-types-0.8.0 anyio-4.16.0 click-8.5.1 fastapi-0.168.1 h11-0.16.0 idna-3.22 opentelemetry-api-1.46.1 pydantic-2.14.4 pydantic-core-2.50.5 setuptools-84.2.1 starlette-1.10.0 typing-extensions-4.16.0 typing-inspection-0.4.5 uvicorn-0.58.0
+#9 5.222 No broken requirements found.
+#9 DONE 5.4s
+
+#10 [6/6] COPY intelligence.py ./
+#10 DONE 0.1s
+
+#11 exporting to image
+#11 exporting layers
+#11 exporting layers 4.3s done
+#11 exporting manifest sha256:7d847bb12acbb493ad4d6e914ec3db4ef7d21f19d4a8b455fc865bda8c9fa29c 0.0s done
+#11 exporting config sha256:23d5eef2e985df536cdca42cd27cba96111d8210260b9394d2e077ea6ddef584 0.0s done
+#11 exporting attestation manifest sha256:cb19dae0c3422c9b952e3b93aec1f3aee4eb6f405b445e8699c3487e3a1a5d1f 0.0s done
+#11 exporting manifest list sha256:c0b6eb730bba15408704b5685c0d5189d636b4eb5ac2240664b8aac3594605c5 0.0s done
+#11 naming to docker.io/library/clientsphere-proof-python:local done
+#11 unpacking to docker.io/library/clientsphere-proof-python:local
+#11 unpacking to docker.io/library/clientsphere-proof-python:local 1.2s done
+#11 DONE 5.6s
+
+View build details: docker-desktop://dashboard/build/desktop-linux/desktop-linux/p3o27sc2wlqfod3bzd7mkqocj

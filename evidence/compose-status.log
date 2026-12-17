@@ -1,0 +1,8 @@
+api Up 26 seconds (healthy)
+db Up 34 seconds (healthy)
+intelligence Up 34 seconds (healthy)
+monitor Up Less than a second
+proxy Up Less than a second
+redis Up 34 seconds (healthy)
+web Up 20 seconds (healthy)
+worker Up 20 seconds (healthy)

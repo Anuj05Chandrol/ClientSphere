@@ -1,0 +1,12 @@
+nginx 200 TLSv1.3 true
+{"postgres":"ready","intelligence":"ready","uptime":32.36541892,"requests":15}
+{"status":"success","data":{"resultType":"vector","result":[]}}
+file:///D:/Ayush/Assessment%206/verify-operations.mjs:16
+assert.equal(result.data.result[0].metric.job,'crm')
+                                   ^
+
+TypeError: Cannot read properties of undefined (reading 'metric')
+    at file:///D:/Ayush/Assessment%206/verify-operations.mjs:16:36
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+
+Node.js v24.18.1

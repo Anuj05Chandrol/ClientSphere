@@ -1,0 +1,16 @@
+# Boundaries and follow-up
+- **01** Checks cover the tested screens and keyboard interactions. No screen-reader user study was performed.
+- **02** Deleted entities retire their replay keys. Other writes use versions or relationship constraints.
+- **03** Global stages and a shared item table remain design trade-offs. The migration was tested on synthetic scale.
+- **04** Role visibility is predefined. The additional team editor can edit shared records but cannot delete another owner’s records.
+- **05** Exact phone or email matching can miss near duplicates. Multiple candidates require manual review.
+- **06** Probabilities are fixed assumptions. Historical seed closures are approximate.
+- **07** The test interrupted the worker in a separate Compose project. Thresholds use numeric comparisons.
+- **08** The four requested local simulations share a signing key. No third-party service is connected.
+- **09** Requires prepared Linux x64 dependencies and cached base images. The isolated proof database uses temporary storage.
+- **10** Simulated roles only. No actual independent reviewer, hosted branch controls, commits or remote activity.
+- **11** Public feed snapshots can lag disclosures. The scan excludes OS packages. No hosted workflow or image publication.
+- **12** The endurance measurement uses PGlite and a live Python service. Service interruptions ran separately on PostgreSQL and Redis.
+- **13** The harness injects signatures and runtime variables. Postman desktop execution and every possible error variant remain unverified.
+- **14** The local certificate, ephemeral monitoring store and desktop credentials are for simulation only. No external availability or long-term recovery claim.
+- **15** The isolated comparison demonstrates query behavior. Some before states use controlled fixtures.

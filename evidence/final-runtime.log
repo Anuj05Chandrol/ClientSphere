@@ -1,0 +1,123 @@
+INFO:     Started server process [31104]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:8100 (Press CTRL+C to quit)
+Ready
+▲ Next.js 16.5.2 (webpack)
+- Local:         http://127.0.0.1:3000
+- Network:       http://127.0.0.1:3000
+- Environments: .env
+✓ Ready in 828ms
+✓ Running next.config.mjs took 32ms
+
+INFO:     127.0.0.1:60396 - "POST /forecast HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60397 - "POST /priority HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60396 - "POST /forecast HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60397 - "POST /priority HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60396 - "POST /forecast HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60397 - "POST /priority HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60396 - "POST /forecast HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60397 - "POST /priority HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60396 - "POST /forecast HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60397 - "POST /priority HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60396 - "POST /forecast HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60397 - "POST /priority HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60396 - "POST /forecast HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60397 - "POST /priority HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60396 - "POST /forecast HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60397 - "POST /priority HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60396 - "POST /preview HTTP/1.1" 422 Unprocessable Entity
+INFO:     127.0.0.1:60396 - "POST /preview HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60396 - "POST /preview HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60396 - "POST /forecast HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60397 - "POST /priority HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60396 - "POST /forecast HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60397 - "POST /priority HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60396 - "POST /forecast HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60397 - "POST /priority HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60466 - "POST /forecast HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60486 - "POST /forecast HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60487 - "POST /priority HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60486 - "POST /forecast HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60487 - "POST /priority HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60486 - "POST /forecast HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60487 - "POST /priority HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60486 - "POST /preview HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60486 - "POST /forecast HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60487 - "POST /priority HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60486 - "POST /forecast HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60487 - "POST /priority HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60536 - "POST /forecast HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60536 - "POST /forecast HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60545 - "POST /priority HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60536 - "POST /preview HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60536 - "POST /preview HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60573 - "POST /forecast HTTP/1.1" 200 OK
+{"id":"c01120d3-760f-41fb-a917-d8f963a5fb61","path":"/health","status":200}
+ GET / 200 in 318ms (next.js: 187ms, application-code: 131ms)
+{"id":"f3b5b808-bcf9-4617-be91-f093df3ef3ba","path":"/login","status":200}
+INFO:     127.0.0.1:60594 - "POST /forecast HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60595 - "POST /priority HTTP/1.1" 200 OK
+{"id":"0d37ea7d-e4e9-4e5d-94cc-16b013fe7aeb","path":"/workspace","status":200}
+INFO:     127.0.0.1:60594 - "POST /preview HTTP/1.1" 200 OK
+{"id":"9e7b7a57-d8e2-4c10-969b-44babd0f8b45","path":"/preview","status":200}
+{"id":"d3bb4b9d-68d8-444e-b0c3-05e5c0cb73cb","path":"/logout","status":200}
+{"id":"a90e47cb-7b83-4197-ad49-707d6e476cf7","path":"/login","status":200}
+INFO:     127.0.0.1:60594 - "POST /forecast HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60595 - "POST /priority HTTP/1.1" 200 OK
+{"id":"abf83c62-3684-45bd-b6ce-fc5af6a2e6bd","path":"/workspace","status":200}
+{"id":"55a86644-3efc-4813-b03c-3a02639b192e","path":"/logout","status":200}
+{"id":"a113c80d-7ebf-4a84-8475-cb3a1a611d32","path":"/login","status":200}
+INFO:     127.0.0.1:60594 - "POST /forecast HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60595 - "POST /priority HTTP/1.1" 200 OK
+{"id":"94a235ba-879e-445a-8479-373789bce9ce","path":"/workspace","status":200}
+{"id":"1fffcb37-ef5c-4511-8370-f59c9527bb4d","path":"/logout","status":200}
+{"id":"973c065c-3325-4065-9b83-5a505e43a797","path":"/login","status":200}
+INFO:     127.0.0.1:60594 - "POST /forecast HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60595 - "POST /priority HTTP/1.1" 200 OK
+{"id":"ecc4e2f1-a6d5-49e0-933e-220a33b8cf8b","path":"/workspace","status":200}
+{"id":"f3d3e697-cc5d-49e5-84b6-1b7b3f0f7979","path":"/logout","status":200}
+{"id":"830ba725-4184-4140-95aa-ea266f343b0f","path":"/login","status":200}
+INFO:     127.0.0.1:60594 - "POST /forecast HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60595 - "POST /priority HTTP/1.1" 200 OK
+{"id":"17611f94-b316-4116-a6c0-c80b4b5daa6e","path":"/workspace","status":200}
+{"id":"cbc9ffc7-9328-409b-8698-61fc9350a3c0","path":"/logout","status":200}
+{"id":"d9edbd32-0f2c-4ede-a6c9-f21f4f9fdb41","path":"/register","status":200}
+INFO:     127.0.0.1:60594 - "POST /forecast HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60595 - "POST /priority HTTP/1.1" 200 OK
+{"id":"6ee98adb-57a1-4788-bf50-cbdec78801d3","path":"/workspace","status":200}
+INFO:     127.0.0.1:60594 - "POST /preview HTTP/1.1" 200 OK
+{"id":"37207686-5a22-43bc-a1b9-03a2cd5372ac","path":"/preview","status":200}
+INFO:     127.0.0.1:60594 - "POST /preview HTTP/1.1" 200 OK
+{"id":"004b9f29-e409-4017-8bb5-e70d49c6baa5","path":"/import","status":200}
+INFO:     127.0.0.1:60594 - "POST /forecast HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60595 - "POST /priority HTTP/1.1" 200 OK
+{"id":"5df2e32a-2a54-42c4-ac1f-ccb735835253","path":"/workspace","status":200}
+{"id":"53cbb7cd-f90a-4be1-ba45-caf8398b9494","path":"/settings","status":200}
+INFO:     127.0.0.1:60594 - "POST /forecast HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60595 - "POST /priority HTTP/1.1" 200 OK
+{"id":"e0ed9419-687f-4d3f-a4e2-8e847c1d67fa","path":"/workspace","status":200}
+{"id":"9145e5de-c027-4856-8e69-d86ea4576c38","path":"/consent","status":200}
+INFO:     127.0.0.1:60594 - "POST /forecast HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60595 - "POST /priority HTTP/1.1" 200 OK
+{"id":"b6fe666d-ab9f-4bba-a5ee-739bc4bdcdc0","path":"/workspace","status":200}
+{"id":"5bb96551-92b5-4240-821f-83cad8961a2f","path":"/events","status":200}
+{"id":"e3876b56-b0a9-4f1a-9236-bc820ae2ac9b","path":"/simulate","status":200}
+INFO:     127.0.0.1:60594 - "POST /forecast HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60595 - "POST /priority HTTP/1.1" 200 OK
+{"id":"195c0354-5236-4433-b044-fb963242aaac","path":"/workspace","status":200}
+{"id":"7c26d305-65c6-4527-a585-7604fa92f149","path":"/events","status":200}
+{"id":"8722c1f9-c2da-4723-bf44-6af08cdb2799","path":"/simulate","status":200}
+INFO:     127.0.0.1:60594 - "POST /forecast HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60595 - "POST /priority HTTP/1.1" 200 OK
+{"id":"79d5f500-8e66-489f-8870-83017f637d04","path":"/workspace","status":200}
+{"id":"fd807438-c7e5-40ca-8223-cfe75ffc2d01","path":"/events","status":200}
+{"id":"3311b570-d1f6-459f-a030-d7a87b1617b0","path":"/simulate","status":200}
+INFO:     127.0.0.1:60594 - "POST /forecast HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60595 - "POST /priority HTTP/1.1" 200 OK
+{"id":"49ad6454-b467-4f41-b17b-ef929ac14147","path":"/workspace","status":200}
+{"id":"96fff9b4-0721-44bc-84b5-53d6c1fe5409","path":"/events","status":200}
+{"id":"7008c9b2-83e2-4eb1-abfd-58efb73e75ef","path":"/simulate","status":200}
+INFO:     127.0.0.1:60594 - "POST /forecast HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60595 - "POST /priority HTTP/1.1" 200 OK
+{"id":"680f0d5a-5fff-4e98-b557-9b65135318b7","path":"/workspace","status":200}

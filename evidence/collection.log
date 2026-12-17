@@ -1,0 +1,53 @@
+{"id":"4531f11e-d6b4-44aa-8fb3-4b89539b56bb","path":"/health","status":200}
+✔ GET health (52.2348ms)
+{"id":"0c42b982-c8a9-46b0-be12-fc24da384fe8","path":"/register","status":200}
+✔ POST register (59.0779ms)
+{"id":"103f441a-ef5b-463a-8208-c0dfa12605b7","path":"/login","status":200}
+✔ POST login (32.1534ms)
+{"id":"f7f9e229-2b0c-4462-a8d0-99288c8ff840","path":"/refresh","status":200}
+✔ POST refresh (5.4002ms)
+{"id":"62707b28-13fc-4042-bf13-a866e9495c2d","path":"/workspace","status":200}
+✔ GET workspace (77.2708ms)
+{"id":"0beed47e-8c48-4ed6-8793-fa22ec70ad58","path":"/settings","status":200}
+✔ POST settings (9.855ms)
+{"id":"b74ccdf8-3c6f-4d3e-bb2e-774522ae9783","path":"/items/Contacts","status":200}
+✔ GET items/Contacts (8.7603ms)
+{"id":"312b1fb5-c48f-486f-90a4-91ab2894155c","path":"/items","status":200}
+✔ POST items (12.0795ms)
+{"id":"29c21acd-2003-48fa-b17a-ec8e3141461e","path":"/items/244","status":200}
+✔ PUT items/{{itemId}} (9.9739ms)
+{"id":"058b3681-14f8-4282-93ce-aa9b2ab9946e","path":"/items/244","status":200}
+✔ DELETE items/{{itemId}} (11.8085ms)
+{"id":"250c69f8-3c47-44a0-a0f5-2dff841f2355","path":"/relationships","status":200}
+✔ POST relationships (5.695ms)
+{"id":"643192ec-d04c-4f30-921c-d89b75e50d46","path":"/preview","status":200}
+✔ POST preview (20.8066ms)
+{"id":"c3aef605-89bf-431e-bacf-b141d193e45e","path":"/import","status":200}
+✔ POST import (17.75ms)
+{"id":"238dea24-f4ab-46a4-acd0-d3348f6c3ac2","path":"/imports","status":200}
+✔ GET imports (4.1771ms)
+{"id":"26507512-5b78-423a-91a4-bcb192040443","path":"/imports/1","status":200}
+✔ GET imports/{{batchId}} (4.58ms)
+{"id":"fdbf26c4-f482-4764-af78-7bedd8703707","path":"/imports/1","status":200}
+✔ PATCH imports/{{batchId}} (4.2169ms)
+{"id":"3cf09f0f-0d29-410b-ab53-6949a091454b","path":"/imports/1","status":200}
+✔ DELETE imports/{{batchId}} (4.6476ms)
+{"id":"baf1e752-5968-4cef-8ff7-34beafc09a45","path":"/consent","status":200}
+✔ POST consent (3.5194ms)
+{"id":"4d37b310-9011-4cbb-a3ea-74c2ef1d2db8","path":"/events","status":200}
+✔ POST events (6.2732ms)
+{"id":"d2af05d8-c08a-460b-86c3-c6209cbea47a","path":"/events","status":200}
+{"id":"d3486a97-3ecf-4ad9-bca1-1e93b761bba3","path":"/simulate","status":200}
+✔ POST simulate (10.4504ms)
+{"id":"a5ad51a7-3cfe-44a5-b21b-3df47acd6222","path":"/retry","status":409}
+✔ POST retry (6.9502ms)
+{"id":"6ca5090a-17ad-407e-a2e0-d86f296c0ab8","path":"/logout","status":200}
+✔ POST logout (3.8258ms)
+ℹ tests 22
+ℹ suites 0
+ℹ pass 22
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 2455.5406

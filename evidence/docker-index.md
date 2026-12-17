@@ -1,0 +1,9 @@
+- [Container-health](assessment-09-docker/screenshots/Container-health.png) — Database and intelligence readiness through the Docker frontend
+- [Container-overview](assessment-09-docker/screenshots/Container-overview.png) — Containerized frontend after login
+- [Persistent-record](assessment-09-docker/screenshots/Persistent-record.png) — Activity saved before PostgreSQL restart
+- [Container-import](assessment-09-docker/screenshots/Container-import.png) — Batch created after restart
+- [Container-policy](assessment-09-docker/screenshots/Container-policy.png) — Role and team access controls in Docker
+- [Container-monitor](assessment-09-docker/screenshots/Container-monitor.png) — Live application monitoring
+- [Requests](assessment-14-deployment/screenshots/Requests.png) — Prometheus /api/v1/query?query=crm_requests_total
+- [Uptime](assessment-14-deployment/screenshots/Uptime.png) — Prometheus /api/v1/query?query=crm_uptime_seconds
+- [Targets](assessment-14-deployment/screenshots/Targets.png) — Prometheus /api/v1/targets

@@ -1,0 +1,20 @@
+services:
+  proxy:
+    image: nginx:alpine
+    pull_policy: never
+    logging: {driver: none}
+    ports: ["127.0.0.1:34443:443"]
+    volumes:
+      - ./infrastructure/nginx.conf:/etc/nginx/conf.d/default.conf:ro
+      - ./.linux/certs:/certs:ro
+    depends_on:
+      web: {condition: service_healthy}
+  monitor:
+    image: prom/prometheus:latest
+    pull_policy: never
+    logging: {driver: none}
+    ports: ["127.0.0.1:39090:9090"]
+    volumes: ["./infrastructure/prometheus.yml:/etc/prometheus/prometheus.yml:ro"]
+    tmpfs: ["/prometheus:mode=1777"]
+    depends_on:
+      api: {condition: service_healthy}

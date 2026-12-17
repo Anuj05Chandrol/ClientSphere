@@ -1,0 +1,432 @@
+{"id":"6968c720-ad5d-4a41-8f4e-af612c4f454a","path":"/login","status":200}
+{"id":"f5cb7d12-2c20-4cec-a7c8-2338f27a1fed","path":"/login","status":200}
+{"id":"32342238-3168-487f-9414-f78162194581","path":"/login","status":200}
+{"id":"69a8370b-d493-4f03-99c2-53bac74be82d","path":"/workspace","status":401}
+{"id":"ba548b8c-1a40-4064-8f50-469b8aa3de5c","path":"/login","status":200}
+{"id":"23bf3b75-0d7e-4057-93c7-1a156c2f9dad","path":"/refresh","status":200}
+{"id":"2aabc570-775d-4be9-95e2-a132029393bc","path":"/workspace","status":401}
+{"id":"dadea8c9-b65b-4f7c-b0ad-26e1f10a82e7","path":"/logout","status":200}
+{"id":"d436f06d-e695-4077-bd2e-a2a81d652a3e","path":"/workspace","status":401}
+✔ authentication and rotation (47.4148ms)
+{"id":"11d006f6-5ac0-4bb6-a35d-6f6d9d887447","path":"/workspace","status":200}
+{"id":"06948bf2-6653-4a6b-b9f9-3d0ee795dd70","path":"/items/27","status":404}
+{"id":"d2b4e7ed-c567-4d05-91f0-9d343b1382c1","path":"/items","status":403}
+{"id":"c760f9a6-1d9e-4822-9b81-4b2fc307c78b","path":"/workspace","status":200}
+{"id":"293af8c0-5739-432a-8d0a-a79b5b263962","path":"/workspace","status":200}
+{"id":"638b8dfb-ec94-4a5f-8682-786073616091","path":"/login","status":200}
+{"id":"0580126d-f5bb-4069-84a7-5c55d988f858","path":"/workspace","status":200}
+✔ tenant and role boundaries (267.514ms)
+{"id":"1bcebc71-1ff7-4e61-bd09-a72288398830","path":"/workspace","status":200}
+{"id":"03fb093f-167b-4b53-8887-0173ddffcda9","path":"/items","status":409}
+{"id":"7dc72b21-e3e4-4148-930b-db07975e62e7","path":"/relationships","status":422}
+{"id":"eae66632-a890-41ae-ace0-ffcca4d5345a","path":"/workspace","status":200}
+✔ relationship integrity and duplicate contact (152.1159ms)
+{"id":"dfe54b77-f8ff-4aa3-9007-4074ea9b17e9","path":"/workspace","status":200}
+{"id":"aa33b347-0046-4261-b04f-0ebc274de05a","path":"/items/186","status":422}
+{"id":"c6e01a31-fb21-43a6-92c0-352b0ec0f6f4","path":"/items/186","status":200}
+{"id":"fe38146f-a197-4caf-9963-2752cd6b4920","path":"/items/186","status":409}
+✔ pipeline validation and stale writes (81.4315ms)
+{"id":"5a4006ab-2a2d-4db6-ab16-16a49328034c","path":"/workspace","status":200}
+{"id":"d2247a85-c3fc-4594-8acf-15e3d41814e4","path":"/import","status":422}
+{"id":"58359bac-7f8f-4aa0-b1c2-480c503d567a","path":"/import","status":200}
+{"id":"4145c210-4467-4301-a7b2-b200f2035620","path":"/import","status":200}
+{"id":"dc784772-1db5-4441-b10e-a11882a74e76","path":"/workspace","status":200}
+✔ import replay creates only one follow-up (184.9299ms)
+{"id":"28fcf6b4-84bf-4f79-b92e-601931627559","path":"/events","status":403}
+{"id":"513db99b-0f60-4b5d-b62d-4fcc05c97135","path":"/consent","status":200}
+{"id":"2c5cd2a1-bdc1-4a2b-b89b-f621acdfb031","path":"/events","status":403}
+{"id":"cc2006ec-ecbc-423a-916e-15c2c2d6bc18","path":"/events","status":200}
+{"id":"8d7bb6ea-5695-409f-8365-f3fdfdbde8e3","path":"/events","status":200}
+✔ signed event requires consent and is idempotent (23.1762ms)
+{"id":"64a59438-2c4f-4e93-b20e-f52c30eb0a42","path":"/items","status":200}
+{"id":"7be4aed2-26a5-45fa-91ec-4c587e832626","path":"/items","status":200}
+{"id":"a3a6e080-6d20-4928-a5c0-d6e5bd6f20cc","path":"/workspace","status":200}
+{
+  id: 1,
+  tenant: 1,
+  source: 249,
+  rule: 248,
+  owner: 1,
+  action: 'ProviderOffline',
+  title: 'Check',
+  due: '2026-12-17T07:10:00.674Z',
+  attempts: 3,
+  status: 'Failed',
+  source_version: 1
+}
+{"id":"7aac79f2-2f21-4ca7-9532-6cb4339c5458","path":"/retry","status":200}
+{"id":"7c448e37-17c3-43fc-b213-902effd46bbc","path":"/workspace","status":200}
+✔ failed action capped at three attempts then recovered once (177.8253ms)
+{"id":"14d6ee61-0de0-4cdc-a254-0594533c2eaa","path":"/health","status":200}
+✔ GET health (60.5293ms)
+{"id":"4a701f48-f460-4f88-bb0c-62dd60f3e97e","path":"/register","status":200}
+✔ POST register (61.3734ms)
+{"id":"6f2e4d2f-75ef-421b-86a3-95253858948e","path":"/login","status":200}
+✔ POST login (29.1569ms)
+{"id":"b01e354f-a4fa-4ebc-9f2a-52bf5d1e44cd","path":"/refresh","status":200}
+✔ POST refresh (6.6961ms)
+{"id":"dd095a3f-246d-4320-8b0b-d9af076d9a04","path":"/workspace","status":200}
+✔ GET workspace (84.4663ms)
+{"id":"06df2398-3de9-4541-8ad2-934d20014141","path":"/settings","status":200}
+✔ POST settings (10.0581ms)
+{"id":"51b6c469-62b6-4dae-b754-1d946a82d7bb","path":"/items/Contacts","status":200}
+✔ GET items/Contacts (8.5465ms)
+{"id":"6eb1caf9-0f9c-4107-96ec-e4c60a6013a0","path":"/items","status":200}
+✔ POST items (14.2335ms)
+{"id":"d16288da-a647-4c2e-b53b-93a47ca1d611","path":"/items/244","status":200}
+✔ PUT items/{{itemId}} (11.6575ms)
+{"id":"5f7a519d-5112-4122-a415-fe1a4bea61cb","path":"/items/244","status":200}
+✔ DELETE items/{{itemId}} (7.6646ms)
+{"id":"8197600b-83db-4e4e-a470-1d745670e5b3","path":"/relationships","status":200}
+✔ POST relationships (6.781ms)
+{"id":"b6413fc2-2965-473e-98b0-08cba51a53c4","path":"/preview","status":200}
+✔ POST preview (10.0188ms)
+{"id":"0d8dbdbb-13bc-4e4f-9525-8d6f292b0f54","path":"/import","status":200}
+✔ POST import (20.1691ms)
+{"id":"78d9538a-8ba4-4f1d-a98b-6e7af41b6998","path":"/imports","status":200}
+✔ GET imports (5.1555ms)
+{"id":"b9492669-970b-4dc3-b79d-2cb430e7c289","path":"/imports/1","status":200}
+✔ GET imports/{{batchId}} (5.7088ms)
+{"id":"a742dd37-c742-454e-b4dd-84c25d15f3e1","path":"/imports/1","status":200}
+✔ PATCH imports/{{batchId}} (5.7843ms)
+{"id":"2860a44b-a167-4128-9f2f-20d5f27ecc94","path":"/imports/1","status":200}
+✔ DELETE imports/{{batchId}} (5.1143ms)
+{"id":"e0c6c249-b368-4678-b07b-cf7ba130de22","path":"/consent","status":200}
+✔ POST consent (4.7782ms)
+{"id":"873b3ca3-7796-4986-ad27-eb431101f5f6","path":"/events","status":200}
+✔ POST events (8.8882ms)
+{"id":"e1fa77aa-9817-4808-ba04-42b92a7a21da","path":"/events","status":200}
+{"id":"8c292a98-2c52-429a-8f65-726c9522bb8c","path":"/simulate","status":200}
+✔ POST simulate (13.7573ms)
+{"id":"1b11f7dc-a10f-487e-876f-206b0e9b04f3","path":"/retry","status":409}
+✔ POST retry (7.2608ms)
+{"id":"b8ea91b5-2b17-4719-823a-3616a869fa04","path":"/logout","status":200}
+✔ POST logout (3.3704ms)
+{"id":"fcd1239e-9b3a-43ed-befd-360bb2d51b98","path":"/login","status":200}
+{"id":"a031c2c3-3752-4742-a323-0ceca4cb665e","path":"/login","status":200}
+{"id":"a35831b7-3812-407f-a73e-57ffcf722b46","path":"/settings","status":403}
+{"id":"b1db01fe-2824-47a8-aae8-8f2903a366c6","path":"/settings","status":404}
+{"id":"215fc3ea-7a86-417a-bf07-cada914e22b2","path":"/settings","status":200}
+{"id":"df1d63ce-ede7-423e-a2a6-1cde3d693df4","path":"/workspace","status":401}
+{"id":"1a60ea0f-d324-44b5-9ebd-0181c43ad539","path":"/settings","status":200}
+{"id":"0517bc56-3d71-4e24-8444-1eb795404293","path":"/login","status":200}
+✔ role change revokes session and updates membership atomically (59.8697ms)
+{"id":"ad8a23bd-91b1-4a01-8fdd-832b042d68c7","path":"/workspace","status":200}
+{"id":"3e3da014-e2a6-432c-bd55-def033fdf032","path":"/settings","status":200}
+{"id":"7dabff31-bc79-4463-b80d-7421ddd4f2f5","path":"/workspace","status":200}
+{"id":"9a75a6c6-d19f-46f9-9304-9023f62a2762","path":"/settings","status":200}
+✔ sensitive reads audited and masking configurable (185.3925ms)
+{"id":"074784ac-34e9-4c03-81dc-d7870780dafa","path":"/items","status":200}
+{"id":"69fb79e5-def4-4bfa-ac28-0a79369720ca","path":"/items","status":200}
+{"id":"b16ec7fa-8648-45ef-b151-b7bad262c5ba","path":"/items","status":409}
+{"id":"afaafc3b-1dd0-4757-8bf1-c0a719a260ce","path":"/items","status":200}
+{"id":"7e0d31dc-c152-4b58-8a54-1e1a3e0a474f","path":"/workspace","status":200}
+✔ idempotent create, custom attributes and linked call (127.5288ms)
+{"id":"303b7c3a-0380-46bd-9edd-979ea69cf7d8","path":"/items","status":409}
+✔ database rejects wrong stage or pipeline target (7.9159ms)
+{"id":"7c430671-4a22-41b1-bc80-b212c179fdc5","path":"/settings","status":200}
+{"id":"6a68fd81-8abd-481b-ae93-c00c6481a7a1","path":"/import","status":200}
+{"id":"3b4e11a7-3667-4806-8d65-a36a234b6543","path":"/workspace","status":200}
+{"id":"87c11a4a-a572-4cac-8f24-e9fa24c21b2d","path":"/settings","status":200}
+{"id":"c36ad825-bd82-44f5-9f33-f0317989cc86","path":"/workspace","status":200}
+✔ stored scoring, phone duplicate, history review and priority (191.7521ms)
+✔ database enforces edge types even without service checks (2.3043ms)
+{"id":"2e4df936-180c-4994-afe0-6e6b708d3ea4","path":"/login","status":401}
+{"id":"2ff05ac3-bc42-45ba-8491-fac9e83fa687","path":"/login","status":401}
+{"id":"2249519e-2ce5-4fa9-86e2-ab6f3aca02f5","path":"/login","status":401}
+{"id":"0900c66e-2739-4f7d-951c-a0b84555c776","path":"/login","status":401}
+{"id":"4a0db31c-0351-4492-babf-54a2952ec304","path":"/login","status":401}
+{"id":"7fcc251f-b46f-4f82-bfe0-fdb6cb373acf","path":"/login","status":401}
+{"id":"28a460f3-868e-4137-bfa6-d82740943332","path":"/login","status":401}
+{"id":"d6db98d2-4e96-42ae-af07-fe904c9268da","path":"/login","status":401}
+{"id":"cf55acc9-888f-40aa-81ad-9a829da096a1","path":"/login","status":401}
+{"id":"5e7bfbc9-a55c-4ed7-ba94-9115c5ce3960","path":"/login","status":401}
+{"id":"c02c8e95-217b-480c-ac6f-2c0c17e869b8","path":"/login","status":429}
+✔ repeated failed logins are throttled (25.8585ms)
+{"id":"92ee08b3-47cc-4389-88fb-b24d327ce4ff","path":"/health","status":503}
+✔ unavailable intelligence yields controlled 503 (3.4427ms)
+{"id":"d3c2b786-b63a-4f2d-b083-c1428f4bb0fe","path":"/login","status":200}
+{"id":"2351359b-51b8-427d-b225-67ac1bc3fa7f","path":"/login","status":200}
+{"id":"dc428f27-3c9f-4c08-9ce9-89fa4f931080","path":"/login","status":200}
+{"id":"8bbcc2d4-72d8-4063-a159-a5f6f36e4c34","path":"/login","status":200}
+{"id":"2282a62d-0f21-488b-87ef-2d0b12f2185a","path":"/workspace","status":200}
+{"id":"4503e2de-84f1-4a83-8dee-808d0c25ec58","path":"/settings","status":200}
+{"id":"225aa9af-f69e-4812-bdc0-8a22d67588ec","path":"/workspace","status":200}
+{"id":"44b5be21-8a9b-4946-9990-6fa49fd7942c","path":"/items/1","status":403}
+{"id":"43689451-4d53-45a1-95dd-e7eaca0dc1b5","path":"/settings","status":200}
+{"id":"11396394-e3f3-44bf-9e26-8fc456e78c4f","path":"/items/1","status":200}
+{"id":"ae70399c-f2e8-4be5-80a5-4b1a67fb638a","path":"/workspace","status":200}
+{"id":"e0bf1c44-05b3-4eb4-9d46-e602a27b3443","path":"/settings","status":200}
+{"id":"83acfbfe-7588-40db-9fc1-9ae4971e0b69","path":"/workspace","status":200}
+{"id":"32b5ffc2-c11a-4699-aaeb-5e8ce91d3c40","path":"/settings","status":404}
+✔ team reader, editor and revocation respect tenant boundaries (328.2047ms)
+{"id":"a281ef1a-c035-4efb-a27d-10fa1ddfe5ed","path":"/items","status":200}
+{"id":"12f7f1de-4030-48eb-9b8a-5079dd1da693","path":"/settings","status":200}
+{"id":"6f7690ef-c636-41c5-9063-a0419a053c37","path":"/items","status":403}
+{"id":"29bd235b-d1ae-42c6-ad42-184dcc07f830","path":"/items/244","status":403}
+{"id":"896f24fa-472a-4089-a944-02dafab4dc2f","path":"/items/244","status":403}
+{"id":"cd7dd198-fcfb-47b9-b088-4c6341f7fa23","path":"/settings","status":200}
+✔ resource denial blocks create, update and delete (26.5784ms)
+{"id":"06cd5861-c163-4e6e-bfea-b78b80129117","path":"/import","status":200}
+{"id":"ccffb866-95b1-4207-9149-a7e63b134972","path":"/import","status":200}
+{"id":"3c197fdf-8748-4ea3-b001-37e852f7110b","path":"/import","status":409}
+{"id":"e58fe4bc-7d08-4d36-b9a4-2e4232540acd","path":"/imports","status":200}
+{"id":"930072a9-0d83-43ca-aa58-560e3d308e14","path":"/imports/1","status":404}
+{"id":"2bbefd85-0163-4237-9cb5-c385f2a9c9e1","path":"/imports/1","status":403}
+{"id":"28292e3c-b1f9-43ba-8a5b-a01024f80ed2","path":"/imports/1","status":200}
+{"id":"46d24c21-406e-4e08-8bce-671d34f0815d","path":"/imports/1","status":409}
+{"id":"df81010d-2049-4707-916d-71b6caeb6717","path":"/imports/1","status":403}
+{"id":"2c5072ab-d74b-402f-a57a-b28e22cf9600","path":"/imports/1","status":200}
+✔ concurrent import replay, stale rename and tenant-safe removal (66.9011ms)
+{"id":"fc57f7cc-4be0-4ab6-82f5-053a8841b96f","path":"/login","status":200}
+{"id":"5329c1d9-0192-408b-9ab5-d81f67126c7b","path":"/workspace","status":200}
+✔ masked notes and directory never returned to support (86.9803ms)
+{"id":"ff8a617c-9d2d-4564-a47c-56bd33dc69c9","path":"/settings","status":200}
+{"id":"5824f6e4-8345-43df-859f-85e1a3a11e78","path":"/relationships","status":403}
+✔ read only managers cannot change relationship edges (9.8988ms)
+{"id":"0212a8a7-479b-4544-a920-4d7674bf8abc","path":"/items","status":200}
+{"id":"c2c6370f-e69f-42be-9869-b3ddc13092e1","path":"/items","status":200}
+{"id":"3874b549-0e6a-47c6-8b4e-e47316240bb0","path":"/items/248","status":200}
+{"id":"46643996-25dc-4745-a00d-e2ce0d83aaed","path":"/items","status":409}
+{"id":"30eb61b6-1adf-4546-8ef4-e2a246b0c027","path":"/import","status":409}
+✔ retired idempotency keys prevent resurrection after deletion (40.7858ms)
+{"id":"5eb508e3-1504-43ab-aa39-4eb686fe1a1c","path":"/import","status":200}
+{"id":"865562d4-9486-4272-bd52-738135c47f7f","path":"/workspace","status":200}
+{"id":"074fcf45-1d04-47ac-8b84-4671cf173928","path":"/settings","status":404}
+{"id":"9907e92e-c5d6-46fd-a778-f44337085b4f","path":"/settings","status":409}
+{"id":"24fcd31f-4e13-4335-8d98-ef8c82e10afb","path":"/settings","status":200}
+{"id":"9cad22d3-6a0a-4294-9538-d5011dc77416","path":"/settings","status":404}
+✔ duplicate field merge is scoped, version checked and atomic (154.4815ms)
+{"id":"4b298e25-437e-4c2d-884e-ba0f6381162f","path":"/items/Leads","status":200}
+{"id":"2086df64-7ed0-4d46-a030-b6664c397230","path":"/items/Leads","status":200}
+{"id":"caa2c0eb-c5be-4272-8712-f0e91ba1e970","path":"/items/Leads","status":200}
+{"id":"55d096c9-fd3b-4564-b905-ea04e8a700ad","path":"/items/Leads","status":200}
+{"id":"b088a089-822b-4d2f-9630-cf32dcca6f60","path":"/items/Leads","status":200}
+{"id":"fc2a82fb-ee3b-4efd-990a-6ec2f1a85196","path":"/items/Leads","status":200}
+{"id":"8534e99c-32b1-4200-989a-fc54cd51b89a","path":"/items/Leads","status":200}
+{"id":"22e73fd7-f5f5-4ff4-9f0b-5afda191d1e4","path":"/items/Leads","status":200}
+{"id":"4a68b9bf-abc3-4baf-bbc1-8bd92e6e8097","path":"/items/Leads","status":200}
+{"id":"ec091797-7a54-4515-99fa-a025a9734b8a","path":"/items/Leads","status":200}
+{"id":"006433c6-6cba-4af3-bd04-3f01746b4e43","path":"/items/Leads","status":200}
+{"id":"b47df728-4085-4ac3-9037-0b46b2ba7f83","path":"/items/Leads","status":200}
+{"id":"9b59c3be-c181-425b-b731-241e0878c628","path":"/items/Leads","status":200}
+{"id":"be326fc4-f493-4ea4-8bd5-8188837c3fad","path":"/items/Leads","status":200}
+{"id":"f622e43f-d7cc-4620-9bca-f8b8e23a7eea","path":"/items/Leads","status":200}
+{"id":"365bd337-34d5-46d2-b5ea-f570d6d304fa","path":"/items/Leads","status":200}
+{"id":"3e769a5d-3493-4ddc-acb1-4ee49ae27648","path":"/items/Leads","status":200}
+{"id":"29bf1818-8228-42c9-b91b-5efdf1aa65e0","path":"/items/Leads","status":200}
+{"id":"3175b609-faca-4237-8d94-202e57d60f39","path":"/items/Leads","status":200}
+{"id":"c71cc8bf-052d-4012-95a1-bcad037cc1bf","path":"/items/Leads","status":200}
+{"id":"a1667db8-1452-475b-878d-431dc3224371","path":"/items/Leads","status":200}
+{"id":"bea287ba-fe1b-4e4c-8e9c-4c33efa77740","path":"/items/Leads","status":200}
+{"id":"a51f72eb-835d-468f-b5c4-d13b315b12c3","path":"/items/Leads","status":200}
+{"id":"9bd1b33e-b10a-4c0c-973e-6c6728b206e5","path":"/items/Leads","status":200}
+{"id":"903af381-a612-4939-bbd9-3af36bdeeb6f","path":"/items/Leads","status":200}
+{"id":"84cb5f2f-e07a-4983-b7cb-fee190e1f009","path":"/items/Leads","status":200}
+{"id":"3556b4cf-6fe9-4cb9-832c-f93b4662ae52","path":"/items/Leads","status":200}
+{"id":"ba092135-9fb1-41af-bc2a-82a6cf2d8a92","path":"/items/Leads","status":200}
+{"id":"e4c0425d-fe47-4d8f-98fc-828f50709fc8","path":"/items/Leads","status":200}
+{"id":"d03252ee-dae4-4ade-9b81-f8cbb07d9446","path":"/items/Leads","status":200}
+{"id":"3830124d-3ebf-4fab-9179-74c54f5133cb","path":"/items/Leads","status":200}
+{"id":"6d5a1d83-5a58-44ff-895d-ea22d56bc551","path":"/items/Leads","status":200}
+{"id":"b5b30bb4-ae65-442f-af4c-4693a9c71b98","path":"/items/Leads","status":200}
+{"id":"78cee8bb-594e-4a6c-a26b-4ea5104113b9","path":"/items/Leads","status":200}
+{"id":"ed2cab95-a24f-41de-bebe-61de26d886c0","path":"/items/Leads","status":200}
+{"id":"11901fcd-931b-4b2a-a8eb-1324dd718c06","path":"/items/Leads","status":200}
+{"id":"cf199d19-c506-494b-980a-0d154e15df01","path":"/items/Leads","status":200}
+{"id":"91071b4e-9147-4e0a-a93c-758470238c0a","path":"/items/Leads","status":200}
+{"id":"c570c405-9cef-4156-ac2a-c041ae1816fd","path":"/items/Leads","status":200}
+{"id":"e38aff24-b35f-44fd-b258-2b3888d1dbb3","path":"/items/Leads","status":200}
+{"id":"724ec26e-09b0-4783-980f-33a0163304b4","path":"/items/Leads","status":200}
+{"id":"cf5548ff-6432-4750-b08f-e37b5c31be98","path":"/items/Leads","status":200}
+{"id":"735af172-d314-44ec-8f03-80069058f676","path":"/items/Leads","status":200}
+{"id":"976bdddf-61f9-4d56-9861-fce3b45ede23","path":"/items/Leads","status":200}
+{"id":"b5855f23-d708-415d-902e-98c6fc919ef5","path":"/items/Leads","status":200}
+{"id":"76886f9d-2521-46fa-8b06-8ab6d8314f48","path":"/items/Leads","status":200}
+{"id":"217dc19f-05bd-4621-b7a2-3c762aa6450a","path":"/items/Leads","status":200}
+{"id":"c8938fe2-cd00-4453-8af9-c7ddead8818b","path":"/items/Leads","status":200}
+{"id":"c3385607-648f-4ffd-9333-1893a045be47","path":"/items/Leads","status":200}
+{"id":"a5f72790-8f96-4420-b5d2-a7ef8681fdd0","path":"/items/Leads","status":200}
+{"id":"9f7209ce-401f-4f71-bdb5-6b56209f27f8","path":"/items/Leads","status":200}
+{"id":"fd56e698-acc1-45ee-b1a3-8ac68bf8f890","path":"/items/Leads","status":200}
+{"id":"df585b00-f54f-4411-a712-7686b649df08","path":"/items/Leads","status":200}
+{"id":"6ecffc7c-c0c8-4f87-b777-4ebf687f307f","path":"/items/Leads","status":200}
+{"id":"5376abc7-7d0a-43ec-9a69-0a17303ed1b2","path":"/items/Leads","status":200}
+{"id":"46ba6a70-729d-473d-9627-a9417d355685","path":"/items/Leads","status":200}
+{"id":"97e1f262-150e-4b55-9ef1-144f0e26518c","path":"/items/Leads","status":200}
+{"id":"7856c641-11d3-4bc9-ac21-af9cbc6d6d15","path":"/items/Leads","status":200}
+{"id":"3a31c27d-0795-4105-a61c-b6fc25bad3a5","path":"/items/Leads","status":200}
+{"id":"0f25edf7-3ec0-4c3d-9e5c-9a1bcc54cbba","path":"/items/Leads","status":200}
+{"id":"b959962f-6614-4acc-b790-cedf369a4f7d","path":"/items/Leads","status":200}
+{"id":"1c257a87-89b7-4d83-a64c-68c7ddbc0bc1","path":"/items/Leads","status":200}
+{"id":"60df65d6-af18-4eec-a367-123ba830bdd1","path":"/items/Leads","status":200}
+{"id":"61d0f260-4d91-4f3a-990e-930743a1d0db","path":"/items/Leads","status":200}
+{"id":"3ecc65ef-dd88-45ee-9913-ac290cdee47b","path":"/items/Leads","status":200}
+{"id":"031504a6-4510-44f5-ba26-d49c665b16af","path":"/items/Leads","status":200}
+{"id":"9abaa664-7fdb-4581-ac12-da67586a4e75","path":"/items/Leads","status":200}
+{"id":"8ec409c3-3456-495e-97c5-b994d34c291a","path":"/items/Leads","status":200}
+{"id":"5fb924a2-a0b7-492f-a0e6-64fc5d6a0614","path":"/items/Leads","status":200}
+{"id":"2833e95c-0cb5-4e9f-bdf4-c2278bd4a235","path":"/items/Leads","status":200}
+{"id":"5ce557bf-eef1-44f1-9521-9f891d7fd715","path":"/items/Leads","status":200}
+{"id":"cfb753ce-4409-485a-a420-cf4c7eacbaf7","path":"/items/Leads","status":200}
+{"id":"0a259281-9d00-425e-8e9f-130cc4b672ee","path":"/items/Leads","status":200}
+{"id":"45bd90c0-20e5-4666-aea4-1e6b6b851a60","path":"/items/Leads","status":200}
+{"id":"1969cd0d-6f88-48c8-9743-5c53574790ad","path":"/items/Leads","status":200}
+{"id":"af5ae9bb-80e4-4524-ae78-525c80a8f87f","path":"/items/Leads","status":200}
+{"id":"65e83684-521b-4997-8183-279278ba96fe","path":"/items/Leads","status":200}
+{"id":"e87fb8c1-e074-4e78-8a2b-69ce220f5260","path":"/items/Leads","status":200}
+{"id":"8bbb2c30-2b4b-40d4-963d-63a66c4de925","path":"/items/Leads","status":200}
+{"id":"865a580a-91bd-42d2-99db-2926c2ff356f","path":"/items/Leads","status":200}
+{"id":"eb23ba35-a118-4e9e-992c-04d231e4725c","path":"/items/Leads","status":200}
+{"id":"acba5410-1180-4ed9-b856-053319d52a25","path":"/items/Leads","status":200}
+{"id":"ccd7c653-30a3-463d-8cbe-343fb97d47b7","path":"/items/Leads","status":200}
+{"id":"1d4f380d-7c41-45f4-8e6e-56ecd2126f11","path":"/items/Leads","status":200}
+{"id":"1155d1f8-5512-4926-9f66-07b9c2e71f6e","path":"/items/Leads","status":200}
+{"id":"3188112e-dc45-4d77-9f87-60171529b68d","path":"/items/Leads","status":200}
+{"id":"6d3aea72-447e-4bb4-8e0f-bcb21413c551","path":"/items/Leads","status":200}
+{"id":"dc2dd00e-66fa-4db2-8330-332b55aff719","path":"/items/Leads","status":200}
+{"id":"503ead59-9639-457b-b674-6d8b82fdc205","path":"/items/Leads","status":200}
+{"id":"0c74ea58-0db6-4e49-8e4a-c742f29e185d","path":"/items/Leads","status":200}
+{"id":"fd1883c7-5238-464d-b0df-5be0fdd7aabe","path":"/items/Leads","status":200}
+{"id":"ea54248f-b201-48cf-8e61-40fcb7352215","path":"/items/Leads","status":200}
+{"id":"5cde20dd-d305-4ea6-a4dd-a6132cb8ac05","path":"/items/Leads","status":200}
+{"id":"87871a41-411a-474d-80c8-ce8426b53f5a","path":"/items/Leads","status":200}
+{"id":"fde8ed26-d174-4400-bb1b-a34d7528b557","path":"/items/Leads","status":200}
+{"id":"e1759cf1-ef0b-4538-89d3-7458d1ebc321","path":"/items/Leads","status":200}
+{"id":"cd52cfa1-8afe-4d05-b0f3-232a11aaee87","path":"/items/Leads","status":200}
+{"id":"45133e21-0971-4ae7-9a8d-bb6d3f139fa4","path":"/items/Leads","status":200}
+{"id":"265e910c-d4c5-4fc7-a73b-38a21d59cfb9","path":"/items/Leads","status":200}
+{"id":"612f8316-4caf-40e7-8c9d-01759a29152b","path":"/items/Leads","status":200}
+100 filtered reads in ms 609.2626999999998
+✔ parallel list load with tenant checks (609.7174ms)
+{"id":"090c6667-fc14-4b66-949a-7905398f9cbd","path":"/login","status":200}
+{"id":"29bdfb49-9d62-491a-8312-fb38f259b203","path":"/items","status":200}
+{"id":"9867b271-e1e6-4e05-91ad-680c7ab6dd9a","path":"/items","status":200}
+{"id":"c3b77919-89be-4681-977c-0a6b77b863ec","path":"/items/244","status":200}
+{"id":"7b6c5b1e-aea3-4b36-ad37-fafe8ed939e5","path":"/items","status":200}
+{
+  before: {
+    id: 245,
+    tenant: 1,
+    owner: 6,
+    kind: 'Leads',
+    name: 'Before',
+    email: null,
+    stage: 'Open',
+    amount: '0',
+    note: '',
+    version: 1,
+    created: '2026-12-17T07:09:46.958Z',
+    deal_stage: null,
+    closed: null,
+    pipeline: null,
+    phone: null
+  },
+  after: {
+    id: 247,
+    tenant: 1,
+    owner: 3,
+    kind: 'Leads',
+    name: 'After',
+    email: null,
+    stage: 'Open',
+    amount: '0',
+    note: '',
+    version: 1,
+    created: '2026-12-17T07:09:46.975Z',
+    deal_stage: null,
+    closed: null,
+    pipeline: null,
+    phone: null
+  }
+}
+{
+  sequentialQueries: 51,
+  loopMs: 15.84750000000031,
+  bulkQueries: 1,
+  bulkMs: 1.1362999999996646
+}
+✔ assignment correction via rule owner (44.5418ms)
+✔ reporting query count (19.3155ms)
+{
+  gross: 781600,
+  result: {
+    projection: 347130,
+    conversion: 0.15625,
+    dailyRevenue: 2510,
+    stages: [ [Object], [Object], [Object], [Object], [Object], [Object] ]
+  }
+}
+✔ forecast excludes lost revenue (30.7841ms)
+{"id":"2c98428f-3f72-4ac7-871e-6cfa109df041","path":"/login","status":200}
+{"id":"38025ea8-688b-43c1-a77c-be548d0a3e84","path":"/consent","status":200}
+{"id":"ab6c9e93-2605-40f3-9926-8617e7c1779e","path":"/events","status":200}
+{
+  event: { kind: 'Emails', event: 'evt-Emails', name: 'Sandbox Emails' },
+  attempt: 2,
+  id: 244
+}
+{"id":"39063fca-258a-4b83-b3f2-0b5003a2ca44","path":"/events","status":200}
+✔ Emails signed local callback (153.7169ms)
+{"id":"710de14c-668b-4911-8e15-9e8b9b72631a","path":"/events","status":200}
+{
+  event: { kind: 'Calendar', event: 'evt-Calendar', name: 'Sandbox Calendar' },
+  attempt: 1,
+  id: 245
+}
+{"id":"b34d0678-2205-496a-a845-3f776b8a1c13","path":"/events","status":200}
+✔ Calendar signed local callback (36.3161ms)
+{"id":"120626c4-7152-40dc-bfe8-f4202364ef60","path":"/events","status":200}
+{
+  event: { kind: 'Calls', event: 'evt-Calls', name: 'Sandbox Calls' },
+  attempt: 1,
+  id: 246
+}
+{"id":"2f42bdac-261a-4a13-a199-1ccda1433de1","path":"/events","status":200}
+✔ Calls signed local callback (33.6895ms)
+{"id":"7e6cd62c-4747-4160-91da-0cf1a3b7a52b","path":"/events","status":200}
+{
+  event: { kind: 'Leads', event: 'evt-Leads', name: 'Sandbox Leads' },
+  attempt: 1,
+  id: 247
+}
+{"id":"1a903990-ae07-4ea2-8eac-45925918c0e7","path":"/events","status":200}
+✔ Leads signed local callback (19.3451ms)
+{"id":"83053c76-8132-4a73-9931-7776d653be23","path":"/consent","status":200}
+{"id":"304da970-ed40-4c85-9e7a-9ad19e4352df","path":"/events","status":403}
+{"id":"2d7ffc41-c8dc-47e2-9b82-30808845c93e","path":"/consent","status":200}
+{"id":"3f3b3d00-cdfc-4ced-83da-689c53e1b9d5","path":"/events","status":200}
+✔ channel consent blocks even a valid signature until enabled (32.6105ms)
+{"id":"d7685039-3504-46a0-bfaa-581f51bdc294","path":"/events","status":409}
+✔ same event ID with changed payload is rejected (15.4808ms)
+{"id":"5a218f70-eac1-4152-a049-981cd3888a8a","path":"/items","status":422}
+{"id":"7e64ebf6-4fdd-4d1e-8172-c04df7e3f8d4","path":"/items","status":200}
+{"id":"d6254ebd-a7bf-4209-88bf-20da19b64999","path":"/items","status":200}
+{"id":"12df08ea-434b-4607-984a-b6bbcf0b7e98","path":"/items/251","status":200}
+✔ stage change schedules one follow-up and rejects invalid rule syntax (25.1482ms)
+TLSv1.3 true 200
+✔ local TLS proxy verifies certificate and forwards health request (127.5605ms)
+ℹ tests 56
+ℹ suites 0
+ℹ pass 56
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 11607.8323
+ℹ start of coverage report
+ℹ ------------------------------------------------------------------------
+ℹ file          | line % | branch % | funcs % | uncovered lines
+ℹ ------------------------------------------------------------------------
+ℹ backend       |        |          |         | 
+ℹ  api.ts       |  99.00 |    87.06 |   93.33 | 16-18 289 305 440 484 519
+ℹ  contracts.ts |  96.15 |   100.00 |   50.00 | 120-125
+ℹ  db.ts        |  91.58 |    94.87 |   85.71 | 11-23 29-31
+ℹ  imports.ts   | 100.00 |   100.00 |  100.00 | 
+ℹ  jobs.ts      |  86.00 |   100.00 |   75.00 | 30-36
+ℹ  sandbox.ts   | 100.00 |   100.00 |   66.67 | 
+ℹ  settings.ts  |  96.98 |    98.18 |  100.00 | 40-46
+ℹ ------------------------------------------------------------------------
+ℹ all files     |  97.17 |    91.59 |   90.14 | 
+ℹ ------------------------------------------------------------------------
+ℹ end of coverage report

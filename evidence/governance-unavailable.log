@@ -1,0 +1,184 @@
+{"id":"e7a3f840-9cdf-47fc-bc57-71342f432f98","path":"/login","status":200}
+{"id":"d8197d2b-06c2-499f-9648-63428463c25b","path":"/login","status":200}
+{"id":"4a616ddb-bf39-4c99-a895-3638ae3373f2","path":"/login","status":200}
+{"id":"a104fb8d-6fb7-4d83-b629-3e4badf96a11","path":"/login","status":200}
+{"id":"b5d329e2-ff43-44fc-9d8c-8a51114cdd26","path":"/workspace","status":503}
+✖ team reader, editor and revocation respect tenant boundaries (90.8375ms)
+{"id":"8ab58364-0571-4789-9a69-a192a7f9c27a","path":"/items","status":200}
+{"id":"d8b4c1ee-13e6-45da-9b83-209feffee70f","path":"/settings","status":200}
+{"id":"fb1b8df2-2baa-4414-8a49-73d15ba63292","path":"/items","status":403}
+{"id":"b4b6dc46-12c0-4b7b-a993-a3652367c655","path":"/items/244","status":403}
+{"id":"394567e8-daa8-4804-9984-d011e16026e1","path":"/items/244","status":403}
+{"id":"7189e752-8395-4ac9-ae94-7fb2e784ff49","path":"/settings","status":200}
+✔ resource denial blocks create, update and delete (47.8666ms)
+{"id":"fdb38196-f00d-4e86-9afd-b1755abf3599","path":"/import","status":503}
+{"id":"e5eeb556-5049-42d4-8b3d-ef2f13064394","path":"/import","status":503}
+✖ concurrent import replay, stale rename and tenant-safe removal (17.0724ms)
+{"id":"eef83aea-4133-4b93-a137-225350972b7f","path":"/login","status":200}
+{"id":"c3ec8694-cd68-4e1a-9365-e66c7391df1b","path":"/workspace","status":503}
+✖ masked notes and directory never returned to support (54.433ms)
+{"id":"80fcdb0a-4e86-4718-8543-fff9c34e6f88","path":"/items/Leads","status":200}
+{"id":"2568c701-f98d-40bd-9e04-06b868fb166c","path":"/items/Leads","status":200}
+{"id":"84fac171-9265-45b1-93be-7e5b3ab2fe23","path":"/items/Leads","status":200}
+{"id":"9c86cef4-28a7-47c4-ab5f-4903c6f7d520","path":"/items/Leads","status":200}
+{"id":"cc5da5eb-d5fa-47d9-b221-60c1410c78fb","path":"/items/Leads","status":200}
+{"id":"c8d49878-bc73-40af-849a-f522dfd9334c","path":"/items/Leads","status":200}
+{"id":"354f13e4-8523-4097-952e-901924b9465b","path":"/items/Leads","status":200}
+{"id":"4d120b91-1569-4e1d-9313-4beeb91a3e81","path":"/items/Leads","status":200}
+{"id":"1860e8f0-ea54-48b4-b654-cbc2516a97d0","path":"/items/Leads","status":200}
+{"id":"465fbc77-a6f1-477c-88ab-2d898e8a503a","path":"/items/Leads","status":200}
+{"id":"762b0b0d-f2fb-4ae0-ba4a-5d171f33b1ad","path":"/items/Leads","status":200}
+{"id":"e0391e3c-cdef-452e-9c8a-fb3102b3c3c9","path":"/items/Leads","status":200}
+{"id":"a78c1d4c-4c7f-40b2-b672-742947b09d14","path":"/items/Leads","status":200}
+{"id":"12509083-0b5a-433e-880d-b3bb2e238a71","path":"/items/Leads","status":200}
+{"id":"91c03bed-5cc4-49c2-a5ca-f88fabbbe417","path":"/items/Leads","status":200}
+{"id":"ef6869c7-9257-47f0-8829-879c998f5307","path":"/items/Leads","status":200}
+{"id":"850ea4c8-de55-4dc4-b943-963caef9bca7","path":"/items/Leads","status":200}
+{"id":"fd45f746-6ee4-4a18-a52b-db8481beb981","path":"/items/Leads","status":200}
+{"id":"b1daf855-4cc1-405d-94c7-903f82ad65f1","path":"/items/Leads","status":200}
+{"id":"16fadff2-5a03-4d55-8c65-7eed64b19725","path":"/items/Leads","status":200}
+{"id":"ad37c2ef-decb-47bb-9628-e345648a696b","path":"/items/Leads","status":200}
+{"id":"a48eb80f-b163-46f6-af4f-efa6d7cd3197","path":"/items/Leads","status":200}
+{"id":"56b3d085-1e15-417a-9835-25045c0e2461","path":"/items/Leads","status":200}
+{"id":"b3385acf-609e-4495-8190-2b703f9d1e24","path":"/items/Leads","status":200}
+{"id":"d82d3b36-df8f-418b-86f7-ef667b49ce52","path":"/items/Leads","status":200}
+{"id":"486e35ee-1bf2-4ac2-a4e6-a688be0e9fee","path":"/items/Leads","status":200}
+{"id":"a2674676-6490-4487-9ac5-5f736214f2a7","path":"/items/Leads","status":200}
+{"id":"2c7c8b70-5afa-4f3b-bc16-0e5ea83cd76f","path":"/items/Leads","status":200}
+{"id":"85bbae11-c9b1-41c5-8848-1c7688d7930c","path":"/items/Leads","status":200}
+{"id":"3d482456-58e0-4951-8728-1494c383e407","path":"/items/Leads","status":200}
+{"id":"1dfff903-446d-4385-874f-7c0f30e5e456","path":"/items/Leads","status":200}
+{"id":"239953f7-c666-4fb9-a02d-893b38c7262b","path":"/items/Leads","status":200}
+{"id":"b103b457-8051-44be-968d-a634d5e6b2d4","path":"/items/Leads","status":200}
+{"id":"d03409dd-2b59-4525-a3ab-6b879a84f368","path":"/items/Leads","status":200}
+{"id":"6c76f6cb-240c-4d74-a6c1-c824f22da612","path":"/items/Leads","status":200}
+{"id":"f380e67f-64ba-44d7-93bd-14ed0942df61","path":"/items/Leads","status":200}
+{"id":"68c0688f-8c1e-4e45-950d-5324fe86a2ee","path":"/items/Leads","status":200}
+{"id":"3e4ed922-dbc5-481d-bdca-5be1e653bfc4","path":"/items/Leads","status":200}
+{"id":"bf2ce480-fbcb-4164-9981-a452fb679f9d","path":"/items/Leads","status":200}
+{"id":"296b60f8-d806-4595-b755-33c8c7cf1dfd","path":"/items/Leads","status":200}
+{"id":"ea22233d-125b-434b-bde5-b21365941cbe","path":"/items/Leads","status":200}
+{"id":"fc153365-4313-42f2-b9e9-ec99a44d650d","path":"/items/Leads","status":200}
+{"id":"5fbf7a8b-88ee-41ee-8db8-509248e09e8a","path":"/items/Leads","status":200}
+{"id":"07f5c688-48d1-41e4-920f-8c4495d85336","path":"/items/Leads","status":200}
+{"id":"f795c82a-07b2-40b1-b442-582693677e0c","path":"/items/Leads","status":200}
+{"id":"590acc9f-a39e-4c64-a859-6ae308866cde","path":"/items/Leads","status":200}
+{"id":"fdffbaed-dd49-4fb8-86f7-ea24c3730214","path":"/items/Leads","status":200}
+{"id":"f0fd8ec8-c35c-418b-9487-c6895394ae49","path":"/items/Leads","status":200}
+{"id":"48228d4e-25b8-415b-8691-5ff09b9a5129","path":"/items/Leads","status":200}
+{"id":"f555b769-5146-4e0f-8aa0-ba33c4fbb61a","path":"/items/Leads","status":200}
+{"id":"b1c3aae9-4915-4b9a-9cd4-c53aba7a10ae","path":"/items/Leads","status":200}
+{"id":"8680da22-2f1b-4aae-ab41-b68386bf4015","path":"/items/Leads","status":200}
+{"id":"c457f291-27cb-49d5-be97-48b976a824fb","path":"/items/Leads","status":200}
+{"id":"94aa5859-edfc-44e8-9b42-4a1002dbfcfa","path":"/items/Leads","status":200}
+{"id":"13b15cde-bab4-4d2a-8b52-cbdf276dc285","path":"/items/Leads","status":200}
+{"id":"eb1c878b-f27e-4749-a54e-009639332e57","path":"/items/Leads","status":200}
+{"id":"535954f1-9f0f-45b4-83b2-bfdb8f9d67a9","path":"/items/Leads","status":200}
+{"id":"75beb59f-43a0-42a2-96e0-f927d998e690","path":"/items/Leads","status":200}
+{"id":"726cec95-4363-43e8-a6b2-90c8e805716b","path":"/items/Leads","status":200}
+{"id":"9fc185f1-64b4-48fc-bb97-c8e991320a60","path":"/items/Leads","status":200}
+{"id":"f65627e9-ac56-4b90-a941-b9269308c49b","path":"/items/Leads","status":200}
+{"id":"eb5e8883-3bbb-44c9-a774-e660c35b7314","path":"/items/Leads","status":200}
+{"id":"7e118fe2-2a3c-4afc-9bf7-db4a195b2e01","path":"/items/Leads","status":200}
+{"id":"47a5fcde-308e-4e6a-b509-b5ecacc89c33","path":"/items/Leads","status":200}
+{"id":"5e8ae794-36ee-4eaa-afa1-1c5961da546f","path":"/items/Leads","status":200}
+{"id":"20f7583d-cca0-45cf-9479-2979f2f8c50c","path":"/items/Leads","status":200}
+{"id":"c601a06b-a210-4a78-91ec-793d99940893","path":"/items/Leads","status":200}
+{"id":"51505147-3655-4d9a-9217-203a4bed6f0a","path":"/items/Leads","status":200}
+{"id":"58cb4146-1cde-4eb9-aea6-6f9556404c23","path":"/items/Leads","status":200}
+{"id":"c0e59938-191d-4d8d-acd2-56f78839c272","path":"/items/Leads","status":200}
+{"id":"577a278c-4be5-4d34-9c3d-b3b68d285a68","path":"/items/Leads","status":200}
+{"id":"c3eb677a-a651-476e-bd7b-4e6a71c90ffd","path":"/items/Leads","status":200}
+{"id":"ea0fe084-39bb-4ac0-ac43-5cee01012416","path":"/items/Leads","status":200}
+{"id":"c2024821-b8b4-4fc6-b267-1e19423a665a","path":"/items/Leads","status":200}
+{"id":"b14a1bbe-5b89-48b2-b02e-f7dcecfab389","path":"/items/Leads","status":200}
+{"id":"fc424790-a2cb-4712-a81e-3598938b143f","path":"/items/Leads","status":200}
+{"id":"d47b345b-fd4b-4b9b-87d3-06c29b97dd2e","path":"/items/Leads","status":200}
+{"id":"2f9acd38-85b1-4656-b1a7-040db16e6044","path":"/items/Leads","status":200}
+{"id":"2c790fff-f3d8-4d0e-870d-11fa69bfe6cd","path":"/items/Leads","status":200}
+{"id":"8dcb2d3a-3b11-4944-88b5-5ba0fdd26761","path":"/items/Leads","status":200}
+{"id":"3371f9e7-743e-4824-ad60-f02dff6adaa0","path":"/items/Leads","status":200}
+{"id":"828b9d48-2906-4ef2-a235-da425327100a","path":"/items/Leads","status":200}
+{"id":"561376a8-1429-43df-b443-fbffbab02696","path":"/items/Leads","status":200}
+{"id":"cf1215e5-9e5e-4283-bbb8-010c5038b95e","path":"/items/Leads","status":200}
+{"id":"5aace42f-143d-4021-b905-da2ea4249c63","path":"/items/Leads","status":200}
+{"id":"ced6d9cc-9142-4860-abfb-de536a3ef1a0","path":"/items/Leads","status":200}
+{"id":"5f0878f6-34b1-450c-895e-378fb809d24a","path":"/items/Leads","status":200}
+{"id":"74b8b777-bbac-45ee-adc8-162c4399e220","path":"/items/Leads","status":200}
+{"id":"ee3a7730-b04e-4abc-bc78-50868e894d19","path":"/items/Leads","status":200}
+{"id":"3dabc0b4-a90a-4ec8-86bd-97c8c66ddea5","path":"/items/Leads","status":200}
+{"id":"8a886d2b-932b-4a8f-b518-fdc79b62e3e2","path":"/items/Leads","status":200}
+{"id":"6be784eb-a20c-41e4-9b5e-619976d28efd","path":"/items/Leads","status":200}
+{"id":"2807d683-869f-4fd5-8c0e-6c28f6f47baa","path":"/items/Leads","status":200}
+{"id":"10223d40-d5c2-4e9b-b4b3-6bc056f6abab","path":"/items/Leads","status":200}
+{"id":"914782c0-075e-4260-b6b6-42c81c970475","path":"/items/Leads","status":200}
+{"id":"f1441549-31c3-4112-aa1d-a35cb68bb27b","path":"/items/Leads","status":200}
+{"id":"9b7f0c6a-8dcc-4a59-b1c2-1a3a43eb18a2","path":"/items/Leads","status":200}
+{"id":"36cadd49-7b5c-4a59-8477-089deab5509e","path":"/items/Leads","status":200}
+{"id":"6e05c781-2660-4037-a526-b02f30f1ba53","path":"/items/Leads","status":200}
+{"id":"490fff74-5d1c-47fd-b39a-be20297ca23d","path":"/items/Leads","status":200}
+100 filtered reads in ms 496.6694000000002
+✔ parallel list load with tenant checks (498.7647ms)
+ℹ tests 5
+ℹ suites 0
+ℹ pass 2
+ℹ fail 3
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 3785.6378
+
+✖ failing tests:
+
+test at tests\governance.mjs:13:1
+✖ team reader, editor and revocation respect tenant boundaries (90.8375ms)
+  Error: expected 200 "OK", got 503 "Service Unavailable"
+      at west (D:\Ayush\Assessment 6\tests\governance.mjs:12:52)
+      at TestContext.<anonymous> (D:\Ayush\Assessment 6\tests\governance.mjs:14:20)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1325:25)
+      at Test.start (node:internal/test_runner/test:1191:17)
+      at startSubtestAfterBootstrap (node:internal/test_runner/harness:385:17)
+      at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+  ----
+      at Test._assertStatus (D:\Ayush\Assessment 6\node_modules\supertest\lib\test.js:535:14)
+      at D:\Ayush\Assessment 6\node_modules\supertest\lib\test.js:591:13
+      at Test._assertFunction (D:\Ayush\Assessment 6\node_modules\supertest\lib\test.js:568:13)
+      at Test.assert (D:\Ayush\Assessment 6\node_modules\supertest\lib\test.js:432:23)
+      at localAssert (D:\Ayush\Assessment 6\node_modules\supertest\lib\test.js:382:38)
+      at Server.<anonymous> (D:\Ayush\Assessment 6\node_modules\supertest\lib\test.js:126:7)
+      at Object.onceWrapper (node:events:630:28)
+      at Server.emit (node:events:509:28)
+      at emitCloseNT (node:net:2488:8)
+      at process.processTicksAndRejections (node:internal/process/task_queues:89:21)
+
+test at tests\governance.mjs:33:1
+✖ concurrent import replay, stale rename and tenant-safe removal (17.0724ms)
+  Error: expected 200 "OK", got 503 "Service Unavailable"
+      at TestContext.<anonymous> (D:\Ayush\Assessment 6\tests\governance.mjs:36:40)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1325:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:911:18)
+      at Test.postRun (node:internal/test_runner/test:1465:19)
+      at Test.run (node:internal/test_runner/test:1390:12)
+      at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:911:7)
+  ----
+      at Test._assertStatus (D:\Ayush\Assessment 6\node_modules\supertest\lib\test.js:535:14)
+      at D:\Ayush\Assessment 6\node_modules\supertest\lib\test.js:591:13
+      at Test._assertFunction (D:\Ayush\Assessment 6\node_modules\supertest\lib\test.js:568:13)
+      at Test.assert (D:\Ayush\Assessment 6\node_modules\supertest\lib\test.js:432:23)
+      at localAssert (D:\Ayush\Assessment 6\node_modules\supertest\lib\test.js:382:38)
+      at Server.<anonymous> (D:\Ayush\Assessment 6\node_modules\supertest\lib\test.js:126:7)
+      at Object.onceWrapper (node:events:630:28)
+      at Server.emit (node:events:509:28)
+      at emitCloseNT (node:net:2488:8)
+      at process.processTicksAndRejections (node:internal/process/task_queues:89:21)
+
+test at tests\governance.mjs:50:1
+✖ masked notes and directory never returned to support (54.433ms)
+  TypeError: Cannot read properties of undefined (reading 'length')
+      at TestContext.<anonymous> (D:\Ayush\Assessment 6\tests\governance.mjs:53:23)
+      at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+      at async Test.run (node:internal/test_runner/test:1332:7)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:911:7)

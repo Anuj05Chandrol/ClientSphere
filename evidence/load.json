@@ -1,0 +1,50 @@
+{
+  "tenants": [
+    {
+      "tenant": 1,
+      "count": 10110
+    },
+    {
+      "tenant": 2,
+      "count": 10000
+    }
+  ],
+  "seconds": 120.0494022,
+  "requests": 4588,
+  "concurrency": 8,
+  "pages": 4584,
+  "p50ms": 38,
+  "p95ms": 60,
+  "p99ms": 73,
+  "snapshots": [
+    {
+      "tenant": 1,
+      "ms": 365,
+      "bytes": 3156513,
+      "transferBytes": 123242,
+      "encoding": "gzip"
+    },
+    {
+      "tenant": 2,
+      "ms": 307,
+      "bytes": 3119167,
+      "transferBytes": 120630,
+      "encoding": "gzip"
+    },
+    {
+      "tenant": 1,
+      "ms": 309,
+      "bytes": 3166319,
+      "transferBytes": 124031,
+      "encoding": "gzip"
+    },
+    {
+      "tenant": 2,
+      "ms": 286,
+      "bytes": 3119192,
+      "transferBytes": 120628,
+      "encoding": "gzip"
+    }
+  ],
+  "failures": []
+}

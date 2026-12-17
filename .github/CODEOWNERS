@@ -1,0 +1,3 @@
+* @crm-reviewers
+/database/ @database-reviewers
+/backend/ @security-reviewers

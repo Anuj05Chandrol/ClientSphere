@@ -1,0 +1,54 @@
+{"id":"23359ff1-a09d-48b2-9fae-162cbacb74a6","path":"/login","status":200}
+{"id":"103aad53-c53d-43f1-b645-cbf08d783aab","path":"/consent","status":200}
+{"id":"ca78ab03-5aba-4731-931a-e0de34d02e2b","path":"/events","status":200}
+{
+  event: { kind: 'Emails', event: 'evt-Emails', name: 'Sandbox Emails' },
+  attempt: 2,
+  id: 244
+}
+{"id":"5890a35f-c8b6-49ae-be14-0e885a9a174e","path":"/events","status":200}
+✔ Emails signed local callback (140.6813ms)
+{"id":"a53ee529-89a2-4822-bd6e-41c9b9b7da54","path":"/events","status":200}
+{
+  event: { kind: 'Calendar', event: 'evt-Calendar', name: 'Sandbox Calendar' },
+  attempt: 1,
+  id: 245
+}
+{"id":"53b7b1a6-cfc1-4a6a-8462-2970fb1504d0","path":"/events","status":200}
+✔ Calendar signed local callback (17.8794ms)
+{"id":"a710a931-6a3b-47ec-bef0-d9ee3f712ed2","path":"/events","status":200}
+{
+  event: { kind: 'Calls', event: 'evt-Calls', name: 'Sandbox Calls' },
+  attempt: 1,
+  id: 246
+}
+{"id":"eb5ea2dc-b489-4f7d-b457-08f23ca3c851","path":"/events","status":200}
+✔ Calls signed local callback (31.3988ms)
+{"id":"c1e2fefa-c95d-4289-a835-f7c8d77708db","path":"/events","status":200}
+{
+  event: { kind: 'Leads', event: 'evt-Leads', name: 'Sandbox Leads' },
+  attempt: 1,
+  id: 247
+}
+{"id":"029b0476-4c4b-4b7e-be7d-4d627c52ed72","path":"/events","status":200}
+✔ Leads signed local callback (34.4065ms)
+{"id":"04cd4f1c-f959-4e04-bff0-ed523baa88ab","path":"/consent","status":200}
+{"id":"3e0ffb27-f2a8-4748-9b18-e83db2e08150","path":"/events","status":403}
+{"id":"6242e2f1-5207-47d9-9e35-7fd16a5f7951","path":"/consent","status":200}
+{"id":"7892fb47-2df0-48a2-a44d-e220886e3787","path":"/events","status":200}
+✔ channel consent blocks even a valid signature until enabled (33.1829ms)
+{"id":"9debd079-a219-4346-b4ee-170e9633e8a8","path":"/events","status":409}
+✔ same event ID with changed payload is rejected (4.7292ms)
+{"id":"12df5640-5b18-414b-89a1-73f97d429314","path":"/items","status":422}
+{"id":"6d32bf2c-9d42-4da8-ace1-44f522b60d05","path":"/items","status":200}
+{"id":"172db151-4f90-4464-be0c-aeebee394f99","path":"/items","status":200}
+{"id":"d911c352-7875-43e8-9f55-89eec7fcbd9d","path":"/items/251","status":200}
+✔ stage change schedules one follow-up and rejects invalid rule syntax (21.2796ms)
+ℹ tests 7
+ℹ suites 0
+ℹ pass 7
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 2340.2934

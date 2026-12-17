@@ -1,0 +1,13 @@
+*
+!app
+!backend
+!database
+!package*.json
+!tsconfig.json
+!next.config.mjs
+!postcss.config.cjs
+!requirements.txt
+!intelligence.py
+!.linux/node_modules/
+!.linux/wheels/
+!.linux/python.tar.gz

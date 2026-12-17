@@ -1,0 +1,107 @@
+;FFMETADATA1
+title=ClientSphere | From source code to sales workflow
+[CHAPTER]
+TIMEBASE=1/1000
+START=0
+END=45000
+title=ClientSphere
+[CHAPTER]
+TIMEBASE=1/1000
+START=45000
+END=91167
+title=Prepare the workstation
+[CHAPTER]
+TIMEBASE=1/1000
+START=91167
+END=134000
+title=Start the three services
+[CHAPTER]
+TIMEBASE=1/1000
+START=134000
+END=183667
+title=Find the source files
+[CHAPTER]
+TIMEBASE=1/1000
+START=183667
+END=231000
+title=Map the architecture
+[CHAPTER]
+TIMEBASE=1/1000
+START=231000
+END=281333
+title=Design the database
+[CHAPTER]
+TIMEBASE=1/1000
+START=281333
+END=327667
+title=Build up the schema
+[CHAPTER]
+TIMEBASE=1/1000
+START=327667
+END=374000
+title=Sign in and inspect access
+[CHAPTER]
+TIMEBASE=1/1000
+START=374000
+END=423500
+title=Implement an API route
+[CHAPTER]
+TIMEBASE=1/1000
+START=423500
+END=472833
+title=Connect React to the API
+[CHAPTER]
+TIMEBASE=1/1000
+START=472833
+END=521167
+title=Explore a contact
+[CHAPTER]
+TIMEBASE=1/1000
+START=521167
+END=569667
+title=Manage a sales opportunity
+[CHAPTER]
+TIMEBASE=1/1000
+START=569667
+END=619667
+title=Calculate the forecast
+[CHAPTER]
+TIMEBASE=1/1000
+START=619667
+END=662667
+title=Compare pipeline reports
+[CHAPTER]
+TIMEBASE=1/1000
+START=662667
+END=713167
+title=Preview a CSV import
+[CHAPTER]
+TIMEBASE=1/1000
+START=713167
+END=761833
+title=Score and review leads
+[CHAPTER]
+TIMEBASE=1/1000
+START=761833
+END=809167
+title=Build a follow-up rule
+[CHAPTER]
+TIMEBASE=1/1000
+START=809167
+END=857500
+title=Process a job safely
+[CHAPTER]
+TIMEBASE=1/1000
+START=857500
+END=906833
+title=Control local integrations
+[CHAPTER]
+TIMEBASE=1/1000
+START=906833
+END=962833
+title=Test the complete system
+[CHAPTER]
+TIMEBASE=1/1000
+START=962833
+END=1017000
+title=Present and troubleshoot

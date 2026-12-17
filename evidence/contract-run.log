@@ -1,0 +1,161 @@
+{"id":"ef62c755-5de4-46b0-a87a-58e95666ce55","path":"/health","status":200}
+✔ GET health (53.3319ms)
+{"id":"ecf373cd-6abb-4e2d-9e5c-c8d786e587cc","path":"/register","status":200}
+✔ POST register (57.2094ms)
+{"id":"196db4b3-e48b-46ee-bac5-fa33d8f6aaf2","path":"/login","status":200}
+✔ POST login (27.9211ms)
+{"id":"07b56517-278b-47b5-b8cd-efa5b49e1c48","path":"/refresh","status":200}
+✔ POST refresh (4.8377ms)
+{"id":"638f9ea8-ceef-40fe-9411-13f4b00274c3","path":"/workspace","status":200}
+✔ GET workspace (33.1982ms)
+{"id":"16954e85-c869-4d1a-b6d1-10488d1cf0d6","path":"/settings","status":200}
+✔ POST settings (8.6719ms)
+{"id":"b84a00ba-8d1f-4816-b001-b274fa9ca820","path":"/items/Contacts","status":200}
+✔ GET items/Contacts (8.0501ms)
+{"id":"a3f85150-2997-4e57-847b-bc69518cb64d","path":"/items","status":200}
+✖ POST items (8.9322ms)
+{"id":"7469a518-d275-44eb-aa72-c6567f8ce233","path":"/items/undefined","status":500}
+✖ PUT items/{{itemId}} (6.9006ms)
+{"id":"d052516c-341c-4e03-914e-c43fc11870ea","path":"/items/undefined","status":500}
+✖ DELETE items/{{itemId}} (4.4019ms)
+{"id":"72b8f3d7-d129-45c8-a2d3-2c880464aa62","path":"/relationships","status":200}
+✖ POST relationships (5.5898ms)
+{"id":"e1bdd450-fbbd-45a4-a553-409b340aa1b4","path":"/preview","status":200}
+✔ POST preview (22.7404ms)
+{"id":"83795622-25c8-483b-af7a-317086ed5170","path":"/import","status":200}
+✔ POST import (18.7866ms)
+{"id":"e9263ec9-91ec-4d7e-83db-85c74ec3f379","path":"/imports","status":200}
+✔ GET imports (4.7967ms)
+{"id":"1886d585-96b0-418c-8e37-c3c8cf3d0c02","path":"/imports/1","status":200}
+✔ GET imports/{{batchId}} (5.8064ms)
+{"id":"408ecbbf-bfea-4224-96b6-854b7ed40d72","path":"/imports/1","status":200}
+✖ PATCH imports/{{batchId}} (5.3919ms)
+{"id":"970ae113-66dd-46da-ad0f-d970fca738c2","path":"/imports/1","status":200}
+✖ DELETE imports/{{batchId}} (6.2181ms)
+{"id":"ef4ab520-4ec5-40a4-9807-b6cedd31b303","path":"/consent","status":200}
+✔ POST consent (4.2981ms)
+{"id":"6cfc16a5-2f80-449a-b42f-3a5e3f68decb","path":"/events","status":200}
+✔ POST events (7.3434ms)
+{"id":"ad636c29-94b1-446c-8ae1-407363581032","path":"/events","status":200}
+{"id":"be6baa91-f30e-4c0e-afd3-c6de031511a1","path":"/simulate","status":200}
+✔ POST simulate (10.819ms)
+{"id":"8440914a-f034-49b3-a630-d2db4584d92d","path":"/retry","status":409}
+✖ POST retry (12.485ms)
+{"id":"807c3d51-15f2-4b6d-9ce5-5ed9332f3f70","path":"/logout","status":200}
+✔ POST logout (4.8794ms)
+ℹ tests 22
+ℹ suites 0
+ℹ pass 15
+ℹ fail 7
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 2628.377
+
+✖ failing tests:
+
+test at tests\collection.mjs:44:5
+✖ POST items (8.9322ms)
+  Error: schema is invalid: data.oneOf[0].properties['owner'].exclusiveMinimum should be number, data.oneOf[0].properties['pipeline'].exclusiveMinimum should be number, data.oneOf[1].properties['owner'].exclusiveMinimum should be number, data.oneOf[2].properties['owner'].exclusiveMinimum should be number, data.oneOf[2].properties['parent'].exclusiveMinimum should be number, data.oneOf[3].properties['owner'].exclusiveMinimum should be number
+      at Ajv.validateSchema (D:\Ayush\Assessment 6\node_modules\ajv\lib\ajv.js:178:16)
+      at Ajv._addSchema (D:\Ayush\Assessment 6\node_modules\ajv\lib\ajv.js:307:10)
+      at Ajv.compile (D:\Ayush\Assessment 6\node_modules\ajv\lib\ajv.js:113:24)
+      at check (D:\Ayush\Assessment 6\tests\collection.mjs:7:26)
+      at TestContext.<anonymous> (D:\Ayush\Assessment 6\tests\collection.mjs:64:25)
+      at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+      at async Test.run (node:internal/test_runner/test:1332:7)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:911:7)
+
+test at tests\collection.mjs:44:5
+✖ PUT items/{{itemId}} (6.9006ms)
+  Error: expected 200 "OK", got 500 "Internal Server Error"
+      at TestContext.<anonymous> (D:\Ayush\Assessment 6\tests\collection.mjs:60:10)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1325:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:911:18)
+      at Test.postRun (node:internal/test_runner/test:1465:19)
+      at Test.run (node:internal/test_runner/test:1390:12)
+      at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:911:7)
+  ----
+      at Test._assertStatus (D:\Ayush\Assessment 6\node_modules\supertest\lib\test.js:535:14)
+      at D:\Ayush\Assessment 6\node_modules\supertest\lib\test.js:591:13
+      at Test._assertFunction (D:\Ayush\Assessment 6\node_modules\supertest\lib\test.js:568:13)
+      at Test.assert (D:\Ayush\Assessment 6\node_modules\supertest\lib\test.js:432:23)
+      at localAssert (D:\Ayush\Assessment 6\node_modules\supertest\lib\test.js:382:38)
+      at Server.<anonymous> (D:\Ayush\Assessment 6\node_modules\supertest\lib\test.js:126:7)
+      at Object.onceWrapper (node:events:630:28)
+      at Server.emit (node:events:509:28)
+      at emitCloseNT (node:net:2488:8)
+      at process.processTicksAndRejections (node:internal/process/task_queues:89:21)
+
+test at tests\collection.mjs:44:5
+✖ DELETE items/{{itemId}} (4.4019ms)
+  Error: expected 200 "OK", got 500 "Internal Server Error"
+      at TestContext.<anonymous> (D:\Ayush\Assessment 6\tests\collection.mjs:60:10)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1325:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:911:18)
+      at Test.postRun (node:internal/test_runner/test:1465:19)
+      at Test.run (node:internal/test_runner/test:1390:12)
+      at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:911:7)
+  ----
+      at Test._assertStatus (D:\Ayush\Assessment 6\node_modules\supertest\lib\test.js:535:14)
+      at D:\Ayush\Assessment 6\node_modules\supertest\lib\test.js:591:13
+      at Test._assertFunction (D:\Ayush\Assessment 6\node_modules\supertest\lib\test.js:568:13)
+      at Test.assert (D:\Ayush\Assessment 6\node_modules\supertest\lib\test.js:432:23)
+      at localAssert (D:\Ayush\Assessment 6\node_modules\supertest\lib\test.js:382:38)
+      at Server.<anonymous> (D:\Ayush\Assessment 6\node_modules\supertest\lib\test.js:126:7)
+      at Object.onceWrapper (node:events:630:28)
+      at Server.emit (node:events:509:28)
+      at emitCloseNT (node:net:2488:8)
+      at process.processTicksAndRejections (node:internal/process/task_queues:89:21)
+
+test at tests\collection.mjs:44:5
+✖ POST relationships (5.5898ms)
+  Error: schema is invalid: data.properties['a'].exclusiveMinimum should be number, data.properties['b'].exclusiveMinimum should be number
+      at Ajv.validateSchema (D:\Ayush\Assessment 6\node_modules\ajv\lib\ajv.js:178:16)
+      at Ajv._addSchema (D:\Ayush\Assessment 6\node_modules\ajv\lib\ajv.js:307:10)
+      at Ajv.compile (D:\Ayush\Assessment 6\node_modules\ajv\lib\ajv.js:113:24)
+      at check (D:\Ayush\Assessment 6\tests\collection.mjs:7:26)
+      at TestContext.<anonymous> (D:\Ayush\Assessment 6\tests\collection.mjs:64:25)
+      at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+      at async Test.run (node:internal/test_runner/test:1332:7)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:911:7)
+
+test at tests\collection.mjs:44:5
+✖ PATCH imports/{{batchId}} (5.3919ms)
+  Error: schema is invalid: data.properties['version'].exclusiveMinimum should be number
+      at Ajv.validateSchema (D:\Ayush\Assessment 6\node_modules\ajv\lib\ajv.js:178:16)
+      at Ajv._addSchema (D:\Ayush\Assessment 6\node_modules\ajv\lib\ajv.js:307:10)
+      at Ajv.compile (D:\Ayush\Assessment 6\node_modules\ajv\lib\ajv.js:113:24)
+      at check (D:\Ayush\Assessment 6\tests\collection.mjs:7:26)
+      at TestContext.<anonymous> (D:\Ayush\Assessment 6\tests\collection.mjs:64:25)
+      at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+      at async Test.run (node:internal/test_runner/test:1332:7)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:911:7)
+
+test at tests\collection.mjs:44:5
+✖ DELETE imports/{{batchId}} (6.2181ms)
+  Error: schema is invalid: data.properties['version'].exclusiveMinimum should be number
+      at Ajv.validateSchema (D:\Ayush\Assessment 6\node_modules\ajv\lib\ajv.js:178:16)
+      at Ajv._addSchema (D:\Ayush\Assessment 6\node_modules\ajv\lib\ajv.js:307:10)
+      at Ajv.compile (D:\Ayush\Assessment 6\node_modules\ajv\lib\ajv.js:113:24)
+      at check (D:\Ayush\Assessment 6\tests\collection.mjs:7:26)
+      at TestContext.<anonymous> (D:\Ayush\Assessment 6\tests\collection.mjs:64:25)
+      at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+      at async Test.run (node:internal/test_runner/test:1332:7)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:911:7)
+
+test at tests\collection.mjs:44:5
+✖ POST retry (12.485ms)
+  Error: schema is invalid: data.properties['id'].exclusiveMinimum should be number
+      at Ajv.validateSchema (D:\Ayush\Assessment 6\node_modules\ajv\lib\ajv.js:178:16)
+      at Ajv._addSchema (D:\Ayush\Assessment 6\node_modules\ajv\lib\ajv.js:307:10)
+      at Ajv.compile (D:\Ayush\Assessment 6\node_modules\ajv\lib\ajv.js:113:24)
+      at check (D:\Ayush\Assessment 6\tests\collection.mjs:7:26)
+      at TestContext.<anonymous> (D:\Ayush\Assessment 6\tests\collection.mjs:64:25)
+      at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+      at async Test.run (node:internal/test_runner/test:1332:7)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:911:7)

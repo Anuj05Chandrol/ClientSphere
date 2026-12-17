@@ -1,0 +1,43 @@
+{
+  "projection": 620.0,
+  "conversion": 0.5,
+  "dailyRevenue": 100.0,
+  "stages": [
+    {
+      "name": "Discovery",
+      "probability": 0.1,
+      "count": 0,
+      "amount": 0
+    },
+    {
+      "name": "Qualified",
+      "probability": 0.3,
+      "count": 0,
+      "amount": 0
+    },
+    {
+      "name": "Proposal",
+      "probability": 0.6,
+      "count": 1,
+      "amount": 200.0
+    },
+    {
+      "name": "Negotiation",
+      "probability": 0.8,
+      "count": 0,
+      "amount": 0
+    },
+    {
+      "name": "Won",
+      "probability": 1,
+      "count": 1,
+      "amount": 500.0
+    },
+    {
+      "name": "Lost",
+      "probability": 0,
+      "count": 0,
+      "amount": 0
+    }
+  ]
+}

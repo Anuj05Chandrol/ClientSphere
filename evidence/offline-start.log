@@ -1,0 +1,30 @@
+ Network clientsphere-local6_default Creating 
+ Network clientsphere-local6_default Created 
+ Container clientsphere-local6-db-1 Creating 
+ Container clientsphere-local6-redis-1 Creating 
+ Container clientsphere-local6-intelligence-1 Creating 
+ Container clientsphere-local6-redis-1 Created 
+ Container clientsphere-local6-db-1 Created 
+ Container clientsphere-local6-intelligence-1 Created 
+ Container clientsphere-local6-api-1 Creating 
+ Container clientsphere-local6-api-1 Created 
+ Container clientsphere-local6-worker-1 Creating 
+ Container clientsphere-local6-web-1 Creating 
+ Container clientsphere-local6-worker-1 Created 
+ Container clientsphere-local6-web-1 Created 
+ Container clientsphere-local6-db-1 Starting 
+ Container clientsphere-local6-redis-1 Starting 
+ Container clientsphere-local6-intelligence-1 Starting 
+ Container clientsphere-local6-redis-1 Started 
+ Container clientsphere-local6-redis-1 Waiting 
+ Container clientsphere-local6-db-1 Started 
+ Container clientsphere-local6-db-1 Waiting 
+ Container clientsphere-local6-intelligence-1 Started 
+ Container clientsphere-local6-intelligence-1 Waiting 
+ Container clientsphere-local6-intelligence-1 Error dependency intelligence failed to start
+ Container clientsphere-local6-api-1 not started: condition "service_healthy" of service "intelligence" not met 
+ Container clientsphere-local6-db-1 Skipped: condition "service_healthy" of service "db" not reached: interrupted by the unmet condition "service_healthy" of service "intelligence" 
+ Container clientsphere-local6-redis-1 Skipped: condition "service_healthy" of service "redis" not reached: interrupted by the unmet condition "service_healthy" of service "intelligence" 
+ Container clientsphere-local6-worker-1 not started: condition "service_healthy" of service "intelligence" not met 
+ Container clientsphere-local6-web-1 not started: condition "service_healthy" of service "intelligence" not met 
+dependency failed to start: container clientsphere-local6-intelligence-1 exited (126)

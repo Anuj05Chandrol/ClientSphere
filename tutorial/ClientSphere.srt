@@ -1,0 +1,1078 @@
+1
+00:00:00,167 --> 00:00:05,716
+Welcome to Client Sphere. Imagine that
+a customer calls about a proposal.
+
+2
+00:00:05,716 --> 00:00:11,115
+Who owns the deal? What is it worth?
+And who will follow up tomorrow? A
+
+3
+00:00:11,115 --> 00:00:16,288
+customer relationship management system
+keeps those answers together.
+
+4
+00:00:17,000 --> 00:00:21,841
+We will open a contact, inspect a deal
+and preview a spreadsheet. Then we
+
+5
+00:00:21,841 --> 00:00:26,356
+will follow the same actions through
+the browser, the server and the
+
+6
+00:00:26,356 --> 00:00:30,412
+database. You can pause after each
+example and try it locally.
+
+7
+00:00:31,167 --> 00:00:35,748
+All examples use synthetic records.
+Keep the application on your own
+
+8
+00:00:35,748 --> 00:00:40,727
+computer. The development sequence
+explains how to build the working parts
+
+9
+00:00:40,727 --> 00:00:44,379
+in order, so you can understand why
+each one is needed.
+
+10
+00:00:45,167 --> 00:00:50,708
+Open PowerShell in the project folder.
+Run the first two commands on
+
+11
+00:00:50,708 --> 00:00:56,571
+screen. The tested setup uses Node
+version 24, Python 3.11 and Microsoft
+
+12
+00:00:56,571 --> 00:01:01,228
+Edge. Docker is optional for the
+everyday Windows version.
+
+13
+00:01:02,000 --> 00:01:06,981
+On a new copy, run setup dot bat once
+with package registry access. It
+
+14
+00:01:06,981 --> 00:01:12,032
+creates a private Python environment,
+installs the listed requirements,
+
+15
+00:01:12,032 --> 00:01:16,872
+and uses the Node lock file to
+reproduce the JavaScript dependencies.
+
+16
+00:01:17,667 --> 00:01:22,593
+Look for dot venv and node modules in
+the project root. If both already
+
+17
+00:01:22,593 --> 00:01:27,382
+exist in this working installation,
+skip setup. Running the installer
+
+18
+00:01:27,382 --> 00:01:30,529
+again replaces the local Node
+dependency tree.
+
+19
+00:01:31,333 --> 00:01:36,394
+Run start dot bat. Keep that terminal
+open while you work. The browser
+
+20
+00:01:36,394 --> 00:01:41,383
+interface listens on port three
+thousand. Express handles requests on
+
+21
+00:01:41,383 --> 00:01:46,515
+forty one hundred, and the Python
+service listens on eighty one hundred.
+
+22
+00:01:47,333 --> 00:01:52,146
+Open the health address in a second
+browser tab. Look for ready beside
+
+23
+00:01:52,146 --> 00:01:57,162
+both Postgres and intelligence. This
+verifies a database query and a real
+
+24
+00:01:57,162 --> 00:01:59,941
+call to Python before you try signing
+in.
+
+25
+00:02:00,667 --> 00:02:05,676
+If a port is busy, check whether the
+app is already running. Use stop dot
+
+26
+00:02:05,676 --> 00:02:10,686
+bat in another terminal before
+restarting. Two Windows servers must
+never
+
+27
+00:02:10,686 --> 00:02:13,393
+open the same embedded database at
+once.
+
+28
+00:02:14,167 --> 00:02:19,227
+Open the app folder. Page dot T S X
+holds the main screen. Features
+
+29
+00:02:19,227 --> 00:02:24,659
+contains business tools, controls
+handles access and import history, and
+
+30
+00:02:24,659 --> 00:02:30,241
+insights renders reporting and
+monitoring. The style sheet controls
+layout
+
+31
+00:02:30,241 --> 00:02:31,803
+and focus indicators.
+
+32
+00:02:32,500 --> 00:02:37,512
+In the backend folder, start with the
+server entry point, then open the
+
+33
+00:02:37,512 --> 00:02:42,525
+API and database modules. The numbered
+SQL files define how stored data
+
+34
+00:02:42,525 --> 00:02:47,607
+evolves. The Python service lives in a
+separate file at the project root.
+
+35
+00:02:48,333 --> 00:02:53,469
+Tests describe behaviors that must keep
+working. Evidence contains the
+
+36
+00:02:53,469 --> 00:02:58,750
+results of actual runs. When you change
+code, rerun the relevant checks.
+
+37
+00:02:58,750 --> 00:03:03,090
+Editing a report alone cannot establish
+that a change works.
+
+38
+00:03:03,833 --> 00:03:09,055
+Read the top row from left to right. A
+React component requests a relative
+
+39
+00:03:09,055 --> 00:03:14,068
+API address. Next rewrites that path to
+Express, so the browser can use
+
+40
+00:03:14,068 --> 00:03:18,385
+one origin even though the services
+listen on different ports.
+
+41
+00:03:19,167 --> 00:03:24,175
+Express checks who is calling and which
+records they may see. It asks the
+
+42
+00:03:24,175 --> 00:03:29,184
+database for those records. For a
+forecast it passes selected deal values
+
+43
+00:03:29,184 --> 00:03:33,449
+to Python, then includes the calculated
+result in the response.
+
+44
+00:03:34,167 --> 00:03:39,885
+On Windows, the app uses P G Lite, an
+embedded form of Postgres, and polls
+
+45
+00:03:39,885 --> 00:03:45,299
+for work directly. The separate Docker
+version runs a Postgres server.
+
+46
+00:03:45,299 --> 00:03:50,484
+Redis schedules worker ticks, while the
+jobs themselves stay in SQL.
+
+47
+00:03:51,167 --> 00:03:56,385
+An organization is a tenant, a private
+workspace for one business. Each
+
+48
+00:03:56,385 --> 00:04:01,530
+member belongs to an organization. A
+session identifies a member. Many
+
+49
+00:04:01,530 --> 00:04:06,531
+records can belong to the same member,
+so the record stores an owner
+
+50
+00:04:06,531 --> 00:04:07,328
+identifier.
+
+51
+00:04:08,000 --> 00:04:13,927
+Leads, contacts and deals share the
+item table. A field called kind tells
+
+52
+00:04:13,927 --> 00:04:19,934
+them apart. To connect one contact to
+two companies, insert two link rows.
+
+53
+00:04:19,934 --> 00:04:25,541
+Both rows reuse the contact identifier.
+No contact details need to be
+
+54
+00:04:25,541 --> 00:04:26,101
+copied.
+
+55
+00:04:26,833 --> 00:04:31,376
+A collaborator row gives another member
+access to a deal. Foreign keys
+
+56
+00:04:31,376 --> 00:04:35,726
+include the tenant alongside the
+identifier. That combination helps
+
+57
+00:04:35,726 --> 00:04:40,268
+prevent accidentally connecting a deal
+in one workspace to a member of
+
+58
+00:04:40,268 --> 00:04:40,780
+another.
+
+59
+00:04:41,500 --> 00:04:46,626
+These excerpts come from the first
+migration. Read the first three lines
+
+60
+00:04:46,626 --> 00:04:51,682
+as a pair. A member has a unique tenant
+and identifier combination. The
+
+61
+00:04:51,682 --> 00:04:54,842
+owner of an item has to match that same
+pair.
+
+62
+00:04:55,667 --> 00:05:00,436
+The listing index groups records first
+by tenant, then by kind and
+
+63
+00:05:00,436 --> 00:05:05,704
+identifier. A request for one
+organization's leads can use that
+order. An
+
+64
+00:05:05,704 --> 00:05:10,758
+index speeds up suitable reads, but
+costs extra storage and write work.
+
+65
+00:05:11,500 --> 00:05:16,227
+The database module applies the
+numbered migrations at startup. Later
+
+66
+00:05:16,227 --> 00:05:21,089
+changes add team grants and import
+history. Migration five retires used
+
+67
+00:05:21,089 --> 00:05:26,153
+creation keys after deletion so a
+delayed retry cannot silently recreate
+a
+
+68
+00:05:26,153 --> 00:05:27,166
+removed record.
+
+69
+00:05:27,833 --> 00:05:33,034
+Enter the first local demo account
+shown here and select Sign in. Wait for
+
+70
+00:05:33,034 --> 00:05:38,097
+Sales overview. The server checks the
+password using a salted hash, then
+
+71
+00:05:38,097 --> 00:05:40,871
+gives the client a random session
+token.
+
+72
+00:05:41,667 --> 00:05:46,622
+The browser sends that token with
+subsequent requests. The database keeps
+
+73
+00:05:46,622 --> 00:05:51,108
+its hash and expiry. Signing out
+revokes the session. These shared
+
+74
+00:05:51,108 --> 00:05:56,131
+practice credentials and browser
+storage are suitable only for the
+trusted
+
+75
+00:05:56,131 --> 00:05:57,068
+demonstration.
+
+76
+00:05:57,833 --> 00:06:02,983
+Sign out and use the support account
+with the same practice password. Open
+
+77
+00:06:02,983 --> 00:06:07,995
+Contacts and compare email visibility.
+The server masks sensitive fields
+
+78
+00:06:07,995 --> 00:06:12,733
+before returning them. Switch back to
+the administrator for the next
+
+79
+00:06:12,733 --> 00:06:13,420
+exercises.
+
+80
+00:06:14,167 --> 00:06:19,955
+An A P I is a contract between
+programs. Here, GET means read. The
+path
+
+81
+00:06:19,955 --> 00:06:25,905
+selects Contacts. The question mark
+begins the filters. The first request
+
+82
+00:06:25,905 --> 00:06:29,684
+searches for Park and sorts the result
+by name.
+
+83
+00:06:30,500 --> 00:06:36,005
+Open the items route in the API file.
+Zod checks the parameters before SQL
+
+84
+00:06:36,005 --> 00:06:41,290
+runs. The server derives access from
+the session. With a valid session,
+
+85
+00:06:41,290 --> 00:06:46,282
+page zero returns status four twenty
+two because pages begin at one.
+
+86
+00:06:47,000 --> 00:06:51,990
+Open the local documentation address to
+explore the Swagger operations.
+
+87
+00:06:51,990 --> 00:06:56,704
+The response schemas describe what a
+client can expect. A protected
+
+88
+00:06:56,704 --> 00:07:01,902
+request without a session returns four
+oh one. Sign in before diagnosing a
+
+89
+00:07:01,902 --> 00:07:02,942
+filter problem.
+
+90
+00:07:03,667 --> 00:07:08,827
+Find this block inside the React Query
+call. The key names the cached
+
+91
+00:07:08,827 --> 00:07:14,355
+data. The query function asks the API
+for the workspace. Enabled links the
+
+92
+00:07:14,355 --> 00:07:18,999
+request to sign in, so a visitor does
+not load private records.
+
+93
+00:07:19,667 --> 00:07:24,973
+Choose Leads, then enter a name in
+Search records. React stores the search
+
+94
+00:07:24,973 --> 00:07:29,997
+term as state and filters the
+authorized snapshot. Clear the search
+to
+
+95
+00:07:29,997 --> 00:07:35,233
+bring back the rows. A local filter
+does not grant access to more records.
+
+96
+00:07:36,000 --> 00:07:41,148
+After a successful edit, the client
+requests fresh data. This keeps the
+
+97
+00:07:41,148 --> 00:07:46,082
+list and dashboard consistent. The cost
+is a larger download for big
+
+98
+00:07:46,082 --> 00:07:51,159
+organizations. A paginated server list
+is available when a screen only
+
+99
+00:07:51,159 --> 00:07:52,231
+needs one page.
+
+100
+00:07:53,000 --> 00:07:58,199
+Watch the Contacts screen. Type Arun
+Roy in the search box and select the
+
+101
+00:07:58,199 --> 00:08:03,187
+matching name. The editor opens over
+the list. The name identifies the
+
+102
+00:08:03,187 --> 00:08:08,245
+person, while the stored identifier
+keeps links stable even if the name
+
+103
+00:08:08,245 --> 00:08:08,807
+changes.
+
+104
+00:08:09,500 --> 00:08:14,267
+Expand Linked companies. In the
+original demonstration this contact
+
+105
+00:08:14,267 --> 00:08:19,314
+belongs to two companies. Each
+association is independent. Removing
+one
+
+106
+00:08:19,314 --> 00:08:24,291
+association would leave the contact and
+the other company relationship
+
+107
+00:08:24,291 --> 00:08:24,782
+intact.
+
+108
+00:08:25,500 --> 00:08:30,612
+Press Tab to move between controls.
+Shift and Tab move backwards. Press
+
+109
+00:08:30,612 --> 00:08:35,865
+Escape to close the editor and return
+focus to the button that opened it.
+
+110
+00:08:35,865 --> 00:08:40,622
+For a read only demonstration, leave
+the company choices unchanged.
+
+111
+00:08:41,333 --> 00:08:46,247
+Open Pipeline and choose a card. Each
+column represents a stage of the
+
+112
+00:08:46,247 --> 00:08:51,437
+sales process. The card opens a deal
+with an amount, an owner and a stage.
+
+113
+00:08:51,437 --> 00:08:55,866
+Think of the stage as the team's
+current assessment of progress.
+
+114
+00:08:56,667 --> 00:09:01,770
+For a hands on exercise, create a
+synthetic opportunity in Discovery.
+
+115
+00:09:01,770 --> 00:09:07,237
+Reopen it, choose Proposal and save.
+Find the same name in its new column.
+
+116
+00:09:07,237 --> 00:09:12,486
+The recorded tour inspects an existing
+opportunity without changing its
+
+117
+00:09:12,486 --> 00:09:13,433
+stored stage.
+
+118
+00:09:14,167 --> 00:09:19,134
+Every edit carries a version. If two
+teammates open the same record, the
+
+119
+00:09:19,134 --> 00:09:23,693
+first save advances the version. The
+second person's stale save is
+
+120
+00:09:23,693 --> 00:09:28,660
+rejected. Reload the latest record and
+compare the changes before trying
+
+121
+00:09:28,660 --> 00:09:29,068
+again.
+
+122
+00:09:29,833 --> 00:09:35,264
+Open Forecast and select a revenue bar.
+The interface opens the underlying
+
+123
+00:09:35,264 --> 00:09:40,405
+opportunities. This is a useful
+presentation technique. Show the total
+
+124
+00:09:40,405 --> 00:09:44,750
+first, then show which individual deals
+explain that number.
+
+125
+00:09:45,500 --> 00:09:50,385
+Suppose two opportunities are worth a
+thousand dollars each. Qualified
+
+126
+00:09:50,385 --> 00:09:55,338
+uses a weight of thirty percent.
+Proposal uses sixty percent. The first
+
+127
+00:09:55,338 --> 00:10:00,430
+contributes three hundred dollars and
+the second contributes six hundred,
+
+128
+00:10:00,430 --> 00:10:02,356
+for a total of nine hundred.
+
+129
+00:10:03,167 --> 00:10:08,024
+In the Python forecast function, each
+amount is multiplied by the weight
+
+130
+00:10:08,024 --> 00:10:12,681
+for its stage. The function adds those
+products and rounds the total.
+
+131
+00:10:12,681 --> 00:10:17,471
+These are configured assumptions. A
+weighted estimate is different from
+
+132
+00:10:17,471 --> 00:10:19,068
+money already collected.
+
+133
+00:10:19,833 --> 00:10:24,887
+Select Reports and choose a pipeline
+from the selector. Watch how the
+
+134
+00:10:24,887 --> 00:10:30,301
+owner breakdown changes. A pipeline is
+a group of deals. A stage indicates
+
+135
+00:10:30,301 --> 00:10:34,705
+how far a particular deal has
+progressed inside that process.
+
+136
+00:10:35,500 --> 00:10:39,752
+Pick one owner and compare the gross
+and weighted columns for the same
+
+137
+00:10:39,752 --> 00:10:44,183
+selection. If the gross value is high
+but the weighted value is low, look
+
+138
+00:10:44,183 --> 00:10:47,057
+for large opportunities sitting in
+early stages.
+
+139
+00:10:47,833 --> 00:10:52,636
+Return to the deal list and check the
+amounts and stages for that owner.
+
+140
+00:10:52,636 --> 00:10:57,242
+Recalculate one contribution by hand.
+When totals disagree, check the
+
+141
+00:10:57,242 --> 00:11:02,045
+active pipeline and your account
+permissions before changing the
+formula.
+
+142
+00:11:02,833 --> 00:11:08,052
+Open Import and choose sample dot C S V
+from the project root. A comma
+
+143
+00:11:08,052 --> 00:11:13,564
+separated file uses one line per
+record. Its first line names the
+columns.
+
+144
+00:11:13,564 --> 00:11:18,635
+Confirm that name, email and phone are
+mapped to the intended fields.
+
+145
+00:11:19,333 --> 00:11:24,071
+Select Preview before saving anything.
+Python reads the rows, trims
+
+146
+00:11:24,071 --> 00:11:28,947
+spaces, lowercases email addresses and
+removes punctuation from phone
+
+147
+00:11:28,947 --> 00:11:34,103
+numbers. This makes two different
+spellings of the same address easier to
+
+148
+00:11:34,103 --> 00:11:34,660
+compare.
+
+149
+00:11:35,333 --> 00:11:40,624
+On a fresh workspace the first Ava row
+is ready. The second repeats the
+
+150
+00:11:40,624 --> 00:11:45,767
+same email after normalization. The
+last email is invalid. If Ava was
+
+151
+00:11:45,767 --> 00:11:51,204
+already imported, the first row can
+also be a duplicate. Preview lets you
+
+152
+00:11:51,204 --> 00:11:52,600
+investigate safely.
+
+153
+00:11:53,333 --> 00:11:58,296
+Set the phone points field to forty and
+preview again. In this worked
+
+154
+00:11:58,296 --> 00:12:03,543
+example a valid email contributes fifty
+points. A sufficiently long phone
+
+155
+00:12:03,543 --> 00:12:08,364
+number adds forty. The score is ninety,
+and the two factors explain
+
+156
+00:12:08,364 --> 00:12:09,215
+exactly why.
+
+157
+00:12:10,000 --> 00:12:14,975
+A score measures completeness.
+Duplicate detection asks whether the
+lead
+
+158
+00:12:14,975 --> 00:12:20,017
+already exists. A row can score ninety
+and still repeat an existing email
+
+159
+00:12:20,017 --> 00:12:24,992
+or phone number. Look at its status
+before treating it as a new prospect.
+
+160
+00:12:25,667 --> 00:12:30,735
+For a persistent exercise, import the
+ready rows in a practice workspace.
+
+161
+00:12:30,735 --> 00:12:35,871
+Open Import history for the row
+decisions. In Duplicates, an
+administrator
+
+162
+00:12:35,871 --> 00:12:40,665
+can keep the original or select fields
+to merge when exactly one lead
+
+163
+00:12:40,665 --> 00:12:41,213
+matches.
+
+164
+00:12:42,000 --> 00:12:47,141
+Open Rules and choose New record. The
+recording shows the rule builder. To
+
+165
+00:12:47,141 --> 00:12:52,077
+follow along, call the rule Review and
+choose Calls as the trigger. Set
+
+166
+00:12:52,077 --> 00:12:56,807
+the minimum amount to zero so this
+example does not depend on a sale.
+
+167
+00:12:57,500 --> 00:13:02,562
+Choose Tasks, enter a one minute delay
+and save in a practice workspace.
+
+168
+00:13:02,562 --> 00:13:07,417
+The server validates the action and
+delay. The stored value on screen
+
+169
+00:13:07,417 --> 00:13:12,340
+means create a task after one minute.
+It does not mean create one task
+
+170
+00:13:12,340 --> 00:13:13,242
+every minute.
+
+171
+00:13:14,000 --> 00:13:18,950
+Save a new call with a recognizable
+name. Open Executions to check for
+
+172
+00:13:18,950 --> 00:13:24,110
+pending work. After a minute, refresh
+and look in Tasks for Review. Check
+
+173
+00:13:24,110 --> 00:13:28,642
+Audit to connect what you see to the
+action the worker performed.
+
+174
+00:13:29,333 --> 00:13:34,622
+A delayed task must survive after the
+browser closes. The API writes a job
+
+175
+00:13:34,622 --> 00:13:39,841
+with a due time to the database. In
+Docker, a repeating Bull M Q schedule
+
+176
+00:13:39,841 --> 00:13:44,566
+wakes the worker. The worker looks for
+pending jobs whose time has
+
+177
+00:13:44,566 --> 00:13:45,130
+arrived.
+
+178
+00:13:45,833 --> 00:13:51,122
+Open the jobs module. The SQL locks due
+rows and skips rows already locked
+
+179
+00:13:51,122 --> 00:13:56,340
+by another worker. The task insert and
+status change share a transaction.
+
+180
+00:13:56,340 --> 00:14:01,135
+That makes it harder for two workers to
+complete the same job twice.
+
+181
+00:14:01,833 --> 00:14:07,078
+A failed action rolls back to a save
+point. The first retry waits five
+
+182
+00:14:07,078 --> 00:14:12,617
+seconds and the next waits ten. After
+three failed attempts, the job stays
+
+183
+00:14:12,617 --> 00:14:16,975
+failed for review. Fix the cause before
+using manual retry.
+
+184
+00:14:17,667 --> 00:14:22,768
+Use Integrations to enable a local
+simulation. The sandbox represents
+
+185
+00:14:22,768 --> 00:14:27,868
+email, calendar, phone and lead events.
+A private signing key must be
+
+186
+00:14:27,868 --> 00:14:33,188
+configured in the project environment
+file before startup. Keep that key
+
+187
+00:14:33,188 --> 00:14:34,718
+out of presentations.
+
+188
+00:14:35,500 --> 00:14:39,703
+A signature lets the server verify that
+an event was signed with the
+
+189
+00:14:39,703 --> 00:14:44,028
+shared key. Consent is a separate
+check. Even a correctly signed event
+
+190
+00:14:44,028 --> 00:14:47,682
+should be refused when the member has
+disabled that channel.
+
+191
+00:14:48,500 --> 00:14:53,611
+The server keeps a receipt for an
+accepted event identifier. Repeating
+the
+
+192
+00:14:53,611 --> 00:14:58,449
+same event must not create another
+record. Reusing the identifier with
+
+193
+00:14:58,449 --> 00:15:03,219
+different content returns a conflict.
+The sandbox tests exercise both
+
+194
+00:15:03,219 --> 00:15:06,286
+cases without contacting an outside
+provider.
+
+195
+00:15:07,000 --> 00:15:11,867
+Keep the Windows application running
+and use a second terminal. The
+
+196
+00:15:11,867 --> 00:15:17,234
+quality script checks style, types,
+security rules and tests. The recorded
+
+197
+00:15:17,234 --> 00:15:22,602
+run passed sixty two tests. The
+separate browser and service exercises
+are
+
+198
+00:15:22,602 --> 00:15:23,962
+counted separately.
+
+199
+00:15:24,667 --> 00:15:29,604
+The two additional scripts require
+Docker Desktop, cached images, the
+
+200
+00:15:29,604 --> 00:15:34,682
+prepared Linux runtimes and local
+browser tools. Follow the preparation
+
+201
+00:15:34,682 --> 00:15:39,901
+notes in the guide. The first stack
+checks persistence. The second builds
+
+202
+00:15:39,901 --> 00:15:43,498
+standalone images and interrupts
+isolated services.
+
+203
+00:15:44,167 --> 00:15:49,243
+The recorded recovery test stopped the
+worker, queued a call and observed
+
+204
+00:15:49,243 --> 00:15:54,114
+exactly one task after restart.
+Interrupting Python produced a service
+
+205
+00:15:54,114 --> 00:15:59,122
+unavailable response. The session still
+worked after restarting the API.
+
+206
+00:15:59,122 --> 00:16:02,277
+These checks exercise different failure
+modes.
+
+207
+00:16:03,000 --> 00:16:08,404
+If a screen fails, open Monitoring or
+the health address first. A four oh
+
+208
+00:16:08,404 --> 00:16:13,443
+one usually needs sign in. A conflict
+calls for a fresh version or a
+
+209
+00:16:13,443 --> 00:16:18,628
+replay check. Invalid inputs need
+correction. A five oh three suggests
+
+210
+00:16:18,628 --> 00:16:20,891
+checking the Python dependency.
+
+211
+00:16:21,667 --> 00:16:26,248
+In the five minute exercise, eight
+clients made eleven thousand three
+
+212
+00:16:26,248 --> 00:16:30,502
+hundred and thirty requests with zero
+failures. The ninety fifth
+
+213
+00:16:30,502 --> 00:16:35,214
+percentile for page reads was sixty
+three milliseconds. This is a local
+
+214
+00:16:35,214 --> 00:16:39,338
+synthetic measurement, not a promise
+about production capacity.
+
+215
+00:16:40,167 --> 00:16:45,072
+For a short presentation, show the
+linked contact, a weighted opportunity
+
+216
+00:16:45,072 --> 00:16:49,844
+and a duplicate import. Trace one
+request back through the architecture
+
+217
+00:16:49,844 --> 00:16:54,551
+diagram. End with the recovery
+evidence, sign out and stop the Windows
+
+218
+00:16:54,551 --> 00:16:56,473
+runner when you are finished.

@@ -1,0 +1,6 @@
+api clientsphere-proof-node:local healthy
+db postgres:16-alpine healthy
+intelligence clientsphere-proof-python:local healthy
+redis redis:7-alpine healthy
+web clientsphere-proof-node:local healthy
+worker clientsphere-proof-node:local healthy

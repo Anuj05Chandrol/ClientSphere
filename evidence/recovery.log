@@ -1,0 +1,73 @@
+[
+  'api healthy',
+  'db healthy',
+  'intelligence healthy',
+  'redis healthy',
+  'web healthy',
+  'worker healthy'
+]
+2026-12-17T07:32:28.056Z login 200
+2026-12-17T07:32:28.072Z items 200
+ Container clientsphere-proof-worker-1 Stopping 
+ Container clientsphere-proof-worker-1 Stopped 
+2026-12-17T07:32:31.547Z items 200
+2026-12-17T07:32:31.585Z workspace 200
+Queued during worker outage 245
+ Container clientsphere-proof-redis-1 Waiting 
+ Container clientsphere-proof-db-1 Waiting 
+ Container clientsphere-proof-intelligence-1 Waiting 
+ Container clientsphere-proof-intelligence-1 Healthy 
+ Container clientsphere-proof-db-1 Healthy 
+ Container clientsphere-proof-api-1 Waiting 
+ Container clientsphere-proof-api-1 Healthy 
+ Container clientsphere-proof-redis-1 Healthy 
+ Container clientsphere-proof-worker-1 Starting 
+ Container clientsphere-proof-worker-1 Started 
+2026-12-17T07:32:31.874Z workspace 200
+2026-12-17T07:32:32.924Z workspace 200
+2026-12-17T07:32:32.956Z workspace 200
+ Container clientsphere-proof-intelligence-1 Stopping 
+ Container clientsphere-proof-intelligence-1 Stopped 
+2026-12-17T07:32:37.427Z health 503
+ Container clientsphere-proof-intelligence-1 Starting 
+ Container clientsphere-proof-intelligence-1 Started 
+ Container clientsphere-proof-api-1 Restarting 
+ Container clientsphere-proof-api-1 Started 
+ Container clientsphere-proof-redis-1 Running 
+ Container clientsphere-proof-intelligence-1 Running 
+ Container clientsphere-proof-api-1 Running 
+ Container clientsphere-proof-worker-1 Running 
+ Container clientsphere-proof-web-1 Running 
+ Container clientsphere-proof-db-1 Running 
+ Container clientsphere-proof-db-1 Waiting 
+ Container clientsphere-proof-redis-1 Waiting 
+ Container clientsphere-proof-intelligence-1 Waiting 
+ Container clientsphere-proof-redis-1 Healthy 
+ Container clientsphere-proof-db-1 Healthy 
+ Container clientsphere-proof-intelligence-1 Healthy 
+ Container clientsphere-proof-api-1 Waiting 
+ Container clientsphere-proof-api-1 Healthy 
+ Container clientsphere-proof-api-1 Waiting 
+ Container clientsphere-proof-worker-1 Waiting 
+ Container clientsphere-proof-web-1 Waiting 
+ Container clientsphere-proof-db-1 Waiting 
+ Container clientsphere-proof-redis-1 Waiting 
+ Container clientsphere-proof-intelligence-1 Waiting 
+ Container clientsphere-proof-redis-1 Healthy 
+ Container clientsphere-proof-intelligence-1 Healthy 
+ Container clientsphere-proof-api-1 Healthy 
+ Container clientsphere-proof-web-1 Healthy 
+ Container clientsphere-proof-worker-1 Healthy 
+ Container clientsphere-proof-db-1 Healthy 
+2026-12-17T07:32:45.057Z health 200
+2026-12-17T07:32:45.097Z workspace 200
+[
+  'api healthy',
+  'db healthy',
+  'intelligence healthy',
+  'redis healthy',
+  'web healthy',
+  'worker healthy'
+]
+PASS authenticated session survived API restart, recovered intelligence, one task after worker recovery
+2026-12-17T07:32:45.263Z logout 200

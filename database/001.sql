@@ -1,0 +1,11 @@
+create table if not exists org(id serial primary key,name text not null);
+create table if not exists member(id serial primary key,tenant int references org,email text unique not null,password text,role text,team text,unique(tenant,id));
+create table if not exists session(token text primary key,uid int references member,expires timestamptz);
+create table if not exists item(id serial primary key,tenant int not null,owner int not null,kind text not null,name text not null,email text,stage text,amount numeric check(amount>=0),note text,version int default 1,created timestamptz default now(),unique(tenant,id),unique(tenant,kind,email),foreign key(tenant,owner) references member(tenant,id));
+create index if not exists listing on item(tenant,kind,id);
+create table if not exists link(tenant int,a int,b int,primary key(a,b),foreign key(tenant,a) references item(tenant,id) on delete cascade,foreign key(tenant,b) references item(tenant,id) on delete cascade);
+create table if not exists collaborator(tenant int,a int,uid int,primary key(a,uid),foreign key(tenant,a) references item(tenant,id) on delete cascade,foreign key(tenant,uid) references member(tenant,id));
+create table if not exists job(id serial primary key,tenant int,source int,rule int,owner int,action text,title text,due timestamptz,attempts int default 0,status text default 'Pending',unique(source,rule),foreign key(tenant,owner) references member(tenant,id));
+create table if not exists receipt(tenant int,event text,primary key(tenant,event));
+create table if not exists consent(uid int primary key references member,enabled boolean);
+create table if not exists audit(id serial primary key,tenant int,uid int,event text,created timestamptz default now());

@@ -1,0 +1,21 @@
+health 200
+{
+  postgres: 'ready',
+  intelligence: 'ready',
+  uptime: 19.616911389,
+  requests: 5
+}
+login 200
+workspace 200
+Verified 247 records 247 projected 347130
+import 200
+imports 200
+Batch persisted {
+  id: 2,
+  title: 'Lead import',
+  version: 1,
+  created: '2026-12-17T07:11:33.584Z',
+  uid: 1,
+  total: 1
+}
+logout 200

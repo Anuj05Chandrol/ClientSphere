@@ -1,0 +1,27 @@
+{ engine: 'chromium', passes: 19, violations: [], review: [] }
+{
+  engine: 'chromium',
+  passes: 19,
+  violations: [],
+  review: [],
+  width: 320,
+  focusRestored: true
+}
+{ engine: 'firefox', passes: 19, violations: [], review: [] }
+{
+  engine: 'firefox',
+  passes: 19,
+  violations: [],
+  review: [],
+  width: 320,
+  focusRestored: true
+}
+{ engine: 'webkit', passes: 19, violations: [], review: [] }
+{
+  engine: 'webkit',
+  passes: 19,
+  violations: [],
+  review: [],
+  width: 320,
+  focusRestored: true
+}

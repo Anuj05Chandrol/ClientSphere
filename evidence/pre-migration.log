@@ -1,0 +1,5 @@
+{
+  path: 'backups/1797440478355',
+  before: [ { total: 243, latest: 243 } ],
+  after: [ { total: 243, latest: 243 } ]
+}

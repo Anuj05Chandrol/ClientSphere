@@ -1,0 +1,16 @@
+.venv/
+.next/
+.npm/
+node_modules/
+.env
+data/
+postgres-data/
+*.pid
+*.tsbuildinfo
+__pycache__/
+.pytest_cache/
+server.log
+backups/
+.linux/
+.coverage
+.checks/

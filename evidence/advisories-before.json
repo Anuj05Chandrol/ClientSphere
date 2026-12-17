@@ -1,0 +1,500 @@
+{
+  "PyPI": {
+    "source": {
+      "url": "https://storage.googleapis.com/osv-vulnerabilities/PyPI/all.zip",
+      "size": 38718050,
+      "modified": "Wed, 16 Dec 2026 17:18:39 GMT",
+      "checked": "2026-12-16 18:29:30.543951+00:00",
+      "entries": 27284
+    },
+    "packageVersions": 36,
+    "matches": [
+      {
+        "id": "GHSA-4xh5-x5gv-qwph",
+        "package": "pip",
+        "version": "22.3",
+        "scope": [
+          "Windows venv"
+        ],
+        "summary": "pip's fallback tar extraction doesn't check symbolic links point to extraction directory"
+      },
+      {
+        "id": "GHSA-58qw-9mgm-455v",
+        "package": "pip",
+        "version": "22.3",
+        "scope": [
+          "Windows venv"
+        ],
+        "summary": "pip has an interpretation conflict due to handling both concatenated tar and ZIP files as ZIP files"
+      },
+      {
+        "id": "GHSA-5rjg-fvgr-3xxf",
+        "package": "setuptools",
+        "version": "65.5.0",
+        "scope": [
+          "Windows venv"
+        ],
+        "summary": "setuptools has a path traversal vulnerability in PackageIndex.download that leads to Arbitrary File Write"
+      },
+      {
+        "id": "GHSA-6vgw-5pg2-w6jp",
+        "package": "pip",
+        "version": "22.3",
+        "scope": [
+          "Windows venv"
+        ],
+        "summary": "pip Path Traversal vulnerability"
+      },
+      {
+        "id": "GHSA-cx63-2mw6-8hw5",
+        "package": "setuptools",
+        "version": "65.5.0",
+        "scope": [
+          "Windows venv"
+        ],
+        "summary": "setuptools vulnerable to Command Injection via package URL"
+      },
+      {
+        "id": "GHSA-h35f-9h28-mq5c",
+        "package": "setuptools",
+        "version": "65.5.0",
+        "scope": [
+          "Windows venv"
+        ],
+        "summary": "setuptools: MANIFEST.in exclusion bypass in sdist via Unicode normalization collision (NFC/NFD) on macOS APFS/HFS+"
+      },
+      {
+        "id": "GHSA-jp4c-xjxw-mgf9",
+        "package": "pip",
+        "version": "22.3",
+        "scope": [
+          "Windows venv"
+        ],
+        "summary": "pip Vulnerable to Inclusion of Functionality from Untrusted Control Sphere"
+      },
+      {
+        "id": "GHSA-mq26-g339-26xf",
+        "package": "pip",
+        "version": "22.3",
+        "scope": [
+          "Windows venv"
+        ],
+        "summary": "Command Injection in pip when used with Mercurial"
+      },
+      {
+        "id": "GHSA-qwm4-qh6w-59xr",
+        "package": "pip",
+        "version": "22.3",
+        "scope": [
+          "Windows venv"
+        ],
+        "summary": "pip would incorrectly handle doubly-encoded package URLs from indexes"
+      },
+      {
+        "id": "GHSA-r9hx-vwmv-q579",
+        "package": "setuptools",
+        "version": "65.5.0",
+        "scope": [
+          "Windows venv"
+        ],
+        "summary": "pypa/setuptools vulnerable to Regular Expression Denial of Service (ReDoS)"
+      },
+      {
+        "id": "GHSA-wf93-45jw-7689",
+        "package": "pip",
+        "version": "22.3",
+        "scope": [
+          "Windows venv"
+        ],
+        "summary": " pip: Path traversal in console_scripts/gui_scripts\u00a0entry point names allows installing scripts outside of target directory"
+      },
+      {
+        "id": "GHSA-xmj3-9gf7-h52w",
+        "package": "setuptools",
+        "version": "65.5.0",
+        "scope": [
+          "Windows venv"
+        ],
+        "summary": "setuptools: Windows path escape via namespace_packages.txt during legacy wheel installation  Description"
+      },
+      {
+        "id": "PYSEC-2022-43012",
+        "package": "setuptools",
+        "version": "65.5.0",
+        "scope": [
+          "Windows venv"
+        ],
+        "summary": ""
+      },
+      {
+        "id": "PYSEC-2023-228",
+        "package": "pip",
+        "version": "22.3",
+        "scope": [
+          "Windows venv"
+        ],
+        "summary": ""
+      },
+      {
+        "id": "PYSEC-2025-49",
+        "package": "setuptools",
+        "version": "65.5.0",
+        "scope": [
+          "Windows venv"
+        ],
+        "summary": ""
+      },
+      {
+        "id": "PYSEC-2026-1795",
+        "package": "pip",
+        "version": "22.3",
+        "scope": [
+          "Windows venv"
+        ],
+        "summary": "pip's fallback tar extraction doesn't check symbolic links point to extraction directory"
+      },
+      {
+        "id": "PYSEC-2026-1796",
+        "package": "pip",
+        "version": "22.3",
+        "scope": [
+          "Windows venv"
+        ],
+        "summary": "pip Path Traversal vulnerability"
+      },
+      {
+        "id": "PYSEC-2026-1918",
+        "package": "setuptools",
+        "version": "65.5.0",
+        "scope": [
+          "Windows venv"
+        ],
+        "summary": "setuptools vulnerable to Command Injection via package URL"
+      },
+      {
+        "id": "PYSEC-2026-196",
+        "package": "pip",
+        "version": "22.3",
+        "scope": [
+          "Windows venv"
+        ],
+        "summary": ""
+      },
+      {
+        "id": "PYSEC-2026-2875",
+        "package": "pip",
+        "version": "22.3",
+        "scope": [
+          "Windows venv"
+        ],
+        "summary": "pip has an interpretation conflict due to handling both concatenated tar and ZIP files as ZIP files"
+      },
+      {
+        "id": "PYSEC-2026-2876",
+        "package": "pip",
+        "version": "22.3",
+        "scope": [
+          "Windows venv"
+        ],
+        "summary": "pip Vulnerable to Inclusion of Functionality from Untrusted Control Sphere"
+      },
+      {
+        "id": "PYSEC-2026-3447",
+        "package": "setuptools",
+        "version": "65.5.0",
+        "scope": [
+          "Windows venv"
+        ],
+        "summary": ""
+      },
+      {
+        "id": "PYSEC-2026-3721",
+        "package": "pip",
+        "version": "22.3",
+        "scope": [
+          "Windows venv"
+        ],
+        "summary": ""
+      }
+    ],
+    "manualReview": []
+  },
+  "npm": {
+    "source": {
+      "url": "https://storage.googleapis.com/osv-vulnerabilities/npm/all.zip",
+      "size": 224504448,
+      "modified": "Wed, 16 Dec 2026 17:33:44 GMT",
+      "checked": "2026-12-16 18:30:20.831634+00:00",
+      "entries": 234489
+    },
+    "packageVersions": 514,
+    "matches": [],
+    "manualReview": [
+      [
+        "GHSA-4342-x723-ch2f",
+        "next",
+        "16.5.2"
+      ],
+      [
+        "GHSA-5f7q-jpqc-wp7h",
+        "next",
+        "16.5.2"
+      ],
+      [
+        "GHSA-5f7q-jpqc-wp7h",
+        "next",
+        "16.5.2"
+      ],
+      [
+        "GHSA-5f7q-jpqc-wp7h",
+        "next",
+        "16.5.2"
+      ],
+      [
+        "GHSA-5f7q-jpqc-wp7h",
+        "next",
+        "16.5.2"
+      ],
+      [
+        "GHSA-5f7q-jpqc-wp7h",
+        "next",
+        "16.5.2"
+      ],
+      [
+        "GHSA-5f7q-jpqc-wp7h",
+        "next",
+        "16.5.2"
+      ],
+      [
+        "GHSA-5f7q-jpqc-wp7h",
+        "next",
+        "16.5.2"
+      ],
+      [
+        "GHSA-5f7q-jpqc-wp7h",
+        "next",
+        "16.5.2"
+      ],
+      [
+        "GHSA-5f7q-jpqc-wp7h",
+        "next",
+        "16.5.2"
+      ],
+      [
+        "GHSA-5f7q-jpqc-wp7h",
+        "next",
+        "16.5.2"
+      ],
+      [
+        "GHSA-5f7q-jpqc-wp7h",
+        "next",
+        "16.5.2"
+      ],
+      [
+        "GHSA-5f7q-jpqc-wp7h",
+        "next",
+        "16.5.2"
+      ],
+      [
+        "GHSA-5f7q-jpqc-wp7h",
+        "next",
+        "16.5.2"
+      ],
+      [
+        "GHSA-5f7q-jpqc-wp7h",
+        "next",
+        "16.5.2"
+      ],
+      [
+        "GHSA-5f7q-jpqc-wp7h",
+        "next",
+        "16.5.2"
+      ],
+      [
+        "GHSA-5j59-xgg2-r9c4",
+        "next",
+        "16.5.2"
+      ],
+      [
+        "GHSA-5j59-xgg2-r9c4",
+        "next",
+        "16.5.2"
+      ],
+      [
+        "GHSA-5j59-xgg2-r9c4",
+        "next",
+        "16.5.2"
+      ],
+      [
+        "GHSA-67rr-84xm-4c7r",
+        "next",
+        "16.5.2"
+      ],
+      [
+        "GHSA-75v8-2h7p-7m2m",
+        "formidable",
+        "3.5.4"
+      ],
+      [
+        "GHSA-9g9p-9gw9-jx7f",
+        "next",
+        "16.5.2"
+      ],
+      [
+        "GHSA-9qr9-h5gf-34mp",
+        "next",
+        "16.5.2"
+      ],
+      [
+        "GHSA-9qr9-h5gf-34mp",
+        "next",
+        "16.5.2"
+      ],
+      [
+        "GHSA-9qr9-h5gf-34mp",
+        "next",
+        "16.5.2"
+      ],
+      [
+        "GHSA-9qr9-h5gf-34mp",
+        "next",
+        "16.5.2"
+      ],
+      [
+        "GHSA-9qr9-h5gf-34mp",
+        "next",
+        "16.5.2"
+      ],
+      [
+        "GHSA-9qr9-h5gf-34mp",
+        "next",
+        "16.5.2"
+      ],
+      [
+        "GHSA-9qr9-h5gf-34mp",
+        "next",
+        "16.5.2"
+      ],
+      [
+        "GHSA-c59h-r6p8-q9wc",
+        "next",
+        "16.5.2"
+      ],
+      [
+        "GHSA-h25m-26qc-wcjf",
+        "next",
+        "16.5.2"
+      ],
+      [
+        "GHSA-h25m-26qc-wcjf",
+        "next",
+        "16.5.2"
+      ],
+      [
+        "GHSA-h25m-26qc-wcjf",
+        "next",
+        "16.5.2"
+      ],
+      [
+        "GHSA-h25m-26qc-wcjf",
+        "next",
+        "16.5.2"
+      ],
+      [
+        "GHSA-h25m-26qc-wcjf",
+        "next",
+        "16.5.2"
+      ],
+      [
+        "GHSA-h25m-26qc-wcjf",
+        "next",
+        "16.5.2"
+      ],
+      [
+        "GHSA-h25m-26qc-wcjf",
+        "next",
+        "16.5.2"
+      ],
+      [
+        "GHSA-mwv6-3258-q52c",
+        "next",
+        "16.5.2"
+      ],
+      [
+        "GHSA-mwv6-3258-q52c",
+        "next",
+        "16.5.2"
+      ],
+      [
+        "GHSA-mwv6-3258-q52c",
+        "next",
+        "16.5.2"
+      ],
+      [
+        "GHSA-mwv6-3258-q52c",
+        "next",
+        "16.5.2"
+      ],
+      [
+        "GHSA-mwv6-3258-q52c",
+        "next",
+        "16.5.2"
+      ],
+      [
+        "GHSA-mwv6-3258-q52c",
+        "next",
+        "16.5.2"
+      ],
+      [
+        "GHSA-mwv6-3258-q52c",
+        "next",
+        "16.5.2"
+      ],
+      [
+        "GHSA-mwv6-3258-q52c",
+        "next",
+        "16.5.2"
+      ],
+      [
+        "GHSA-w37m-7fhw-fmv9",
+        "next",
+        "16.5.2"
+      ],
+      [
+        "GHSA-w37m-7fhw-fmv9",
+        "next",
+        "16.5.2"
+      ],
+      [
+        "GHSA-w37m-7fhw-fmv9",
+        "next",
+        "16.5.2"
+      ],
+      [
+        "GHSA-w37m-7fhw-fmv9",
+        "next",
+        "16.5.2"
+      ],
+      [
+        "GHSA-w37m-7fhw-fmv9",
+        "next",
+        "16.5.2"
+      ],
+      [
+        "GHSA-w37m-7fhw-fmv9",
+        "next",
+        "16.5.2"
+      ],
+      [
+        "GHSA-w37m-7fhw-fmv9",
+        "next",
+        "16.5.2"
+      ],
+      [
+        "GHSA-w37m-7fhw-fmv9",
+        "next",
+        "16.5.2"
+      ]
+    ]
+  }
+}

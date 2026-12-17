@@ -1,0 +1,359 @@
+[
+  {
+    "name": "Login",
+    "passes": 20,
+    "incomplete": 0,
+    "review": [],
+    "violations": []
+  },
+  {
+    "name": "Overview",
+    "passes": 19,
+    "incomplete": 0,
+    "review": [],
+    "violations": []
+  },
+  {
+    "name": "Leads",
+    "passes": 24,
+    "incomplete": 0,
+    "review": [],
+    "violations": []
+  },
+  {
+    "name": "Pipeline",
+    "passes": 21,
+    "incomplete": 0,
+    "review": [],
+    "violations": []
+  },
+  {
+    "name": "Import",
+    "passes": 21,
+    "incomplete": 1,
+    "review": [
+      {
+        "id": "color-contrast",
+        "nodes": [
+          {
+            "target": [
+              "strong"
+            ],
+            "reason": "Fix any of the following:\n  Element's background color could not be determined because it's partially obscured by another element",
+            "visible": true,
+            "foreground": "rgb(255, 255, 255)",
+            "background": "rgb(17, 36, 58)",
+            "ratio": 15.703490354789032
+          },
+          {
+            "target": [
+              "div:nth-child(2) > small"
+            ],
+            "reason": "Fix any of the following:\n  Element's background color could not be determined because it's partially obscured by another element",
+            "visible": true,
+            "foreground": "rgb(165, 186, 208)",
+            "background": "rgb(17, 36, 58)",
+            "ratio": 7.8773509059493
+          },
+          {
+            "target": [
+              "div:nth-child(2) > button:nth-child(2)"
+            ],
+            "reason": "Fix any of the following:\n  Element's background color could not be determined because it's partially obscured by another element",
+            "visible": true,
+            "foreground": "rgb(195, 210, 229)",
+            "background": "rgb(17, 36, 58)",
+            "ratio": 10.222588122280653
+          },
+          {
+            "target": [
+              "div:nth-child(2) > button:nth-child(3)"
+            ],
+            "reason": "Fix any of the following:\n  Element's background color could not be determined because it's partially obscured by another element",
+            "visible": true,
+            "foreground": "rgb(195, 210, 229)",
+            "background": "rgb(17, 36, 58)",
+            "ratio": 10.222588122280653
+          },
+          {
+            "target": [
+              "div:nth-child(2) > button:nth-child(4)"
+            ],
+            "reason": "Fix any of the following:\n  Element's background color could not be determined because it's partially obscured by another element",
+            "visible": true,
+            "foreground": "rgb(195, 210, 229)",
+            "background": "rgb(17, 36, 58)",
+            "ratio": 10.222588122280653
+          },
+          {
+            "target": [
+              "div:nth-child(2) > button:nth-child(5)"
+            ],
+            "reason": "Fix any of the following:\n  Element's background color could not be determined because it's partially obscured by another element",
+            "visible": true,
+            "foreground": "rgb(195, 210, 229)",
+            "background": "rgb(17, 36, 58)",
+            "ratio": 10.222588122280653
+          },
+          {
+            "target": [
+              "div:nth-child(2) > button:nth-child(6)"
+            ],
+            "reason": "Fix any of the following:\n  Element's background color could not be determined because it's partially obscured by another element",
+            "visible": true,
+            "foreground": "rgb(195, 210, 229)",
+            "background": "rgb(17, 36, 58)",
+            "ratio": 10.222588122280653
+          },
+          {
+            "target": [
+              "div:nth-child(2) > button:nth-child(7)"
+            ],
+            "reason": "Fix any of the following:\n  Element's background color could not be determined because it's partially obscured by another element",
+            "visible": true,
+            "foreground": "rgb(195, 210, 229)",
+            "background": "rgb(17, 36, 58)",
+            "ratio": 10.222588122280653
+          },
+          {
+            "target": [
+              "div:nth-child(3) > small"
+            ],
+            "reason": "Fix any of the following:\n  Element's background color could not be determined because it's partially obscured by another element",
+            "visible": true,
+            "foreground": "rgb(165, 186, 208)",
+            "background": "rgb(17, 36, 58)",
+            "ratio": 7.8773509059493
+          },
+          {
+            "target": [
+              "div:nth-child(3) > button:nth-child(2)"
+            ],
+            "reason": "Fix any of the following:\n  Element's background color could not be determined because it's partially obscured by another element",
+            "visible": true,
+            "foreground": "rgb(195, 210, 229)",
+            "background": "rgb(17, 36, 58)",
+            "ratio": 10.222588122280653
+          },
+          {
+            "target": [
+              "div:nth-child(3) > button:nth-child(3)"
+            ],
+            "reason": "Fix any of the following:\n  Element's background color could not be determined because it's partially obscured by another element",
+            "visible": true,
+            "foreground": "rgb(195, 210, 229)",
+            "background": "rgb(17, 36, 58)",
+            "ratio": 10.222588122280653
+          },
+          {
+            "target": [
+              "div:nth-child(3) > button:nth-child(4)"
+            ],
+            "reason": "Fix any of the following:\n  Element's background color could not be determined because it's partially obscured by another element",
+            "visible": true,
+            "foreground": "rgb(195, 210, 229)",
+            "background": "rgb(17, 36, 58)",
+            "ratio": 10.222588122280653
+          }
+        ]
+      }
+    ],
+    "violations": []
+  },
+  {
+    "name": "Settings",
+    "passes": 22,
+    "incomplete": 1,
+    "review": [
+      {
+        "id": "color-contrast",
+        "nodes": [
+          {
+            "target": [
+              "strong"
+            ],
+            "reason": "Fix any of the following:\n  Element's background color could not be determined because it's partially obscured by another element",
+            "visible": true,
+            "foreground": "rgb(255, 255, 255)",
+            "background": "rgb(17, 36, 58)",
+            "ratio": 15.703490354789032
+          },
+          {
+            "target": [
+              "div:nth-child(2) > small"
+            ],
+            "reason": "Fix any of the following:\n  Element's background color could not be determined because it's partially obscured by another element",
+            "visible": true,
+            "foreground": "rgb(165, 186, 208)",
+            "background": "rgb(17, 36, 58)",
+            "ratio": 7.8773509059493
+          },
+          {
+            "target": [
+              "div:nth-child(2) > button:nth-child(2)"
+            ],
+            "reason": "Fix any of the following:\n  Element's background color could not be determined because it's partially obscured by another element",
+            "visible": true,
+            "foreground": "rgb(195, 210, 229)",
+            "background": "rgb(17, 36, 58)",
+            "ratio": 10.222588122280653
+          },
+          {
+            "target": [
+              "div:nth-child(2) > button:nth-child(3)"
+            ],
+            "reason": "Fix any of the following:\n  Element's background color could not be determined because it's partially obscured by another element",
+            "visible": true,
+            "foreground": "rgb(195, 210, 229)",
+            "background": "rgb(17, 36, 58)",
+            "ratio": 10.222588122280653
+          },
+          {
+            "target": [
+              "div:nth-child(2) > button:nth-child(4)"
+            ],
+            "reason": "Fix any of the following:\n  Element's background color could not be determined because it's partially obscured by another element",
+            "visible": true,
+            "foreground": "rgb(195, 210, 229)",
+            "background": "rgb(17, 36, 58)",
+            "ratio": 10.222588122280653
+          },
+          {
+            "target": [
+              "div:nth-child(2) > button:nth-child(5)"
+            ],
+            "reason": "Fix any of the following:\n  Element's background color could not be determined because it's partially obscured by another element",
+            "visible": true,
+            "foreground": "rgb(195, 210, 229)",
+            "background": "rgb(17, 36, 58)",
+            "ratio": 10.222588122280653
+          },
+          {
+            "target": [
+              "div:nth-child(2) > button:nth-child(6)"
+            ],
+            "reason": "Fix any of the following:\n  Element's background color could not be determined because it's partially obscured by another element",
+            "visible": true,
+            "foreground": "rgb(195, 210, 229)",
+            "background": "rgb(17, 36, 58)",
+            "ratio": 10.222588122280653
+          },
+          {
+            "target": [
+              "div:nth-child(2) > button:nth-child(7)"
+            ],
+            "reason": "Fix any of the following:\n  Element's background color could not be determined because it's partially obscured by another element",
+            "visible": true,
+            "foreground": "rgb(195, 210, 229)",
+            "background": "rgb(17, 36, 58)",
+            "ratio": 10.222588122280653
+          },
+          {
+            "target": [
+              "div:nth-child(3) > small"
+            ],
+            "reason": "Fix any of the following:\n  Element's background color could not be determined because it's partially obscured by another element",
+            "visible": true,
+            "foreground": "rgb(165, 186, 208)",
+            "background": "rgb(17, 36, 58)",
+            "ratio": 7.8773509059493
+          },
+          {
+            "target": [
+              "div:nth-child(3) > button:nth-child(2)"
+            ],
+            "reason": "Fix any of the following:\n  Element's background color could not be determined because it's partially obscured by another element",
+            "visible": true,
+            "foreground": "rgb(195, 210, 229)",
+            "background": "rgb(17, 36, 58)",
+            "ratio": 10.222588122280653
+          },
+          {
+            "target": [
+              "div:nth-child(3) > button:nth-child(3)"
+            ],
+            "reason": "Fix any of the following:\n  Element's background color could not be determined because it's partially obscured by another element",
+            "visible": true,
+            "foreground": "rgb(195, 210, 229)",
+            "background": "rgb(17, 36, 58)",
+            "ratio": 10.222588122280653
+          },
+          {
+            "target": [
+              "div:nth-child(3) > button:nth-child(4)"
+            ],
+            "reason": "Fix any of the following:\n  Element's background color could not be determined because it's partially obscured by another element",
+            "visible": true,
+            "foreground": "rgb(195, 210, 229)",
+            "background": "rgb(17, 36, 58)",
+            "ratio": 10.222588122280653
+          },
+          {
+            "target": [
+              "div:nth-child(3) > button:nth-child(5)"
+            ],
+            "reason": "Fix any of the following:\n  Element's background color could not be determined because it's partially obscured by another element",
+            "visible": true,
+            "foreground": "rgb(195, 210, 229)",
+            "background": "rgb(17, 36, 58)",
+            "ratio": 10.222588122280653
+          }
+        ]
+      }
+    ],
+    "violations": []
+  },
+  {
+    "name": "Import-history",
+    "passes": 19,
+    "incomplete": 1,
+    "review": [
+      {
+        "id": "color-contrast",
+        "nodes": [
+          {
+            "target": [
+              "strong"
+            ],
+            "reason": "Fix any of the following:\n  Element's background color could not be determined because it's partially obscured by another element",
+            "visible": true,
+            "foreground": "rgb(255, 255, 255)",
+            "background": "rgb(17, 36, 58)",
+            "ratio": 15.703490354789032
+          },
+          {
+            "target": [
+              "div:nth-child(2) > small"
+            ],
+            "reason": "Fix any of the following:\n  Element's background color could not be determined because it's partially obscured by another element",
+            "visible": true,
+            "foreground": "rgb(165, 186, 208)",
+            "background": "rgb(17, 36, 58)",
+            "ratio": 7.8773509059493
+          },
+          {
+            "target": [
+              "div:nth-child(2) > button:nth-child(2)"
+            ],
+            "reason": "Fix any of the following:\n  Element's background color could not be determined because it's partially obscured by another element",
+            "visible": true,
+            "foreground": "rgb(195, 210, 229)",
+            "background": "rgb(17, 36, 58)",
+            "ratio": 10.222588122280653
+          },
+          {
+            "target": [
+              "div:nth-child(2) > button:nth-child(3)"
+            ],
+            "reason": "Fix any of the following:\n  Element's background color could not be determined because it's partially obscured by another element",
+            "visible": true,
+            "foreground": "rgb(195, 210, 229)",
+            "background": "rgb(17, 36, 58)",
+            "ratio": 10.222588122280653
+          }
+        ]
+      }
+    ],
+    "violations": []
+  }
+]

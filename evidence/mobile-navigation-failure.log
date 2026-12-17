@@ -1,0 +1,61 @@
+Login
+admin-dashboard
+Leads
+Leads-profile
+Contacts
+Contacts-profile
+Companies
+Companies-profile
+Opportunities
+Opportunities-profile
+Pipeline
+Activities
+Tasks
+Calls
+Emails
+Pipelines
+Rules
+Rules-profile
+Forecast
+Monitoring
+Reports
+Settings
+Timeline
+Priorities
+Team
+Audit
+Executions
+Integrations
+Import
+Duplicate-and-score
+sales-dashboard
+manager-dashboard
+marketing-dashboard
+support-dashboard
+Batch-results
+Repeated-address
+Reviewed-duplicate
+Sandbox-Emails
+Sandbox-Calendar
+Sandbox-Calls
+Sandbox-Leads
+Delivery-log
+Mobile-leads
+Mobile-timeline
+node:internal/modules/run_main:107
+    triggerUncaughtException(
+    ^
+
+locator.click: Timeout 8000ms exceeded.
+Call log:
+  - waiting for getByRole('button', { name: 'Sign out', exact: true }).first()
+
+    at click (D:\Ayush\Assessment 6\capture.mjs:19:58)
+    at D:\Ayush\Assessment 6\capture.mjs:134:9 {
+  log: [
+    "  - waiting for getByRole('button', { name: 'Sign out', exact: true }).first()"
+  ],
+  name: 'TimeoutError'
+}
+
+Node.js v24.18.1

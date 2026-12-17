@@ -1,0 +1,42 @@
+{
+  "tenants": [
+    {
+      "tenant": 1,
+      "count": 10110
+    },
+    {
+      "tenant": 2,
+      "count": 10000
+    }
+  ],
+  "seconds": 120.0959445,
+  "requests": 4564,
+  "concurrency": 8,
+  "pages": 4560,
+  "p50ms": 39,
+  "p95ms": 61,
+  "p99ms": 70,
+  "snapshots": [
+    {
+      "tenant": 1,
+      "ms": 553,
+      "bytes": 3156513
+    },
+    {
+      "tenant": 2,
+      "ms": 261,
+      "bytes": 3119155
+    },
+    {
+      "tenant": 1,
+      "ms": 280,
+      "bytes": 3166319
+    },
+    {
+      "tenant": 2,
+      "ms": 297,
+      "bytes": 3119192
+    }
+  ],
+  "failures": []
+}

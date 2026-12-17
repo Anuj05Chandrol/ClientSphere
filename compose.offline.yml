@@ -1,0 +1,88 @@
+name: clientsphere-local6
+x-common: &common
+  pull_policy: never
+  restart: "no"
+  logging: {driver: none}
+x-node: &node
+  <<: *common
+  image: postgres:17-bookworm
+  working_dir: /app
+  tmpfs: [/var/lib/postgresql/data]
+  volumes:
+    - ./.linux/app:/app
+    - ./.linux/node_modules:/app/node_modules:ro
+  entrypoint: ["/app/node_modules/node-linux-x64/bin/node"]
+services:
+  db:
+    <<: *common
+    image: postgres:16-alpine
+    environment: {POSTGRES_PASSWORD: "${DB_PASSWORD:?missing}"}
+    volumes: ["./.linux/pg:/var/lib/postgresql/data"]
+    healthcheck:
+      test: ["CMD","pg_isready","-U","postgres","-h","127.0.0.1"]
+      interval: 3s
+      retries: 30
+  redis:
+    <<: *common
+    image: redis:7-alpine
+    tmpfs: [/data]
+    healthcheck:
+      test: ["CMD","redis-cli","ping"]
+      interval: 3s
+  intelligence:
+    <<: *common
+    image: postgres:17-bookworm
+    tmpfs: [/var/lib/postgresql/data,"/runtime:exec"]
+    working_dir: /app
+    volumes:
+      - ./.linux/python.tar.gz:/python.tar.gz:ro
+      - ./.linux/wheels:/wheels:ro
+      - ./.linux/venv:/app/.venv
+      - ./intelligence.py:/app/intelligence.py:ro
+    entrypoint: ["/bin/sh","-ec"]
+    command:
+      - |
+        tar -xzf /python.tar.gz -C /runtime
+        test -f .venv/bin/pip || /runtime/python/bin/python3 -m venv --copies /app/.venv
+        .venv/bin/python3 -m pip install --no-index --no-cache-dir --find-links /wheels fastapi uvicorn setuptools==84.2.1
+        exec .venv/bin/python3 -B -m uvicorn intelligence:app --host 0.0.0.0 --port 8100
+    healthcheck:
+      test: ["CMD","/app/.venv/bin/python3","-c","import urllib.request; urllib.request.urlopen('http://127.0.0.1:8100/openapi.json')"]
+      interval: 4s
+      retries: 30
+  api:
+    <<: *node
+    environment: &api
+      DATABASE_URL: postgres://postgres:${DB_PASSWORD}@db/postgres
+      INTELLIGENCE: http://intelligence:8100/
+      WEBHOOK_KEY: ${WEBHOOK_KEY}
+    command: ["--import","tsx","backend/start.ts"]
+    depends_on:
+      db: {condition: service_healthy}
+      intelligence: {condition: service_healthy}
+    healthcheck:
+      test: ["CMD","/app/node_modules/node-linux-x64/bin/node","-e","fetch('http://127.0.0.1:4100/api/v1/health').then(r=>process.exit(r.ok?0:1))"]
+      interval: 5s
+      retries: 15
+  worker:
+    <<: *node
+    environment: *api
+    command: ["--import","tsx","backend/worker.ts"]
+    depends_on:
+      api: {condition: service_healthy}
+      redis: {condition: service_healthy}
+    healthcheck:
+      test: ["CMD","/app/node_modules/node-linux-x64/bin/node","-e","if(Date.now()-require('fs').statSync('/tmp/worker-ready').mtimeMs>20000)process.exit(1)"]
+      interval: 6s
+      retries: 10
+  web:
+    <<: *node
+    environment: {API_HOST: api, NEXT_TELEMETRY_DISABLED: "1", PATH: "/app/node_modules/node-linux-x64/bin:/usr/bin:/bin"}
+    command: ["node_modules/next/dist/bin/next","dev","--webpack","-H","0.0.0.0"]
+    ports: ["127.0.0.1:33106:3000"]
+    depends_on:
+      api: {condition: service_healthy}
+    healthcheck:
+      test: ["CMD","/app/node_modules/node-linux-x64/bin/node","-e","fetch('http://127.0.0.1:3000/api/v1/health').then(r=>process.exit(r.ok?0:1))"]
+      interval: 6s
+      retries: 15

@@ -1,0 +1,92 @@
+postgres:16-alpine 127.0.0.1:5432 - accepting connections
+redis:7-alpine PONG
+migration [ { version: 2, applied: 2026-12-16T17:04:08.215Z } ] seed [ { count: '243' } ]
+Error: BullMQ could not load the optional 'ioredis' package. Install it with `npm install ioredis`, or provide a different Redis client instance (e.g. node-redis) via the connection option. In a native ESM environment, pass an already-constructed client instance instead of connection options.
+    at loadIORedis (D:\Ayush\Assessment 6\node_modules\bullmq\dist\cjs\classes\redis-connection.js:54:11)
+    at RedisConnection.init (D:\Ayush\Assessment 6\node_modules\bullmq\dist\cjs\classes\redis-connection.js:260:37)
+    at new RedisConnection (D:\Ayush\Assessment 6\node_modules\bullmq\dist\cjs\classes\redis-connection.js:153:34)
+    at Queue.createRedisBackend [as backendFactory] (D:\Ayush\Assessment 6\node_modules\bullmq\dist\cjs\utils\create-backend.js:55:24)
+    at Queue.createBackend (D:\Ayush\Assessment 6\node_modules\bullmq\dist\cjs\classes\queue-base.js:62:29)
+    at new QueueBase (D:\Ayush\Assessment 6\node_modules\bullmq\dist\cjs\classes\queue-base.js:29:14)
+    at new Queue (D:\Ayush\Assessment 6\node_modules\bullmq\dist\cjs\classes\queue.js:39:9)
+    at <anonymous> (D:\Ayush\Assessment 6\tests\services.mjs:27:7)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+Error: BullMQ could not load the optional 'ioredis' package. Install it with `npm install ioredis`, or provide a different Redis client instance (e.g. node-redis) via the connection option. In a native ESM environment, pass an already-constructed client instance instead of connection options.
+    at loadIORedis (D:\Ayush\Assessment 6\node_modules\bullmq\dist\cjs\classes\redis-connection.js:54:11)
+    at RedisConnection.init (D:\Ayush\Assessment 6\node_modules\bullmq\dist\cjs\classes\redis-connection.js:260:37)
+    at new RedisConnection (D:\Ayush\Assessment 6\node_modules\bullmq\dist\cjs\classes\redis-connection.js:153:34)
+    at Queue.createRedisBackend [as backendFactory] (D:\Ayush\Assessment 6\node_modules\bullmq\dist\cjs\utils\create-backend.js:55:24)
+    at Queue.createBackend (D:\Ayush\Assessment 6\node_modules\bullmq\dist\cjs\classes\queue-base.js:62:29)
+    at new QueueBase (D:\Ayush\Assessment 6\node_modules\bullmq\dist\cjs\classes\queue-base.js:29:14)
+    at new Queue (D:\Ayush\Assessment 6\node_modules\bullmq\dist\cjs\classes\queue.js:39:9)
+    at <anonymous> (D:\Ayush\Assessment 6\tests\services.mjs:27:7)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+Error: BullMQ could not load the optional 'ioredis' package. Install it with `npm install ioredis`, or provide a different Redis client instance (e.g. node-redis) via the connection option. In a native ESM environment, pass an already-constructed client instance instead of connection options.
+    at loadIORedis (D:\Ayush\Assessment 6\node_modules\bullmq\dist\cjs\classes\redis-connection.js:54:11)
+    at RedisConnection.init (D:\Ayush\Assessment 6\node_modules\bullmq\dist\cjs\classes\redis-connection.js:260:37)
+    at new RedisConnection (D:\Ayush\Assessment 6\node_modules\bullmq\dist\cjs\classes\redis-connection.js:153:34)
+    at Worker.createRedisBackend [as backendFactory] (D:\Ayush\Assessment 6\node_modules\bullmq\dist\cjs\utils\create-backend.js:55:24)
+    at Worker.createBackend (D:\Ayush\Assessment 6\node_modules\bullmq\dist\cjs\classes\worker.js:151:29)
+    at new QueueBase (D:\Ayush\Assessment 6\node_modules\bullmq\dist\cjs\classes\queue-base.js:29:14)
+    at new Worker (D:\Ayush\Assessment 6\node_modules\bullmq\dist\cjs\classes\worker.js:43:9)
+    at <anonymous> (D:\Ayush\Assessment 6\tests\services.mjs:28:8)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+Error: BullMQ could not load the optional 'ioredis' package. Install it with `npm install ioredis`, or provide a different Redis client instance (e.g. node-redis) via the connection option. In a native ESM environment, pass an already-constructed client instance instead of connection options.
+    at loadIORedis (D:\Ayush\Assessment 6\node_modules\bullmq\dist\cjs\classes\redis-connection.js:54:11)
+    at RedisConnection.init (D:\Ayush\Assessment 6\node_modules\bullmq\dist\cjs\classes\redis-connection.js:260:37)
+    at new RedisConnection (D:\Ayush\Assessment 6\node_modules\bullmq\dist\cjs\classes\redis-connection.js:153:34)
+    at createBlockingConnection (D:\Ayush\Assessment 6\node_modules\bullmq\dist\cjs\utils\create-backend.js:32:12)
+    at Worker.createRedisBackend [as backendFactory] (D:\Ayush\Assessment 6\node_modules\bullmq\dist\cjs\utils\create-backend.js:62:11)
+    at Worker.createBackend (D:\Ayush\Assessment 6\node_modules\bullmq\dist\cjs\classes\worker.js:151:29)
+    at new QueueBase (D:\Ayush\Assessment 6\node_modules\bullmq\dist\cjs\classes\queue-base.js:29:14)
+    at new Worker (D:\Ayush\Assessment 6\node_modules\bullmq\dist\cjs\classes\worker.js:43:9)
+    at <anonymous> (D:\Ayush\Assessment 6\tests\services.mjs:28:8)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+Error: BullMQ could not load the optional 'ioredis' package. Install it with `npm install ioredis`, or provide a different Redis client instance (e.g. node-redis) via the connection option. In a native ESM environment, pass an already-constructed client instance instead of connection options.
+    at loadIORedis (D:\Ayush\Assessment 6\node_modules\bullmq\dist\cjs\classes\redis-connection.js:54:11)
+    at RedisConnection.init (D:\Ayush\Assessment 6\node_modules\bullmq\dist\cjs\classes\redis-connection.js:260:37)
+    at new RedisConnection (D:\Ayush\Assessment 6\node_modules\bullmq\dist\cjs\classes\redis-connection.js:153:34)
+    at Worker.createRedisBackend [as backendFactory] (D:\Ayush\Assessment 6\node_modules\bullmq\dist\cjs\utils\create-backend.js:55:24)
+    at Worker.createBackend (D:\Ayush\Assessment 6\node_modules\bullmq\dist\cjs\classes\worker.js:151:29)
+    at new QueueBase (D:\Ayush\Assessment 6\node_modules\bullmq\dist\cjs\classes\queue-base.js:29:14)
+    at new Worker (D:\Ayush\Assessment 6\node_modules\bullmq\dist\cjs\classes\worker.js:43:9)
+    at <anonymous> (D:\Ayush\Assessment 6\tests\services.mjs:28:8)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+Error: BullMQ could not load the optional 'ioredis' package. Install it with `npm install ioredis`, or provide a different Redis client instance (e.g. node-redis) via the connection option. In a native ESM environment, pass an already-constructed client instance instead of connection options.
+    at loadIORedis (D:\Ayush\Assessment 6\node_modules\bullmq\dist\cjs\classes\redis-connection.js:54:11)
+    at RedisConnection.init (D:\Ayush\Assessment 6\node_modules\bullmq\dist\cjs\classes\redis-connection.js:260:37)
+    at new RedisConnection (D:\Ayush\Assessment 6\node_modules\bullmq\dist\cjs\classes\redis-connection.js:153:34)
+    at createBlockingConnection (D:\Ayush\Assessment 6\node_modules\bullmq\dist\cjs\utils\create-backend.js:32:12)
+    at Worker.createRedisBackend [as backendFactory] (D:\Ayush\Assessment 6\node_modules\bullmq\dist\cjs\utils\create-backend.js:62:11)
+    at Worker.createBackend (D:\Ayush\Assessment 6\node_modules\bullmq\dist\cjs\classes\worker.js:151:29)
+    at new QueueBase (D:\Ayush\Assessment 6\node_modules\bullmq\dist\cjs\classes\queue-base.js:29:14)
+    at new Worker (D:\Ayush\Assessment 6\node_modules\bullmq\dist\cjs\classes\worker.js:43:9)
+    at <anonymous> (D:\Ayush\Assessment 6\tests\services.mjs:28:8)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+TypeError: Cannot read properties of undefined (reading 'off')
+    at RedisConnection.close (D:\Ayush\Assessment 6\node_modules\bullmq\dist\cjs\classes\redis-connection.js:543:30)
+    at D:\Ayush\Assessment 6\node_modules\bullmq\dist\cjs\classes\redis-queue-backend.js:207:51
+    at RedisQueueBackend.close (D:\Ayush\Assessment 6\node_modules\bullmq\dist\cjs\classes\redis-queue-backend.js:210:15)
+    at asyncCleanups (D:\Ayush\Assessment 6\node_modules\bullmq\dist\cjs\classes\worker.js:815:40)
+    at D:\Ayush\Assessment 6\node_modules\bullmq\dist\cjs\classes\worker.js:820:31
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async D:\Ayush\Assessment 6\node_modules\bullmq\dist\cjs\classes\worker.js:799:13
+    at async Worker.close (D:\Ayush\Assessment 6\node_modules\bullmq\dist\cjs\classes\worker.js:831:16)
+    at async <anonymous> (D:\Ayush\Assessment 6\tests\services.mjs:37:1)
+D:\Ayush\Assessment 6\node_modules\bullmq\dist\cjs\classes\redis-connection.js:543
+                this._client.off('error', this.handleClientError);
+                             ^
+
+TypeError: Cannot read properties of undefined (reading 'off')
+    at RedisConnection.close (D:\Ayush\Assessment 6\node_modules\bullmq\dist\cjs\classes\redis-connection.js:543:30)
+    at D:\Ayush\Assessment 6\node_modules\bullmq\dist\cjs\classes\redis-queue-backend.js:209:39
+    at RedisQueueBackend.close (D:\Ayush\Assessment 6\node_modules\bullmq\dist\cjs\classes\redis-queue-backend.js:210:15)
+    at Queue.close (D:\Ayush\Assessment 6\node_modules\bullmq\dist\cjs\classes\queue-base.js:106:41)
+    at D:\Ayush\Assessment 6\node_modules\bullmq\dist\cjs\classes\queue.js:276:25
+    at trace (D:\Ayush\Assessment 6\node_modules\bullmq\dist\cjs\utils\index.js:297:16)
+    at Queue.trace (D:\Ayush\Assessment 6\node_modules\bullmq\dist\cjs\classes\queue-base.js:145:34)
+    at Queue.close (D:\Ayush\Assessment 6\node_modules\bullmq\dist\cjs\classes\queue.js:275:20)
+    at <anonymous> (D:\Ayush\Assessment 6\tests\services.mjs:38:14)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+
+Node.js v24.18.1

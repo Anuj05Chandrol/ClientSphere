@@ -1,0 +1,7 @@
+
+D:\Ayush\Assessment 6\backend\contracts.ts
+  30:176  error  Unsafe Regular Expression  security/detect-unsafe-regex
+  33:140  error  Unsafe Regular Expression  security/detect-unsafe-regex
+
+✖ 2 problems (2 errors, 0 warnings)
+

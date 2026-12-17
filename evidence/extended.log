@@ -1,0 +1,51 @@
+{"id":"40e5565c-99e9-4672-912c-eef9cab8e035","path":"/login","status":200}
+{"id":"8ddd6708-2c41-474e-8593-eb5df03916fa","path":"/login","status":200}
+{"id":"3b49fb93-2539-421d-b2a5-3429b9b300cc","path":"/settings","status":403}
+{"id":"d5e3574b-354a-435e-9ad2-3350f5ec3287","path":"/settings","status":404}
+{"id":"62a6b421-af3a-4ba9-9853-a30880d3164f","path":"/settings","status":200}
+{"id":"9758c4ee-3997-4bc9-ab57-8a23500ed516","path":"/workspace","status":401}
+{"id":"a0c82bdf-0e44-442c-b0bc-555831a34e20","path":"/settings","status":200}
+{"id":"53aab6a2-2dd7-48bd-b9cc-bf6cd25aa432","path":"/login","status":200}
+✔ role change revokes session and updates membership atomically (53.9036ms)
+{"id":"e1576dcf-504f-46d6-b89f-33087d544ce4","path":"/workspace","status":200}
+{"id":"03e91b7a-10d3-4b44-a1db-72bd14aa164e","path":"/settings","status":200}
+{"id":"9671090e-d7cd-4beb-be7d-17f00467969e","path":"/workspace","status":200}
+{"id":"4f33ec11-5e85-4465-b42a-429703d0b588","path":"/settings","status":200}
+✔ sensitive reads audited and masking configurable (140.2318ms)
+{"id":"03ad253c-df2c-45ee-b55b-6cbb4b683be1","path":"/items","status":200}
+{"id":"ee945681-5688-4eab-afd5-8dfb46261c06","path":"/items","status":200}
+{"id":"9f857d81-05c4-45f9-897e-a9e893a006b0","path":"/items","status":409}
+{"id":"8b272925-1b1a-409a-8953-d4a030157c46","path":"/items","status":200}
+{"id":"f7837c6a-5697-4b8c-8e50-0fd192346485","path":"/workspace","status":200}
+✔ idempotent create, custom attributes and linked call (106.7699ms)
+{"id":"ebbda25e-99e9-43a9-a053-8da8d87f9410","path":"/items","status":409}
+✔ database rejects wrong stage or pipeline target (7.7747ms)
+{"id":"309bfa94-e548-4a79-908d-44f33d1c3395","path":"/settings","status":200}
+{"id":"81029e39-b47c-458b-9dab-48aae62b2249","path":"/import","status":200}
+{"id":"d6178cc1-21f0-477d-b447-b0f302f072cc","path":"/workspace","status":200}
+{"id":"6eb9391d-421b-4fb8-88b4-1d4e90f106f5","path":"/settings","status":200}
+{"id":"484369db-7a3c-4d76-a726-1081624e9005","path":"/workspace","status":200}
+✔ stored scoring, phone duplicate, history review and priority (192.0043ms)
+✔ database enforces edge types even without service checks (1.9248ms)
+{"id":"3d77dce6-6fd8-4e10-b20c-8a5cad5e0b25","path":"/login","status":401}
+{"id":"76d6f6ae-25b6-4c25-96c4-9e5efffcd764","path":"/login","status":401}
+{"id":"d65a7f3a-6f39-444d-8168-00c2c711488f","path":"/login","status":401}
+{"id":"918e6974-d0fd-403b-b14c-17065d4981f2","path":"/login","status":401}
+{"id":"4134b420-139b-47e3-93f5-be5a4580268f","path":"/login","status":401}
+{"id":"5c66c5f8-8efa-45ac-ac4a-f4c4db598726","path":"/login","status":401}
+{"id":"d4b7a99f-3f73-480f-82d2-3cf442bc44ee","path":"/login","status":401}
+{"id":"e0ec66e5-1c75-4bad-8746-2844b0dfd675","path":"/login","status":401}
+{"id":"d2bc2ce7-9475-47cd-a9c5-7610d040ba73","path":"/login","status":401}
+{"id":"ffe4de8a-ccfe-4354-b7a2-52e1875795ec","path":"/login","status":401}
+{"id":"13e12c08-fbfa-41b2-bcf4-a9a3558f422d","path":"/login","status":429}
+✔ repeated failed logins are throttled (22.3463ms)
+{"id":"003d831c-35b1-4872-96ce-0df382de0cb3","path":"/health","status":503}
+✔ unavailable intelligence yields controlled 503 (2.3922ms)
+ℹ tests 8
+ℹ suites 0
+ℹ pass 8
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 2813.1879

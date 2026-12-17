@@ -1,0 +1,3 @@
+nginx 200 TLSv1.3 true
+{"postgres":"ready","intelligence":"ready","uptime":25.377587135,"requests":12}
+{"status":"success","data":{"resultType":"vector","result":[{"metric":{"__name__":"crm_requests_total","instance":"api:4100","job":"crm"},"value":[1797491506.556,"16"]}]}}

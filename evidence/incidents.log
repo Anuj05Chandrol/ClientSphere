@@ -1,0 +1,67 @@
+{"id":"179c94ae-4ba0-49ca-bdd9-9db06823abb4","path":"/login","status":200}
+{"id":"cef1a6d8-04e5-465f-a638-38779beaf976","path":"/items","status":200}
+{"id":"3f6f47f4-3e0a-40e3-8fd3-0c3d8cdddfca","path":"/items","status":200}
+{"id":"5383bb9f-5be3-4618-99c3-4a13d2b82fce","path":"/items/244","status":200}
+{"id":"85f0310d-9d33-44e2-8746-befab1944eb9","path":"/items","status":200}
+{
+  before: {
+    id: 245,
+    tenant: 1,
+    owner: 6,
+    kind: 'Leads',
+    name: 'Before',
+    email: null,
+    stage: 'Open',
+    amount: '0',
+    note: '',
+    version: 1,
+    created: '2026-12-17T07:31:35.570Z',
+    deal_stage: null,
+    closed: null,
+    pipeline: null,
+    phone: null
+  },
+  after: {
+    id: 247,
+    tenant: 1,
+    owner: 3,
+    kind: 'Leads',
+    name: 'After',
+    email: null,
+    stage: 'Open',
+    amount: '0',
+    note: '',
+    version: 1,
+    created: '2026-12-17T07:31:35.583Z',
+    deal_stage: null,
+    closed: null,
+    pipeline: null,
+    phone: null
+  }
+}
+{
+  sequentialQueries: 51,
+  loopMs: 9.910699999999906,
+  bulkQueries: 1,
+  bulkMs: 0.8485999999998057
+}
+✔ assignment correction via rule owner (33.7575ms)
+✔ reporting query count (11.9935ms)
+{
+  gross: 781600,
+  result: {
+    projection: 347130,
+    conversion: 0.15625,
+    dailyRevenue: 2510,
+    stages: [ [Object], [Object], [Object], [Object], [Object], [Object] ]
+  }
+}
+✔ forecast excludes lost revenue (22.538ms)
+ℹ tests 3
+ℹ suites 0
+ℹ pass 3
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 2169.7177
